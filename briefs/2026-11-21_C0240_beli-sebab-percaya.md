@@ -58,3 +58,4 @@
 - Jeda "percaya… jimatkan… masa dia" dirapatkan (3 potongan kecil). Subtitle: hati-hati, murah-murah-murah, TikTok, ikon.
 - **FINAL = draf v1** (`20261121_beli-sebab-percaya.mp4`, 54.4s). Diluluskan Sir 2026-11-21.
 - **Zernio:** draf disimpan untuk TikTok **adabclosing** (post id `6b016712ff9f581b8b198f14`, externalId C0240) dengan cover custom. Belum dijadualkan.
+- **Publish terus** atas arahan Sir: Ahad 22 Nov 2026 ~8:53 malam MYT (Zernio → TikTok @adabclosing).
