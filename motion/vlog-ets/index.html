@@ -1,0 +1,287 @@
+<!doctype html>
+<!--
+  VLOG DILA #01 — First time naik ETS ke Kuala Kangsar (1080x1920, ~71s)
+  Variable "mode":
+    animatic — latar kad "KLIP: ..." (draf, sebelum footage sampai)
+    overlay  — latar telus; hanya grafik + subtitle (untuk ditindih atas footage dengan FFmpeg).
+               Peta ETS penuh skrin tetap legap.
+  Render:  npx hyperframes render --variables '{"mode":"animatic"}' -f 30 -q high -w 4 -o out.mp4
+  Masa VO & subtitle: data.js (window.VLOG) — kemas kini ikut VO Dila sebenar.
+  Safe zone TikTok: semua teks x 60–900, y 220–1440.
+-->
+<html lang="ms" data-resolution="portrait"
+  data-composition-variables='[{"id":"mode","type":"string","label":"Mod","default":"animatic"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <script src="data.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat"; font-weight: 800; src: url("assets/montserrat-latin-800-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Montserrat"; font-weight: 600; src: url("assets/montserrat-latin-600-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Caveat"; font-weight: 700; src: url("assets/caveat-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Noto Color Emoji"; src: local("Noto Color Emoji"); }
+      :root { --green: #25d366; --deep: #0b3d2e; --ink: #0b0b0b; --yellow: #ffd60a; --white: #fff; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "Montserrat", "Noto Color Emoji", sans-serif; }
+      .abs { position: absolute; }
+      .full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+
+      /* Kad KLIP (animatic) */
+      .scene { opacity: 0; overflow: hidden; }
+      .scene .bg { position: absolute; inset: -80px; }
+      .scene .emo { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font-size: 420px; opacity: .13; }
+      .scene .lbl { position: absolute; left: 90px; width: 780px; top: 1030px; padding: 22px 28px; border: 4px dashed rgba(255,255,255,.55);
+        border-radius: 26px; color: rgba(255,255,255,.92); font-weight: 600; font-size: 30px; line-height: 1.35; background: rgba(0,0,0,.25); }
+      .scene .lbl b { display: block; font-weight: 800; font-size: 24px; letter-spacing: .14em; color: var(--yellow); margin-bottom: 6px; }
+
+      /* Badge */
+      #badge { left: 60px; top: 240px; display: flex; align-items: center; gap: 10px; padding: 8px 18px 8px 14px; border-radius: 999px;
+        background: rgba(11,11,11,.55); border: 2px solid rgba(37,211,102,.85); opacity: 0; }
+      #badge i { width: 14px; height: 14px; border-radius: 50%; background: var(--green); }
+      #badge b { color: #fff; font-size: 24px; letter-spacing: .06em; } #badge b span { color: var(--green); }
+
+      /* Tajuk */
+      .title { left: 60px; top: 310px; filter: drop-shadow(0 4px 14px rgba(0,0,0,.5)); }
+      .ln { display: block; white-space: nowrap; line-height: 1.05; margin-bottom: 8px; }
+      .script { font-family: "Caveat", cursive; font-weight: 700; font-size: 62px; color: #fff; }
+      .bold { font-weight: 800; font-size: 76px; color: #fff; }
+      .box { display: inline-block; font-weight: 800; font-size: 80px; color: var(--deep); background: #fff; padding: 2px 20px; border-radius: 12px; }
+      .box.g { background: var(--green); color: var(--ink); }
+
+      /* Pil babak */
+      .pill { left: 60px; top: 310px; display: flex; align-items: center; gap: 12px; background: #fff; color: var(--ink); font-weight: 800;
+        font-size: 34px; padding: 12px 26px 12px 18px; border-radius: 18px; white-space: nowrap; opacity: 0; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+      .pill small { display: block; font-weight: 600; font-size: 24px; color: #4b5563; }
+
+      /* Kad laluan Grab */
+      #route { left: 90px; top: 470px; width: 780px; height: 500px; border-radius: 34px; background: rgba(8,32,21,.86);
+        border: 3px solid rgba(37,211,102,.6); opacity: 0; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+      #route .nm { position: absolute; font-weight: 800; font-size: 32px; color: #fff; white-space: nowrap; }
+      #route .dot { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%; background: var(--green); border: 6px solid #fff; }
+      #car { position: absolute; width: 90px; height: 90px; margin: -45px 0 0 -45px; border-radius: 50%; background: #fff; font-size: 52px;
+        display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+      #slow { position: absolute; left: 40px; top: 30px; background: var(--yellow); color: var(--ink); font-weight: 800; font-size: 28px; padding: 8px 18px; border-radius: 12px; opacity: 0; }
+
+      .rain { position: absolute; width: 3px; height: 120px; background: linear-gradient(transparent, rgba(200,230,255,.75)); transform: rotate(12deg); }
+      .pop { position: absolute; font-size: 110px; opacity: 0; filter: drop-shadow(0 8px 20px rgba(0,0,0,.4)); }
+      .co { position: absolute; display: flex; align-items: center; gap: 12px; background: #fff; color: var(--ink); font-weight: 800; font-size: 36px;
+        padding: 14px 26px 14px 16px; border-radius: 18px; white-space: nowrap; opacity: 0; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+      .co i { font-style: normal; width: 48px; height: 48px; border-radius: 50%; background: var(--green); display: flex; align-items: center; justify-content: center; font-size: 28px; }
+
+      /* Peta ETS penuh skrin */
+      #map { opacity: 0; background: radial-gradient(90% 60% at 50% 45%, #10382a 0%, #0a2219 55%, #06120d 100%); }
+      #map .grid { position: absolute; inset: -100px; opacity: .12;
+        background-image: linear-gradient(rgba(37,211,102,.6) 2px, transparent 2px), linear-gradient(90deg, rgba(37,211,102,.6) 2px, transparent 2px);
+        background-size: 90px 90px; }
+      #map .st { position: absolute; display: flex; align-items: center; gap: 14px; white-space: nowrap; opacity: 0; }
+      #map .st .d { width: 34px; height: 34px; margin-left: -17px; border-radius: 50%; background: #0a2219; border: 7px solid #fff; flex: none; }
+      #map .st span { font-weight: 800; font-size: 34px; color: rgba(255,255,255,.75); }
+      #map .st.big .d { width: 48px; height: 48px; margin-left: -24px; background: var(--green); }
+      #map .st.big span { font-size: 50px; color: #fff; background: rgba(0,0,0,.35); padding: 4px 16px; border-radius: 12px; }
+      #map .state { position: absolute; left: 90px; font-weight: 800; font-size: 30px; letter-spacing: .3em; color: rgba(255,255,255,.22); }
+      #train { position: absolute; width: 110px; height: 110px; margin: -55px 0 0 -55px; border-radius: 50%; background: var(--green);
+        border: 6px solid #fff; display: flex; align-items: center; justify-content: center; font-size: 60px; box-shadow: 0 0 0 0 rgba(37,211,102,.6); }
+      #mhead { position: absolute; left: 60px; top: 250px; }
+      #mfoot { position: absolute; left: 60px; top: 1330px; display: flex; gap: 14px; align-items: center; background: rgba(0,0,0,.45);
+        border: 2px solid rgba(37,211,102,.7); color: #fff; font-weight: 800; font-size: 30px; padding: 12px 24px; border-radius: 999px; }
+
+      /* Subtitle */
+      #subs { position: absolute; left: 60px; width: 840px; top: 1320px; height: 100px; }
+      .grp { position: absolute; left: 0; right: 0; top: 0; text-align: center; opacity: 0; }
+      .sw { display: inline-block; margin: 0 2px; padding: 2px 10px; border-radius: 10px; font-weight: 800; font-size: 46px; color: #fff;
+        text-shadow: 0 3px 10px rgba(0,0,0,.7); }
+      .sw.on { background: var(--green); color: var(--ink); text-shadow: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="71" data-width="1080" data-height="1920">
+      <div id="stage" class="clip" data-start="0" data-duration="71" data-track-index="0"></div>
+    </div>
+    <script>
+      const V = window.__hyperframes.getVariables();
+      const MODE = V.mode || "animatic";
+      const E = window.VLOG;
+      const D = E.duration;
+      document.getElementById("root").dataset.duration = D;
+      document.getElementById("stage").dataset.duration = D;
+      const stage = document.getElementById("stage");
+      const tl = gsap.timeline({ paused: true });
+      const H = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstChild; };
+      const add = (html, parent = stage) => parent.appendChild(H(html));
+      const show = (el, a, b, from = { opacity: 0, y: 30 }, dur = 0.35) => {
+        tl.fromTo(el, from, { opacity: 1, x: 0, y: 0, scale: 1, duration: dur, ease: "back.out(1.6)" }, a);
+        if (b != null) tl.to(el, { opacity: 0, duration: 0.25 }, b - 0.25);
+      };
+
+      /* 1. Kad KLIP (animatic sahaja) */
+      if (MODE === "animatic") {
+        E.scenes.forEach((s) => {
+          const el = add(`<div class="full scene"><div class="bg" style="background:${s.bg}"></div><div class="emo">${s.emo}</div>
+            <div class="lbl"><b>🎬 KLIP ${s.n}</b>${s.label}</div></div>`);
+          tl.set(el, { opacity: 1 }, s.start);
+          tl.fromTo(el.querySelector(".bg"), { scale: 1 }, { scale: 1.12, duration: s.end - s.start, ease: "none" }, s.start);
+          tl.set(el, { opacity: 0 }, s.end);
+        });
+      }
+
+      /* 2. Badge siri */
+      const badge = add(`<div id="badge" class="abs"><i></i><b>${E.series} <span>#${E.episode}</span></b></div>`);
+      tl.to(badge, { opacity: 1, duration: 0.3 }, 0.1);
+      E.hideBadge.forEach(([a, b]) => { tl.to(badge, { opacity: 0, duration: 0.2 }, a); tl.to(badge, { opacity: 1, duration: 0.2 }, b); });
+
+      /* 3. Tajuk hook */
+      const hook = add(`<div class="abs title"><span class="ln script">first time naik</span><span class="ln bold">ETS KE</span>
+        <span class="ln"><span class="box g">KUALA KANGSAR</span></span></div>`);
+      tl.fromTo(hook.children, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, stagger: 0.14, ease: "back.out(1.8)" }, 0.2);
+      tl.to(hook, { opacity: 0, x: -60, duration: 0.3 }, 5.8);
+
+      /* 4. Pil babak */
+      E.chapters.forEach((c) => {
+        const p = add(`<div class="abs pill"><span style="font-size:44px">${c.ic}</span><span>${c.t}<small>${c.s}</small></span></div>`);
+        show(p, c.start, c.end, { opacity: 0, x: -80 });
+      });
+
+      /* 5. Kad laluan Grab: Jenjarom → KL Sentral (babak 2–4) */
+      const R = E.route;
+      const route = add(`<div id="route" class="abs">
+        <svg width="780" height="500" style="position:absolute;left:0;top:0">
+          <path id="rp0" d="M120 400 C 260 380, 330 210, 470 220 S 640 120, 660 110" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="14" stroke-linecap="round"/>
+          <path id="rp" d="M120 400 C 260 380, 330 210, 470 220 S 640 120, 660 110" fill="none" stroke="#25d366" stroke-width="14" stroke-linecap="round"/>
+        </svg>
+        <div class="dot" style="left:120px;top:400px"></div><div class="dot" style="left:660px;top:110px"></div>
+        <div class="nm" style="left:60px;top:430px">📍 Jenjarom</div>
+        <div class="nm" style="left:460px;top:150px">🚉 KL Sentral</div>
+        <div id="slow">🐢 JEM + 🌧️ HUJAN</div>
+        <div id="car">🚗</div></div>`);
+      const rp = route.querySelector("#rp"), rlen = rp.getTotalLength(), car = route.querySelector("#car");
+      rp.style.strokeDasharray = rlen;
+      const rprog = { p: 0 };
+      const placeCar = () => {
+        const pt = rp.getPointAtLength(rlen * rprog.p);
+        car.style.left = pt.x + "px"; car.style.top = pt.y + "px";
+        rp.style.strokeDashoffset = rlen * (1 - rprog.p);
+      };
+      placeCar();
+      show(route, R.start, R.end, { opacity: 0, y: 60, scale: 0.94 });
+      R.legs.forEach(([a, b, p, ease]) => tl.to(rprog, { p, duration: b - a, ease: ease || "none", onUpdate: placeCar }, a));
+      tl.to("#slow", { opacity: 1, duration: 0.3 }, R.slowAt);
+      tl.to("#slow", { scale: 1.08, duration: 0.4, yoyo: true, repeat: 15, ease: "sine.inOut" }, R.slowAt + 0.3);
+      tl.to(car, { rotation: -8, duration: 0.25, yoyo: true, repeat: 40, ease: "sine.inOut" }, R.slowAt);
+
+      /* 6. Hujan */
+      const W = E.rain;
+      const rainBox = add(`<div class="full" style="opacity:0"></div>`);
+      for (let i = 0; i < 70; i++) {
+        const d = add(`<div class="rain"></div>`, rainBox);
+        d.style.left = ((i * 157) % 1180 - 50) + "px";
+        const sp = 0.5 + ((i * 37) % 10) / 25;
+        const reps = Math.ceil((W.end - W.start) / sp);
+        tl.fromTo(d, { y: -200 - ((i * 211) % 1900) }, { y: 2100, duration: sp * (1 + ((i * 211) % 1900) / 2300), ease: "none" }, W.start);
+        tl.fromTo(d, { y: -200 }, { y: 2100, duration: sp, ease: "none", repeat: reps, immediateRender: false }, W.start + sp * (1 + ((i * 211) % 1900) / 2300));
+      }
+      tl.to(rainBox, { opacity: 1, duration: 0.6 }, W.start);
+      tl.to(rainBox, { opacity: 0, duration: 0.6 }, W.end - 0.6);
+
+      /* 7. Pop emoji & callout */
+      E.pops.forEach((p) => {
+        const el = add(`<div class="pop">${p.e}</div>`);
+        el.style.left = p.x + "px"; el.style.top = p.y + "px";
+        tl.fromTo(el, { opacity: 0, scale: 0.3, rotation: -20 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.5)" }, p.t);
+        tl.to(el, { y: -25, rotation: p.wob || 8, duration: 0.6, yoyo: true, repeat: Math.max(1, Math.floor((p.end - p.t - 0.7) / 0.6)), ease: "sine.inOut" }, p.t + 0.35);
+        tl.to(el, { opacity: 0, scale: 0.6, duration: 0.25 }, p.end - 0.25);
+      });
+      E.callouts.forEach((c) => {
+        const el = add(`<div class="co"><i>${c.ic}</i>${c.text}</div>`);
+        el.style.left = c.x + "px"; el.style.top = c.y + "px";
+        show(el, c.t, c.end, { opacity: 0, scale: 0.6, y: 20 });
+      });
+
+      /* 8. Peta ETS penuh skrin */
+      const M = E.map;
+      const map = add(`<div id="map" class="full"><div class="grid"></div>
+        <svg width="1080" height="1920" style="position:absolute;left:0;top:0">
+          <path d="M60 1500 C 160 1380, 200 1250, 240 1120 S 260 880, 230 760 S 180 520, 150 360 L 60 240" fill="none" stroke="rgba(120,200,255,.18)" stroke-width="6" stroke-dasharray="2 18" stroke-linecap="round"/>
+          <line x1="80" y1="985" x2="900" y2="985" stroke="rgba(255,255,255,.18)" stroke-width="4" stroke-dasharray="18 14"/>
+          <path id="mp0" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+          <path id="mp" fill="none" stroke="#25d366" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="state" style="top:1010px">SELANGOR</div><div class="state" style="top:925px">PERAK</div>
+        <div id="mhead"><span class="ln script">perjalanan first time 🚆</span>
+          <span class="ln bold" style="font-size:58px">KL SENTRAL <span style="color:var(--green)">→</span></span>
+          <span class="ln bold" style="font-size:58px">KUALA KANGSAR</span></div>
+        <div id="mfoot"><span>🚆 ETS</span><span style="opacity:.5">•</span><span id="mstate">Selangor</span></div>
+        <div id="train">🚆</div></div>`);
+      const pts = M.path;
+      const d = "M" + pts.map((p) => p.join(" ")).join(" L ");
+      map.querySelector("#mp0").setAttribute("d", d);
+      const mp = map.querySelector("#mp"); mp.setAttribute("d", d);
+      const mlen = mp.getTotalLength(); mp.style.strokeDasharray = mlen;
+      const train = map.querySelector("#train"), mstate = map.querySelector("#mstate");
+      const mprog = { p: 0 };
+      const placeTrain = () => {
+        const pt = mp.getPointAtLength(mlen * mprog.p);
+        train.style.left = pt.x + "px"; train.style.top = pt.y + "px";
+        mp.style.strokeDashoffset = mlen * (1 - mprog.p);
+        mstate.textContent = pt.y < 985 ? "Perak" : "Selangor";
+      };
+      placeTrain();
+      const lenAt = (x, y) => { let best = 0, bd = 1e9; for (let l = 0; l <= mlen; l += 2) { const q = mp.getPointAtLength(l); const dd = (q.x - x) ** 2 + (q.y - y) ** 2; if (dd < bd) { bd = dd; best = l; } } return best / mlen; };
+      const T0 = M.start + 0.9, T1 = M.end - 1.6;
+      tl.to(map, { opacity: 1, duration: 0.4 }, M.start);
+      tl.fromTo("#mhead > .ln", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, stagger: 0.12, ease: "back.out(1.8)" }, M.start + 0.25);
+      tl.fromTo("#mfoot", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, M.start + 0.5);
+      tl.fromTo(train, { scale: 0 }, { scale: 1, duration: 0.35, ease: "back.out(2.5)" }, M.start + 0.5);
+      tl.to(mprog, { p: 1, duration: T1 - T0, ease: "power1.inOut", onUpdate: placeTrain }, T0);
+      M.stations.forEach((s) => {
+        const el = add(`<div class="st ${s.big ? "big" : ""}"><div class="d"></div><span>${s.name}</span></div>`, map);
+        el.style.left = s.x + "px"; el.style.top = s.y + "px"; el.style.marginTop = (s.big ? -24 : -17) + "px";
+        const f = lenAt(s.x, s.y);
+        // power1.inOut: cari masa bila kereta api sampai stesen
+        let tt = 0; for (let k = 0; k <= 400; k++) { const u = k / 400; if (gsap.parseEase("power1.inOut")(u) >= f) { tt = u; break; } }
+        const at = s.big && f < 0.05 ? M.start + 0.4 : T0 + tt * (T1 - T0);
+        tl.fromTo(el, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3, ease: "back.out(2)" }, at - 0.15);
+        tl.fromTo(el.querySelector(".d"), { scale: 1.8 }, { scale: 1, duration: 0.4, ease: "back.out(3)" }, at - 0.15);
+      });
+      map.appendChild(train); // tren sentiasa di atas titik stesen
+      tl.to(train, { boxShadow: "0 0 0 40px rgba(37,211,102,0)", duration: 0.9, repeat: 8, ease: "power1.out" }, T0);
+      tl.to(train, { scale: 1.35, duration: 0.3, yoyo: true, repeat: 1, ease: "power2.out" }, T1);
+      tl.to(map, { opacity: 0, duration: 0.4 }, M.end - 0.4);
+
+      /* 9. Sampai */
+      const A = E.arrive;
+      const arr = add(`<div class="abs title" style="top:420px"><span class="ln script">akhirnya…</span><span class="ln bold">SAMPAI! 📍</span>
+        <span class="ln"><span class="box g">KUALA KANGSAR</span></span>
+        <span class="ln script" style="font-size:54px;margin-top:14px">first time, tapi berbaloi 💚</span></div>`);
+      tl.fromTo(arr.children, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, stagger: 0.16, ease: "back.out(1.8)" }, A.start + 0.1);
+      tl.to(arr, { opacity: 0, duration: 0.3 }, D - 0.3);
+
+      /* 10. Subtitle — kumpulan ≤ maxWords, masa diagih ikut panjang perkataan dalam setiap tetingkap VO */
+      const subs = add(`<div id="subs"></div>`);
+      const MAXW = E.maxWords || 4;
+      E.vo.forEach(([a, b, text]) => {
+        const words = text.split(/\s+/).filter(Boolean);
+        const weight = words.map((w) => 0.6 + w.replace(/[^\p{L}\p{N}]/gu, "").length * 0.12 + (/[.,!?…]$/.test(w) ? 0.5 : 0));
+        const tot = weight.reduce((x, y) => x + y, 0);
+        let t = a; const timed = words.map((w, i) => { const s = t; t += (b - a) * weight[i] / tot; return { w, s, e: t }; });
+        const groups = []; let cur = [];
+        timed.forEach((x) => { cur.push(x); if (cur.length >= MAXW || /[.,!?…]$/.test(x.w)) { groups.push(cur); cur = []; } });
+        if (cur.length) groups.push(cur);
+        groups.forEach((g) => {
+          const el = add(`<div class="grp">${g.map((x) => `<span class="sw">${x.w}</span>`).join(" ")}</div>`, subs);
+          tl.set(el, { opacity: 1 }, g[0].s);
+          tl.set(el, { opacity: 0 }, g[g.length - 1].e);
+          g.forEach((x, i) => {
+            tl.set(el.children[i], { attr: { class: "sw on" } }, x.s);
+            tl.set(el.children[i], { attr: { class: "sw" } }, x.e);
+          });
+        });
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
