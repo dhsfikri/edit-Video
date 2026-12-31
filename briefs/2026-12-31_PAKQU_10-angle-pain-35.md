@@ -26,3 +26,9 @@ Pusingan 1 cadangan: 1, 7, 8.
 9. Tiada tempat mengadu — >80% kes bunuh diri lelaki (polis, 2020-Okt 2025). Kandungan kesedaran + talian bantuan SAHAJA, bukan iklan.
 10. Jadi ayah lambat — pemerhatian, tiada data
 Jambatan ke Pak Qu (1-4): "badan ni je modal yang tinggal". 5-8: CTA jumpa doktor.
+
+---
+# Pain KESIHATAN + MENTAL lelaki (research; belum dipilih)
+Kesihatan: 1 strok muda (12.7% pesakit bawah 45, registri 2017-2024) · 2 hati berlemak (32% lelaki, 2023) · 3 dialisis (28 orang sehari; 30% bawah 45) · 4 sakit pinggang (pemandu bas 60.4%, 2004-05) · 5 hormon lelaki turun (6% lelaki 40+; sumber lain 19%)
+Mental: 6 otak tak berhenti waktu tidur (54.7% pekerja tidur <7 jam) · 7 panic attack (tiada data Malaysia) · 8 murung lepas jadi ayah (12.4%, Gombak) · 9 takut buat ujian kesuburan (faktor lelaki 40-50%, LPPKN) · 10 senyum tapi kosong (~1 juta 16+ murung, NHMS 2023)
+Cadangan: no. 5, video kesedaran, CTA ujian darah. Jangan kata Pak Qu naikkan hormon. No. 3 jangan gandingkan dengan Pak Qu (herba tak terkawal antara punca kerosakan buah pinggang).
