@@ -56,3 +56,10 @@ Video cerita sahaja: tiada produk, nama jenama, babak katil atau janji.
 13-18 Suami: "...Abang penat je." / Isteri: "Itulah jawapan abang setiap kali."
 18-23 Isteri bangun, pergi. Suara hati: "Aku lagi sanggup dia ingat aku curang... daripada dia tahu aku malu."
 23-25 Teks: "Berapa lama lagi nak diam?"
+
+### 5 contoh berbeza untuk pain yang sama (rahsia/malu); belum diluluskan
+1. Outstation: dia angkat tangan dulu, semua puji rajin; sebenarnya lega tak payah balik.
+2. Anniversary: isteri buat surprise hotel; dia senyum, tangan sejuk.
+3. Klinik: nombor dipanggil, dia bangun dan balik. Kali ketiga.
+4. Telefon: pukul 2 pagi menaip, padam, menaip, padam. Isteri: "Pinjam phone jap."
+5. Duda: calon baik, keluarga setuju; dia yang batalkan.
