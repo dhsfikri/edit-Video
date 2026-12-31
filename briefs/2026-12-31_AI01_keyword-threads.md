@@ -19,3 +19,9 @@
 ## Nota
 - Percubaan 1 gagal (terlalu lama), percubaan 2 ditolak penapis keselamatan. Nama selebriti dikeluarkan dari dialog.
 - Trend cepat basi: post 31 Dis atau 1 Jan. Kalau lambat, buang keyword 3.
+
+## Revisi (draf v2, 22.8s)
+- Guna 2 klip AVG Bot: utama `job_CC-rJtxNe3pA_Vd4rez2qg` (blazer) + penutup `job_FM6KiyWruyLbMZyqqVHJcw` (polo, latar ungu) ikut arahan Sir.
+- Dibuang: sebutan "CTA" dan ayat "Tag dia...". Ayat pelajaran akhir ambil dari klip penutup ("soalan buat orang jawab").
+- Kerja edit: `projects/AI01/` (build_base.py -> build_overlay.py + overlay.html -> pipeline/compose.py). Klip asal tiada dalam repo.
+- Belum disahkan Sir: suara dua klip berbeza, "Link di bio", nombor siri TIPS JUALAN #02.
