@@ -23,3 +23,13 @@ Set pertama ikut funnel: TOFU penat balik kerja, jaga semua lupa diri · MOFU ke
 9-15 "Kerja, jem, tidur pun tak cukup. Badan sendiri, last sekali aku ingat."
 15-21 "Sekarang aku mula jaga balik. Tidur awal sikit, makan elok sikit. Pak Qu pun aku amalkan."
 21-25 "Abang pun selalu cakap 'kejap lagi'? Klik link bawah."
+
+**Arahan Sir:** TOFU fokus kepada PAIN. Satu video satu pain; produk tak dijual di TOFU (nama Pak Qu di hujung sahaja), penerangan produk pindah ke MOFU.
+Pain: (1) anak ajak main, tak larat (2) hujung minggu habis tidur (3) petang kerja dah kosong (4) dulu boleh, sekarang mengah (5) semua orang dijaga, diri sendiri tidak.
+
+## "Kejap lagi" v2, pain sahaja (20s, belum diluluskan)
+0-3 Anak: "Ayah, jom main!" / Ayah: "Haih... kejap lagi, ya."
+3-8 Anak tunggu dengan bola. Ayah (suara hati): "Semalam kejap lagi. Kelmarin pun kejap lagi."
+8-13 Anak main seorang. "Bukan tak nak. Badan ni dah habis kat tempat kerja."
+13-17 Anak: "Takpelah, ayah penat." (senyap 1s)
+17-20 "Abang pun macam ni? Follow, kita cerita." + teks kecil Pak Qu
