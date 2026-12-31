@@ -131,3 +131,13 @@ Penjanaan 3: job_6arrlDCptWArop3yKKXDUw (v8 + hook "35 kot", 5 kredit). Penjanaa
 | 16–20s | Aku | Okay, ngam. Aku ni memilih sikit kalau bab masuk badan. | Sachet dipusing dekat dengan mata; teks: Herba tradisional · Bersih |
 | 20–25s | Kawan | Grab offer hari ni. Tak menyesal la! | Kawan tunjuk ke kamera → packshot; teks: OFFER HARI NI · Klik link di bawah |
 Tempoh 25s supaya tiada ruang kosong.
+
+### v11 — satu lokasi: tangga (menunggu pengesahan; belum jana)
+Ayat sama seperti v10. Semua babak di tangga yang sama, satu kejadian bersambung; tiada meja, tingkap, periuk, kerusi atau packshot.
+| Masa | Visual |
+|---|---|
+| 0–5s | POV naik tangga, langkah makin berat, berhenti dan berpaut pada railing |
+| 5–13s | Kawan turun dari atas, berhenti di anak tangga depan, keluarkan sachet dari poket baju dan hulur; nama herba keluar sebagai teks |
+| 13–16s | Sachet di tangan aku, latar tangga; kawan angguk |
+| 16–20s | Sachet dibelek dekat dengan mata, masih di tangga |
+| 20–25s | Pandang semula ke kawan, dia tunjuk sachet; berakhir dengan sachet jelas di tangan |
