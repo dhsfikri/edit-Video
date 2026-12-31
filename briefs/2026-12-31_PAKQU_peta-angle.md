@@ -33,3 +33,14 @@ Pain: (1) anak ajak main, tak larat (2) hujung minggu habis tidur (3) petang ker
 8-13 Anak main seorang. "Bukan tak nak. Badan ni dah habis kat tempat kerja."
 13-17 Anak: "Takpelah, ayah penat." (senyap 1s)
 17-20 "Abang pun macam ni? Follow, kita cerita." + teks kecil Pak Qu
+
+**Teguran Sir:** pain sebelum ini tak desperate. Pain mesti ada KEHILANGAN / MALU / TAKUT, bukan sekadar penat. Skrip "Kejap lagi" diganti.
+Pain desperate: (1) anak lukis ayah tengah tidur (2) isteri: "abang dah tak sayang saya ke?" (tiada produk, tiada babak bilik) (3) setengah jam dalam kereta depan rumah (4) kerja diberi pada budak baru (5) takut tak sempat tengok anak besar.
+
+## "Lukisan" (22s, belum diluluskan)
+0-3 Anak: "Cikgu suruh lukis keluarga."
+3-8 Ayah: "Eh, cantiknya. Ni ibu, ni adik... ayah mana?"
+8-11 Anak tunjuk sofa: "Ni ayah. Ayah tidur."
+11-14 senyap; semua dalam lukisan main di luar kecuali ayah
+14-19 Ayah (suara hati): "Aku kerja mati-matian untuk dia orang. Tapi yang dia ingat... aku tidur."
+19-22 Teks: "Anak awak akan lukis awak macam mana?"
