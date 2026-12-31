@@ -5,8 +5,9 @@ description: Jana video AI (AVG Bot / Muse 2.0) untuk iklan dan video lakonan, c
 
 # Skill: Generate Video AI — Sir Dharma
 
-**Versi:** 1.0 (2026-12-31)
+**Versi:** 1.1 (2026-12-31)
 **Changelog:**
+- 1.1 — Keputusan Sir: placement dijana AI tak natural. Produk ditampal masa edit, bukan dijana.
 - 1.0 — Versi pertama, dari PAKQU01–04.
 
 > **WAJIB baca `LOG.md` dulu** (apa jadi, apa tak jadi) sebelum tulis prompt.
@@ -36,8 +37,8 @@ description: Jana video AI (AVG Bot / Muse 2.0) untuk iklan dan video lakonan, c
 ### 3. Pilih mode (Muse 2.0)
 | Situasi | Mode |
 |---|---|
-| Tiada produk | `t2v` |
-| Ada produk | `i2v` + **gambar paket sebenar** `projects/PAKQU02/rujukan/sachet-pakqu.jpg` (dikecilkan 160px, data URI) |
+| Tiada produk, **atau produk sekadar placement** | `t2v`, tanpa paket dalam prompt; tampal paket masa edit (bahagian 8) |
+| Orang mesti pegang/hulur produk | `i2v` + **gambar paket sebenar** `projects/PAKQU02/rujukan/sachet-pakqu.jpg` (dikecilkan 160px, data URI) |
 | Sambung/betulkan separuh akhir dengan pelakon sama | `extend` + `source_job_id` (sumber ≤ 30s; fail siap = klip asal + sambungan) |
 | `r2v` (rujukan video) | **Elak untuk produk**; paket dan muka pernah lari |
 
@@ -51,7 +52,8 @@ Mula dari `prompt-template.md`. Simpan dalam `projects/<ID>/prompt.md` sebelum j
 - [ ] Panggilan khas dikunci ("bang" hanya isteri sebut)
 - [ ] CTA dan punchline dipisahkan dengan shot baru + senyap
 - [ ] Sebutan perkataan susah (KL, Safed Musli, Pak Qu = "Pak Ku")
-- [ ] Produk prop sahaja: tiada orang makan/buka; tak jadi frame pertama
+- [ ] Placement: JANGAN tulis produk dalam prompt; tinggalkan ruang kosong untuk tampal (bawah kiri, atas y 1440)
+- [ ] Kalau dipegang: tiada orang makan/buka; tak jadi frame pertama
 - [ ] Kedudukan pemandu kanan, loghat Malaysia bukan Indonesia, tiada muzik/teks
 - [ ] Semak skrip lawan prompt baris demi baris: tiada ayat hilang, tertukar atau berulang
 
@@ -83,6 +85,7 @@ Whisper sahaja tak cukup untuk nama herba: minta Sir dengar pada saat yang diseb
 
 ### 8. Edit → hantar → simpan
 1. Salin `projects/PAKQU04/build.py` sebagai asas: `prep` → `pipeline/cut.py` → `final` → `motion/overlay-produk` → `pipeline/compose.py`. Peraturan lain ikut skill `tiktok-edit`.
+   - **Tampal produk:** gambar paket sebenar, keluar hanya bila disebut dan masa CTA, tak tutup muka. Video lama yang ada paket AI: crop paket keluar dulu.
 2. QC: `pipeline/safezone_qc.py`, -14 LUFS, butang/subtitle tak tutup muka atau paket.
 3. Hantar **draf**; final selepas Sir setuju. Kemudian thumbnail (`tiktok-thumbnail`, `theme` Pak Qu).
 4. Drive folder "Video Ads Pak Qu" (id dalam `CLAUDE.md`): fail > ~7 MB ditolak connector → upload salinan `_ringan.mp4` (~1540 kbps, 2-pass) + thumbnail; fail penuh dihantar dalam chat.

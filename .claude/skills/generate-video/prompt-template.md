@@ -1,5 +1,5 @@
 # Template prompt (Muse 2.0)
-Ganti `<...>`. Prompt penuh yang pernah diguna: `projects/PAKQU02|03|04/prompt.md`.
+Ganti `<...>`. **Produk placement: buang perenggan PRODUCT, guna `t2v`, tampal paket masa edit** (placement AI tak natural). Prompt penuh yang pernah diguna: `projects/PAKQU02|03|04/prompt.md`.
 
 ## A. Klip utama (t2v / i2v, sasaran ≤ 6 giliran)
 ```
@@ -25,7 +25,7 @@ AUDIO: clear close dialogue, light <ambience>. No music.
 
 AVOID: on-screen text, subtitles, other logos or brand names, readable signboards or number plates, extra sachets, extra fingers, changing faces or clothes, extra people, laughing, exaggerated acting, anyone swallowing or holding the product.
 ```
-Tanpa produk: buang perenggan PRODUCT dan guna `t2v`.
+Perenggan PRODUCT hanya untuk video yang orang memang pegang/hulur paket.
 Kalau produk perlu dipegang: tukar "prop only" kepada siapa pegang, "by the edges, fingers never cover the portrait or the words PAK QU", dan tambah PRODUCT LOCK dari `projects/PAKQU02/prompt.md`.
 
 ## B. Sambungan (extend, ≤ 3 giliran, 15s)

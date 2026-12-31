@@ -16,7 +16,7 @@ Tindakan: ...
 ## Ringkasan: apa JADI
 | Cara | Bukti |
 |---|---|
-| Gambar paket sebenar + `i2v`: paket ikut rupa asal | PAKQU02 jana 1, PAKQU04 jana 1–2 |
+| Gambar paket sebenar + `i2v`: **rupa** paket ikut asal (letaknya tetap tak natural, lihat bawah) | PAKQU02 jana 1, PAKQU04 jana 1–2 |
 | `extend` 15s dengan 3 giliran: semua ayat, suara dan orang betul, pelakon kekal | PAKQU04 jana 3 |
 | Shot seorang + tulis siapa tiada: "Adik je tak tahu" jadi betul | PAKQU04 jana 2 (0–15.7s) |
 | "Dulu," + arahan mula ayat perlahan: ayat "KL ke Kelantan" lengkap | PAKQU04 jana 2 |
@@ -29,6 +29,7 @@ Tindakan: ...
 |---|---|---|
 | 12 giliran satu klip: suara tertukar, ayat bercampur di separuh akhir | PAKQU04 jana 1 & 2 | Bahagi klip + `extend` |
 | Tambah peraturan panjang dalam prompt TIDAK menyelesaikan masalah itu | PAKQU04 jana 2 | Kurangkan giliran, bukan tambah ayat |
+| **Product placement dijana AI: tak natural** (keputusan Sir). Paket berdiri sendiri, terlalu besar, sentiasa menghadap kamera | PAKQU03 placement, PAKQU04 semua jana | Jana TANPA produk, tampal gambar paket sebenar masa edit |
 | `r2v` untuk kekalkan paket: songkok hilang, warna lari, kawan jadi orang lain | PAKQU02 jana 2 | `i2v` + gambar paket |
 | Prompt ditolak penapis keselamatan | PAKQU02 jana 3 | Ubah prompt; bahagian yang mencetuskan tidak diketahui |
 | Terlalu sikit ayat: rasa kosong | PAKQU02 jana 1 | Skrip lebih padat |
@@ -41,7 +42,7 @@ Tindakan: ...
 Job: job_bBA0l_R9ocDV7SDeGP5mUg · extend dari jana 2 · 15s · 5 kredit
 Ubah: 12 giliran → 3 giliran; "Kena rebus ke?" dan "Tak payah" dibuang; punchline anak selepas 1s senyap.
 Jadi: semua ayat, suara dan mulut betul; paket betul; fail balik 45s (30 + 15).
-Tak jadi: "Safed" masih didengar "Safet" (ayat ini dari jana 2).
+Tak jadi: **placement paket atas bonet tak natural** (Sir, selepas final); "Safed" masih didengar "Safet" (ayat ini dari jana 2).
 Tindakan: jana 2 (0–15.95s) + jana 3 → draf v1 → **FINAL** `20261231_sejam-dah-pancit.mp4`.
 
 ### 2026-12-31 PAKQU04 jana 2 — 🟡 SEBAHAGIAN
@@ -60,7 +61,7 @@ Silap semakan: mulut suami pada "Herba la, bang" **terlepas**, Sir yang jumpa. S
 ### 2026-12-31 PAKQU03 versi placement — 🟡 dijana, belum diedit
 Job: job_kO8TVbTrpANYG19YrdXomQ · i2v · 30s · 5 kredit
 Ubah: tambah satu paket atas meja; dialog masalah ditukar kepada tidur/tenaga supaya tiada kaitan seksual dengan produk.
-Tak jadi: paket terkeluar dari gambar masa CTA.
+Tak jadi: **placement tak natural** (Sir): paket paling terang atas meja sepanjang video; terkeluar dari gambar masa CTA.
 
 ### 2026-12-31 PAKQU03 "Kawan Aku Lah" — ✅ JADI
 Job: job_1fpxaxmfZPzdS2JQWj73aA · t2v · 30s · 5 kredit
@@ -105,6 +106,9 @@ Tak jadi: banyak senyap; dipotong supaya laju.
 | PAKQU02 | Hook v1 tak sampai; terlalu banyak info; meja/periuk/kerusi; "rebus-rebus" | POV tangga, "Haih... Aku ni baru 35 kot", satu lokasi, "bancuh-bancuh" |
 | PAKQU03 | "Abang Penat": sedih, boleh diagak; CTA "tag kawan"; babak doktor di saat 15 | "Kawan aku lah", CTA man to man, doktor di saat 7, kiasan "enjin dah mati" |
 | PAKQU04 | Hook tak punch; "4 jam baru Temerloh" tak sampai isu tenaga | "Dulu 8 jam steady. Sekarang sejam dah pancit" |
+
+## Maklum balas Sir selepas final
+- 2026-12-31: "Produk placement pun tak jadi. Placement tak natural. Kalau dengan yg sedia ada, bagi edit tampal jer." Log asal tersalah tanda placement sebagai jadi; dibetulkan. Punca dalam prompt: paket disuruh "stands upright", "front facing the camera", "clearly visible" pada setiap shot.
 
 ## Log teknikal
 | Isu | Penyelesaian |
