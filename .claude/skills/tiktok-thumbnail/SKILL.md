@@ -5,8 +5,9 @@ description: Buat thumbnail TikTok gaya COVER (standard brand kit Sir Dharma) da
 
 # Skill: Thumbnail Cover + Caption — Sir Dharma
 
-**Versi:** 1.0 (2026-11-04)
+**Versi:** 1.1 (2026-12-31)
 **Changelog:**
+- 1.1 — Pilihan `theme` (warna jenama lain, cth Pak Qu), `free` (gambar boleh turun bawah band), `episode`/`callout` boleh dibuang. Contoh: `projects/PAKQU04/thumb.json`.
 - 1.0 — Gaya cover diluluskan Sir (band hijau gelap, headline Anton penuh lebar, 1 keyword kuning, muka besar, 1 callout).
 
 > Rujukan: `BRANDKIT.md` §6. Brief konsep ringkas kepada Sir dulu (teks headline, frame, callout) — tunggu approval.
