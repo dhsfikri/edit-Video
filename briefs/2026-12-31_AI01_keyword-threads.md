@@ -1,6 +1,6 @@
 # Brief: 3 keyword trending untuk Threads (video AI, AVG Bot)
 
-**Status:** Skrip & 3 keyword diluluskan Sir (2026-12-31). Video belum dijana.
+**Status:** FINAL, diluluskan Sir (2026-12-31). Fail: 20261231_3-keyword-threads.mp4
 **Objektif:** seller di Threads belajar guna keyword trending + soalan. CTA ebook "Sale Pertama dari Threads", kod EARLYBIRD (RM10.70).
 **Format:** 9:16, lebih kurang 45s, muka & suara Sir (rujukan dimuat naik oleh Sir di AVG Bot), label kandungan AI dihidupkan masa post.
 **Model:** Muse 2.0, 720p. Bahagian 1 = i2v 22s. Bahagian 2 = extend 23s. 5 kredit setiap satu.
