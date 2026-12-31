@@ -104,7 +104,7 @@ Penjanaan 2: job_87sTnZZrK4zGfqI8x146Lg (v7, 30s, r2v, 5 kredit).
 Satu suara lelaki, tangan pegang sachet dan lokasi bertukar; tiada watak kawan. 30s.
 | Masa | Flow rujukan | Ayat | Visual |
 |---|---|---|---|
-| 0–5s | Keinginan + halangan | Mesti abang nak steady macam dulu kan? Tapi baru satu tingkat tangga, dah cari kerusi. | POV tangga, kerusi |
+| 0–5s | Keinginan + halangan | (keluhan panjang) Haih... penatnya. Baru satu tingkat, dah cari kerusi. Abang pun macam ni ke? | POV tangga, tangan berpaut pada railing, terduduk di kerusi. Headline: HAIH... PENATNYA! |
 | 5–11s | Produk + senang guna | Nak mula jaga badan, cuba kenal Pak Qu ni. Nak ambil pun senang, dah siap dalam kapsul, tak payah rebus. | Tangan pegang sachet di serambi rumah kayu; kapsul di tapak tangan |
 | 11–18s | Bahan | Pak Qu ni daripada herba tradisional: Tongkat Ali, Ginseng dengan Safed Musli. | Meja kayu, close-up setiap herba |
 | 18–22s | Keyakinan | Bersih, tak leceh, dan dah ada sejak 1989. | Tangan pegang sachet di tepi tingkap |
