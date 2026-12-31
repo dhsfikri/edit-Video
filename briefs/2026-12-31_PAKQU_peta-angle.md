@@ -44,3 +44,15 @@ Pain desperate: (1) anak lukis ayah tengah tidur (2) isteri: "abang dah tak saya
 11-14 senyap; semua dalam lukisan main di luar kecuali ayah
 14-19 Ayah (suara hati): "Aku kerja mati-matian untuk dia orang. Tapi yang dia ingat... aku tidur."
 19-22 Teks: "Anak awak akan lukis awak macam mana?"
+
+**Teguran Sir:** penat kerja / anak / petang lesu itu normal, BUKAN desperate. Semua pain sebelum ini dan "Lukisan" dibatalkan. Pain sebenar = rahsia suami yang dia tak sanggup mengaku. Ujian: "sanggup dia cerita kat kawan? kalau sanggup, tak desperate."
+Pain: (1) isteri sangka ada orang lain (2) tunggu isteri tidur baru masuk (3) isteri dah berhenti tanya (4) laci penuh benda yang dah dicuba (5) gelak paling kuat bila kawan bergurau.
+Video cerita sahaja: tiada produk, nama jenama, babak katil atau janji.
+
+## "Orang lain" (25s, belum diluluskan)
+0-3 Isteri: "Abang ada perempuan lain ke?"
+3-7 senyap. Isteri: "Cakap je. Saya dah penat teka."
+7-13 Suami (suara hati): "Tak ada. Demi Allah tak ada. Tapi macam mana aku nak cakap hal sebenar?"
+13-18 Suami: "...Abang penat je." / Isteri: "Itulah jawapan abang setiap kali."
+18-23 Isteri bangun, pergi. Suara hati: "Aku lagi sanggup dia ingat aku curang... daripada dia tahu aku malu."
+23-25 Teks: "Berapa lama lagi nak diam?"
