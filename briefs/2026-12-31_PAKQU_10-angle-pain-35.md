@@ -12,3 +12,17 @@ Ujian Sir: pain mesti ada akibat besar (duit, sakit, maut, hilang kawalan).
 10. Duit habis kat produk tipu — dari video pesaing, tiada statistik
 Angka dari petikan carian; sahkan di sumber sebelum masuk iklan. Pak Qu tak boleh ditunjuk sebagai penyelesaian penyakit, microsleep atau fungsi seksual.
 Pusingan 1 cadangan: 1, 7, 8.
+
+---
+# GANTI: 10 pain BARU dari research (senarai atas ditolak Sir sebab ulang pain Sir sendiri)
+1. Muflis — umur 35-44 paling ramai, 39.76% (The Star, Nov 2026); lelaki ~72%
+2. Mak ayah sakit serentak dengan yuran anak — 73% keluarga tak mampu bil perubatan RM5,000 tanpa pinjam (BCG, Apr 2026)
+3. Kena buang kerja — 52,607 hilang kerja sampai pertengahan Julai 2026
+4. Tua pun tak boleh berhenti kerja — 61% ahli aktif KWSP belum capai simpanan asas (Jun 2026)
+5. Gout — kajian klinik 421 pesakit, 90.4% lelaki; mula umur 30-60
+6. Berdengkur, isteri pindah bilik — 47.3% dewasa kerap berdengkur (kajian 2007)
+7. Bangun kencing malam — 57.3% dewasa; 25.2% cari rawatan (2021)
+8. Boroi — hampir 60% pekerja obes (PERKESO)
+9. Tiada tempat mengadu — >80% kes bunuh diri lelaki (polis, 2020-Okt 2025). Kandungan kesedaran + talian bantuan SAHAJA, bukan iklan.
+10. Jadi ayah lambat — pemerhatian, tiada data
+Jambatan ke Pak Qu (1-4): "badan ni je modal yang tinggal". 5-8: CTA jumpa doktor.
