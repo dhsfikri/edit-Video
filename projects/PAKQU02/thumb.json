@@ -1,0 +1,16 @@
+{
+ "photo": "frames/PAKQU02.png",
+ "free": true,
+ "theme": {
+  "rgb": "4,38,42",
+  "accent": "#3fd0cf"
+ },
+ "series": "PAK QU",
+ "fx": 660,
+ "fy": 470,
+ "scale": 1.15,
+ "faceY": 1250,
+ "kicker": "naik tangga je…",
+ "line1": "BARU 35",
+ "line2": "DAH [SEMPUT?]"
+}

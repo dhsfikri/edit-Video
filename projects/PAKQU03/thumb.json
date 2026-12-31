@@ -1,0 +1,16 @@
+{
+ "photo": "frames/PAKQU03.png",
+ "free": true,
+ "theme": {
+  "rgb": "4,38,42",
+  "accent": "#3fd0cf"
+ },
+ "series": "MAN TO MAN",
+ "fx": 486,
+ "fy": 758,
+ "scale": 1.4,
+ "faceY": 1290,
+ "kicker": "weh, nak tanya…",
+ "line1": "BUKAN AKU",
+ "line2": "[KAWAN AKU]"
+}

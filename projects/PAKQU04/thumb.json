@@ -1,0 +1,16 @@
+{
+ "photo": "frames/PAKQU04.png",
+ "free": true,
+ "theme": {
+  "rgb": "4,38,42",
+  "accent": "#3fd0cf"
+ },
+ "series": "PAK QU",
+ "fx": 470,
+ "fy": 660,
+ "scale": 1.15,
+ "faceY": 1290,
+ "kicker": "dulu 8 jam steady…",
+ "line1": "SEJAM DRIVE",
+ "line2": "DAH [PANCIT]"
+}
