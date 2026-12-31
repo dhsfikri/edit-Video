@@ -27,3 +27,5 @@ Lelaki memancing tepi sungai, petang. Lawak motor ditukar kepada memancing; anal
 
 ## v3 - dua jana (18s + 20s), siap ±33-35s
 Ayat sama seperti v2 kecuali "tanya kami dulu" -> "tanya doktor dulu". Produk ditampal masa edit. Prompt & semakan: projects/PAKQU05/prompt.md. Menunggu "jana".
+
+v4 (Sir): dia pegang paket Pak Qu masa jana (i2v + gambar paket); ayat tak berubah. Menunggu "jana".

@@ -110,6 +110,8 @@ Tak jadi: banyak senyap; dipotong supaya laju.
 ## Maklum balas Sir selepas final
 - 2026-12-31: "Produk placement pun tak jadi. Placement tak natural. Kalau dengan yg sedia ada, bagi edit tampal jer." Log asal tersalah tanda placement sebagai jadi; dibetulkan. Punca dalam prompt: paket disuruh "stands upright", "front facing the camera", "clearly visible" pada setiap shot.
 
+- 2026-12-31: untuk PAKQU05 Sir pilih watak **pegang** paket (bukan paket berdiri sendiri). Belum dijana.
+
 ## Log teknikal
 | Isu | Penyelesaian |
 |---|---|
