@@ -30,3 +30,13 @@ AVOID: on-screen text, subtitles, logos, brand names, readable signboards, cigar
 
 ## Semak lepas jana
 Mulut ikut orang yang betul · muka/baju sama setiap shot · loghat Malaysia · ayat "enjin dah mati" jelas · Joe pandang kamera pada CTA · tiada tulisan pelik
+
+---
+# Versi placement (Pak Qu atas meja, tidak disebut)
+i2v, @Image1 = projects/PAKQU02/rujukan/sachet-pakqu.jpg (dikecilkan 160px). Job: job_kO8TVbTrpANYG19YrdXomQ
+Prompt sama dengan Versi 1 kecuali:
+- 3-7s Man: "Pagi-pagi... baru start, enjin dah mati."
+- 7-11s Joe: "Tidur tak cukup kot?" Man: "Cukup. Lapan jam." Joe: "Kawan aku pun lapan jam."
+- Satu sachet turquoise bersandar pada kotak tisu di tengah meja, depan menghadap kamera, tiada orang pegang/sebut; jelas masa CTA.
+- Teks "Hampir 1 dalam 3" TIDAK digunakan (angka pasal ED).
+Versi 1 (tanpa produk): job_1fpxaxmfZPzdS2JQWj73aA
