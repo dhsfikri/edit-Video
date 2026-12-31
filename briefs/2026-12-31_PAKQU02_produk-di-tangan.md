@@ -31,3 +31,16 @@ Jumlah 15 kredit (RM1.50); had maksimum dengan ulangan 30 kredit (RM3).
 
 ## 6. Pematuhan
 Tiada dakwaan rawat/tambah tenaga/selamat; tiada testimoni; label AI dihidupkan.
+
+---
+## Revisi
+### v2 — konsep POV (menggantikan skrip bahagian 3; menunggu approval)
+Sir: hook v1 tak sampai; mahu gaya POV. Kamera = mata lelaki 38 tahun, nampak tangan sahaja. Teks hook: "POV: umur 38, lif rosak".
+| Masa | Suara hati (lelaki) | Apa yang mata nampak |
+|---|---|---|
+| 0–4s | Alamak, lif rosak. Dulu tiga tingkat ni, kacang je. | Tangan tekan butang lif, tak menyala; pandang ke tangga |
+| 4–8s | Sekarang baru satu tingkat, dah cari kerusi. | Tangan pegang railing, langkah makin perlahan, nampak kerusi |
+| 8–13s | Kawan ofis gelak. Lepas tu dia hulur ni. Pak Qu. | Tangan kawan hulur paket |
+| 13–19s | Makanan tambahan untuk lelaki. Ada [BAHAN 1], [BAHAN 2]. Sejak 1989. | Paket dibelek dekat dengan mata |
+| 19–25s | Umur naik, badan kena jaga. Nak tahu lanjut, tekan link kat bawah. | Paket masuk beg kerja; packshot sebenar + CTA |
+Tiada babak "lepas makan terus kuat naik tangga" (dakwaan kesan). Kos kekal: 5 gambar (10) + 1 video (5) = 15 kredit.
