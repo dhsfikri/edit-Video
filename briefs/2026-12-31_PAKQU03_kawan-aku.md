@@ -1,8 +1,8 @@
-# PAKQU03 "Kawan Aku Lah..." (TOFU, tanpa produk/jenama) - skrip v4, menunggu kelulusan
+# PAKQU03 "Kawan Aku Lah..." (TOFU, tanpa produk/jenama) - skrip v5, menunggu kelulusan
 (v1 "Abang Penat" ditolak: tak best. Slow, sedih, boleh diagak.)
 ~30s, 9:16, kedai mamak malam, 4 lelaki 38-45 (Man, Joe, Bob, Din) + pekerja kedai. Lakonan selamba, muka serius.
 0-3   Man (bisik): "Weh, nak tanya. Kawan aku lah..."
-3-7   Joe: "Kenapa kawan kau?" Man: "Dia... dah tak boleh sangat dengan bini dia."
+3-7   Joe: "Kenapa kawan kau?" Man: "Dengan bini dia... baru start, enjin dah mati."
 7-11  Joe: "Dah jumpa doktor?" Man: "Dia malu." Joe: "Jom, aku teman. Kawan aku pun nak pergi."
 11-12 Senyap. Man pandang Joe. Sudu berhenti kacau.
 12-14 Bob: "Kawan aku pun sama." Din angguk.
@@ -14,3 +14,4 @@ Angka: 31.6%, NHMS 2019, lelaki 18+ (PMC10700487).
 Penjanaan: Muse 2.0, 5 kredit. Risiko: 5 pelakon bercakap, mulut/suara boleh tertukar. Label AI dihidupkan.
 v3: CTA Sir (klik butang, sembang man to man) masuk; CTA "tag kawan" dibuang supaya satu CTA sahaja.
 v4: babak doktor dinaikkan ke saat 7 (arahan Sir: 10 saat pertama paling penting), dialog dipendekkan.
+v5: masalah dijelaskan (arahan Sir) guna kiasan enjin. Pilihan lain: "bateri dah kong" / "dah tak mampu bagi nafkah batin".
