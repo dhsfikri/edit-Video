@@ -13,3 +13,10 @@ Jana hanya selepas Sir sahkan skrip dan cakap "jana".
 0–8s cold open (klip testimoni dari 71–79s dipotong ke depan) → flash → 8–28s masalah → 28–45s empati + punca (stres, kerja, tidur, makan) → 45–56s kenalkan produk + bilangan pengguna → 57–79s manfaat + testimoni → 80–99s formula, QR original, cara makan → 100–135s upsell → 136–157s CTA "ambil yang original, klik butang".
 Ambil: cold open, normalkan umur, malu → empati, sebab harian, bantahan barang tiruan, panggilan terus kepada penonton.
 JANGAN tiru: mati pucuk / keras / tempoh / hubungan pasangan / janji kesan (tuntutan seksual dilarang).
+
+## Rujukan 2: Jamu Paktam "Nak Makan Macam Mana?" (FB, 149s, 9:16, orang sebenar)
+Format FAQ/bantahan: satu soalan pembeli jadi hook, produk dibuka di tangan dari frame pertama.
+0–10s soalan + pecahkan salah faham ("makan siang, malam terus Superman? tak") → 10–20s apa produk ni (herba, warisan) → 20–32s cara makan + cara mula untuk orang baru → 32–50s masalah teruk → 50–66s turunkan jangkaan (badan lain-lain) → 66–81s analogi kereta "tetap kena tukar minyak hitam" → 81–127s upsell krim + cara guna + gurauan → 127–139s barang tiruan, tunjuk pek original → 139–149s CTA + ayat penutup kenyit "Tak gitu bang?"
+Teknik: ±37 shot (purata ±4s); ±36% close-up tangan/produk; bingkai jenama kekal atas+bawah; subtitle putih 2 baris; punch-in saiz muka; flash oren tukar topik.
+Ambil: hook soalan, produk sebenar di tangan, jangkaan jujur, analogi kereta, bukti original.
+JANGAN tiru: "keras", "tiang elektrik", "30 minit ke atas", "senjata", dos (ikut label sahaja), janji "sampai nampak perubahan".
