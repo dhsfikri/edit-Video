@@ -37,8 +37,9 @@ Setiap kali nak mula edit video baru (atau ubah besar pada video sedia ada):
 - `Folder Video/Aset` (id 1BvpjU99Can-NpRC2qbW4_pzIRQbdShGq):
   - `01 Intro` (1LAPSkDfYMTDljeh9k2dsTFtIVBeSuwwD) · `02 B-Roll` (1DI7CBy7abVmU4Kj0brD94chd5jXwTDDI)
   - `03 Outro` (19Zucgqv_279GQ27CzY7muqMQ3-tZElWy) · `04 Iklan 2s` (1ZFuMen20VBMqrRmI5WncmWC9TgFwLM9r)
+- `Pak Qu - Kapsul Herba Lelaki/Video Ads Pak Qu` (1mzszhB_f6Ij8Q22KQAxmkRxnuhKlnZnh) — final video iklan Pak Qu
 - Baca/senarai fail: Google Drive connector. **Download** fail besar: `https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t` (folder perlu "Anyone with the link").
-- **Upload** video ke Drive melalui connector TIDAK praktikal (kandungan mesti dihantar inline). Hantar fail kepada Sir (zip), Sir upload ke folder yang betul.
+- **Upload** video ke Drive melalui connector: had lebih kurang 7 MB sefail (video final biasanya lebih besar). Hantar fail kepada Sir (zip), Sir upload ke folder yang betul.
 - Sumber asal semua aset (template HyperFrames) ada dalam repo `motion/` — boleh render semula bila-bila.
 
 ## Rujukan
