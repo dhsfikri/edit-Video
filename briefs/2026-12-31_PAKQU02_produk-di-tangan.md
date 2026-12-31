@@ -98,3 +98,15 @@ Penjanaan 1: job_fnY_aWonaAvp95XZn_kXdw (5 kredit). Visual diterima sebagai baha
 | 9–16s | Tongkat Ali, Ginseng, Safed Musli. Tiga herba tradisional dalam satu kapsul. Bersih, tak payah rebus, tak pahit. | Close-up setiap herba → kapsul → sachet |
 | 16–20s | Satu pek sepuluh biji. Nak offer hari ni? Klik link kat bawah. | Sachet di tangan → packshot |
 Kaedah: jana 1 lagi (5 kredit) dengan suara padat + shot baru, digabung dengan shot terbaik penjanaan 1.
+Penjanaan 2: job_87sTnZZrK4zGfqI8x146Lg (v7, 30s, r2v, 5 kredit).
+
+### v8 — ikut flow video rujukan (Sir hantar semula rujukan; menunggu approval)
+Satu suara lelaki, tangan pegang sachet dan lokasi bertukar; tiada watak kawan. 30s.
+| Masa | Flow rujukan | Ayat | Visual |
+|---|---|---|---|
+| 0–5s | Keinginan + halangan | Mesti abang nak steady macam dulu kan? Tapi baru satu tingkat tangga, dah cari kerusi. | POV tangga, kerusi |
+| 5–11s | Produk + senang guna | Nak mula jaga badan, cuba kenal Pak Qu ni. Nak ambil pun senang, dah siap dalam kapsul, tak payah rebus. | Tangan pegang sachet di serambi rumah kayu; kapsul di tapak tangan |
+| 11–18s | Bahan | Pak Qu ni daripada herba tradisional: Tongkat Ali, Ginseng dengan Safed Musli. | Meja kayu, close-up setiap herba |
+| 18–22s | Keyakinan | Bersih, tak leceh, dan dah ada sejak 1989. | Tangan pegang sachet di tepi tingkap |
+| 22–30s | Promo + link | Sekarang ada offer hari ni tau. Nak dapatkan Pak Qu dengan harga berbaloi? Cepat-cepat klik link kat bawah. | Sachet di tangan di halaman, kemudian berdiri atas meja → packshot |
+"Memang selamat" dan "tak payah risau, amalkan je" dalam rujukan tidak ditiru. Kos 5 kredit; shot terbaik penjanaan 1 dan 2 diguna semula.
