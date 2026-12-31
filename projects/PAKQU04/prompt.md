@@ -77,7 +77,7 @@ All dialogue in casual Malaysian Malay with a Malaysian accent, not Indonesian. 
 [25.5-26.3s] Silence. Nobody speaks.
 [26.3-30s] New shot: close-up of Anak leaning his head out of the parked car's open side window, face clearly visible, the sachet on the bonnet still in frame. Only the boy speaks, in his child voice, slowly and clearly. ANAK says: "Ayah... sekarang adik nak kencing." Behind him Ayah, mouth closed, slowly closes his eyes. The boy never says anything about a button.
 
-DIALOGUE RULES: there are exactly 11 spoken lines, in this order. Never repeat, merge, shorten or swap a line. The voice always comes from the person whose face is on screen.
+DIALOGUE RULES: there are exactly 12 spoken lines, in this order. Never repeat, merge, shorten or swap a line. The voice always comes from the person whose face is on screen.
 
 PRONUNCIATION: "KL" is said as two English letters, "kay-el". "Safed" is two syllables, "SAH-fed", ending in a clear D sound, never "Safiq". "Musli" is "MOOS-lee". "supplemen" is "sup-li-men". "dalam paket ni" is "dah-lam pah-ket nee". "sekarang" is "suh-kah-rang". "kencing" is "kun-ching".
 
