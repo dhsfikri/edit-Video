@@ -13,3 +13,13 @@ Peraturan: 1 video = 1 orang, 1 masalah, 1 angle. Struktur 6 bahagian (`template
 | 8 | Pengguna sebenar | Semua | Petikan testimoni sebenar | testimoni + izin + semakan LIU |
 
 Pusingan 1 (cadangan): angle 1, 2, 3. Satu hook setiap satu; yang menang baru dibuat 3 hook.
+
+**Arahan Sir (31/12):** isu nombor MAL di-skip dulu; jangan diulang dalam setiap jawapan. Angle yang bergantung padanya (5, 6) diketepikan. Ayat fungsi guna ayat yang memang tercetak pada sachet.
+Set pertama ikut funnel: TOFU penat balik kerja, jaga semua lupa diri · MOFU kenal 3 herba · BOFU soalan sebelum beli, offer.
+
+## Skrip draf TOFU 1 "Kejap lagi" (25s, belum diluluskan)
+0-3 Anak: "Ayah, jom main!" / Ayah: "Haih... kejap lagi, ya."
+3-9 Ayah (suara hati): "Semalam pun aku cakap kejap lagi. Baru 35 kot."
+9-15 "Kerja, jem, tidur pun tak cukup. Badan sendiri, last sekali aku ingat."
+15-21 "Sekarang aku mula jaga balik. Tidur awal sikit, makan elok sikit. Pak Qu pun aku amalkan."
+21-25 "Abang pun selalu cakap 'kejap lagi'? Klik link bawah."
