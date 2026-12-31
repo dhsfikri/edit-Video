@@ -1,104 +1,125 @@
 {
- "base": "/tmp/claude-0/s/961657577157/scratchpad/w2/base.mov",
- "out": "/tmp/claude-0/s/961657577157/scratchpad/w2/PAKQU02_draf_v1.mp4",
- "fps": 30,
- "insert": {
-  "at": 16.147,
-  "dur": 2.157
- },
+ "base": "/tmp/claude-0/s/961657577157/scratchpad/w5/base.mov",
+ "out": "/tmp/claude-0/s/961657577157/scratchpad/w5/PAKQU02_draf_v1.mp4",
+ "fps": 24,
  "broll": [
   {
-   "src": "/tmp/claude-0/s/961657577157/scratchpad/w2/pack.mp4",
-   "start": 16.166666666666668,
-   "dur": 2.6
+   "src": "/tmp/claude-0/s/961657577157/scratchpad/w5/tongkat.mp4",
+   "start": 7.75,
+   "dur": 0.8333
+  },
+  {
+   "src": "/tmp/claude-0/s/961657577157/scratchpad/w5/ginseng.mp4",
+   "start": 8.5833,
+   "dur": 0.8334
+  },
+  {
+   "src": "/tmp/claude-0/s/961657577157/scratchpad/w5/safed.mp4",
+   "start": 9.4167,
+   "dur": 0.875
   }
  ],
- "overlay": "/tmp/claude-0/s/961657577157/scratchpad/w2/overlay.mov",
+ "overlay": "/tmp/claude-0/s/961657577157/scratchpad/w5/overlay.mov",
  "sfx": [
   {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
-   "at": 0.03,
-   "vol": 0.35
-  },
-  {
    "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
-   "at": 0.2,
-   "vol": 0.35
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
-   "at": 4.18,
-   "vol": 0.35
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
-   "at": 8.62,
-   "vol": 0.35
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
-   "at": 12.205,
-   "vol": 0.35
+   "at": 0,
+   "vol": 0.3
   },
   {
    "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
-   "at": 9.07,
+   "at": 1.77,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 4.045,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 4.37,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 5.62,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 7.65,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 7.79,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 8.483,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 8.623,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 9.317,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 9.457,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 10.205,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 11.33,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 12.5,
    "vol": 0.3
   },
   {
    "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
-   "at": 9.62,
-   "vol": 0.4
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
-   "at": 9.62,
-   "vol": 0.2
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
-   "at": 9.97,
-   "vol": 0.4
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
-   "at": 9.97,
-   "vol": 0.2
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
-   "at": 10.32,
-   "vol": 0.4
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
-   "at": 10.32,
-   "vol": 0.2
-  },
-  {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
-   "at": 12.655,
+   "at": 12.75,
    "vol": 0.35
   },
   {
-   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
-   "at": 14.305,
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.05,
    "vol": 0.35
   },
   {
    "src": "/home/user/edit-Video/projects/PAKQU01/sfx/riser.wav",
-   "at": 15.467,
-   "vol": 0.25
+   "at": 15.51,
+   "vol": 0.2
   },
   {
    "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
-   "at": 16.167,
-   "vol": 0.6
+   "at": 16.395,
+   "vol": 0.5
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 17.845,
+   "vol": 0.35
   },
   {
    "src": "/home/user/edit-Video/projects/PAKQU01/sfx/shimmer.wav",
-   "at": 16.267,
-   "vol": 0.3
+   "at": 17.845,
+   "vol": 0.25
   }
  ]
 }

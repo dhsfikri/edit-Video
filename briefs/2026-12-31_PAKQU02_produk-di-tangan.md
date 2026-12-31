@@ -156,3 +156,6 @@ v11/v11a DILULUSKAN: penjanaan 4 (25s, r2v, 5 kredit).
 | 25–30s | CTA | Kawan: Grab offer hari ni. Tak menyesal la! |
 Perlu: testimoni sebenar + izin; cara makan ikut label.
 Penjanaan 2 (r2v): sachet & kawan lari, ditolak. Prompt dibetulkan: `projects/PAKQU02/prompt.md` (i2v + gambar sachet, tiada rujukan video). Struktur 6 bahagian (v12) ialah untuk video BARU (PAKQU03), bukan video ini.
+
+### Edit draf v1 (video tangga job_5Is51NRwBOikVg9UpkDS7w)
+Sir sahkan guna video ini. 19.25s, potong senyap 5.7s, B-roll herba (Tongkat Ali / Ginseng / Safed Musli) dari penjanaan 2 dengan crop supaya sachet salah tak nampak. SFX sahaja, tiada muzik. Menunggu semakan Sir.
