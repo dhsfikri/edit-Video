@@ -121,3 +121,13 @@ Penjanaan 3: job_6arrlDCptWArop3yKKXDUw (v8 + hook "35 kot", 5 kredit). Penjanaa
 | 20–24s | Aku | Bersih, tak leceh, dah ada sejak 1989 pulak tu. | Sachet di tepi tingkap |
 | 24–30s | Aku | Nak offer hari ni? Cepat-cepat klik link kat bawah. | Sachet di tangan → packshot |
 "Aku amalkan je ni" kekal tanpa sebut kesan (elak testimoni hasil oleh watak AI).
+
+### v10 — ayat Sir untuk babak 3–5 (menunggu pengesahan; belum jana)
+| Masa | Siapa | Ayat | Visual |
+|---|---|---|---|
+| 0–5s | Aku | (mengeluh) Haih... Aku ni baru 35 kot, takkan dah semput? | POV tangga, terduduk di kerusi |
+| 5–13s | Kawan | Nah, cuba ni. Pak Qu. Aku amalkan je ni. Dalam ni ada Tongkat Ali, Ginseng dengan Safed Musli. | Hulur sachet; close-up herba |
+| 13–16s | Aku | Oh, takyah rebus-rebus kan? | Belek sachet, kapsul di tapak tangan; kawan geleng sambil senyum |
+| 16–20s | Aku | Okay, ngam. Aku ni memilih sikit kalau bab masuk badan. | Sachet dipusing dekat dengan mata; teks: Herba tradisional · Bersih |
+| 20–25s | Kawan | Grab offer hari ni. Tak menyesal la! | Kawan tunjuk ke kamera → packshot; teks: OFFER HARI NI · Klik link di bawah |
+Tempoh 25s supaya tiada ruang kosong.
