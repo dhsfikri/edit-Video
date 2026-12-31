@@ -44,3 +44,16 @@ Sir: hook v1 tak sampai; mahu gaya POV. Kamera = mata lelaki 38 tahun, nampak ta
 | 13–19s | Makanan tambahan untuk lelaki. Ada [BAHAN 1], [BAHAN 2]. Sejak 1989. | Paket dibelek dekat dengan mata |
 | 19–25s | Umur naik, badan kena jaga. Nak tahu lanjut, tekan link kat bawah. | Paket masuk beg kerja; packshot sebenar + CTA |
 Tiada babak "lepas makan terus kuat naik tangga" (dakwaan kesan). Kos kekal: 5 gambar (10) + 1 video (5) = 15 kredit.
+
+### v3 — POV untuk MOFU (menunggu approval)
+Sir: video ini untuk MOFU. PAKQU01 = TOFU (kenal masalah); PAKQU02 = MOFU (menimbang, perlukan sebab untuk percaya). Konsep "lif rosak" (v2) disimpan untuk TOFU.
+Teks hook: "POV: kau jenis cek dulu, baru beli". Sambungan "cek 3 benda" dari PAKQU01.
+| Masa | Suara hati (lelaki) | Apa yang mata nampak |
+|---|---|---|
+| 0–4s | Kawan hulur Pak Qu. Tapi aku ni jenis cek dulu. | Tangan kawan hulur paket |
+| 4–9s | Satu, nombor pendaftaran. [NOMBOR]. | Paket dipusing; nombor sebenar sebagai teks |
+| 9–14s | Dua, bahan. [BAHAN 1], [BAHAN 2]. | Bahan sebenar atas meja |
+| 14–19s | Tiga, cara ambil. [IKUT LABEL]. | Paket + segelas air |
+| 19–25s | Ada soalan? Tekan link, tanya terus kat WhatsApp. | Tangan pegang telefon (chat generik); packshot + CTA |
+Syarat: semua [ ] mesti ikut label sebenar; jika tiada nombor pendaftaran, poin 1 dibuang dan video tidak disiarkan sebelum status disahkan.
+Kos kekal 15 kredit.
