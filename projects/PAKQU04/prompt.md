@@ -86,3 +86,28 @@ AUDIO: clear close dialogue, soft car interior sound, then light rest-area ambie
 AVOID: on-screen text, subtitles, other logos or brand names, readable signboards or number plates, extra sachets, extra fingers, changing faces or clothes, extra people near the car, laughing, exaggerated acting, anyone swallowing or holding the product.
 ```
 Job versi 2: job_2emSLFlNzMa2Os7QtVUTsQ (5 kredit, baki 85)
+
+Semakan versi 2 (transkrip + gambar + nada suara; suami ~120-170 Hz, isteri ~210-280 Hz):
+- 0-15.7s LULUS: 6 ayat pertama lengkap, orang & suara betul ("Safed" transkrip dengar "safet").
+- 16.3s "Siapa tu?" suara perempuan; 18.1s "Herba la, bang" suara & mulut suami; 19.7s "Kena rebus ke?" suara & mulut isteri (giliran terbalik).
+- 22.9s ayat bercampur "...dah siap balik nak kencing ni"; 25.5s anak "Ayah, sekarang dah siap dah nak kencing ni"; 28.4s "Klik butang di bawah" selepas anak; "Nak yang lebih mudah" tiada.
+Pengajaran: 12 ayat dalam satu jana terlalu banyak. Bahagi dua klip, maksimum ~3 giliran untuk babak akhir.
+
+---
+# Bahagian 2 (mode extend dari job_2emSLFlNzMa2Os7QtVUTsQ, 15s, 5 kredit) - BELUM dijana
+Guna versi 2 saat 0-15.7, sambung dengan klip ini.
+```
+Continue the same scene at the highway rest area: same husband (navy polo with white piping), same wife (beige headscarf, olive blouse), same boy (yellow t-shirt), same silver car, same warm late afternoon light, same realistic cinema look. The turquoise PAK QU sachet stands upright on the bonnet with its design unchanged. Nobody touches it. Deadpan comedy, nobody laughs.
+
+There are only THREE speaking turns. One person per shot. Casual Malaysian Malay. Everyone else keeps the mouth closed.
+
+[0-2s] Close-up of the HUSBAND alone. He turns his head, suspicious. HUSBAND, low male voice: "Siapa tu?"
+[2-10s] Cut to the WIFE alone, medium shot behind the bonnet, the sachet sharp and clearly visible in front of her. She answers, pointing an open hand at the sachet, then looks straight into the camera. WIFE, female voice, calm and clear with short pauses: "Herba la, bang. Dah siap dalam paket ni. Nak yang lebih mudah? Klik butang di bawah." Then she closes her mouth and does not speak again.
+[10-11s] Silence.
+[11-15s] Cut to the BOY leaning out of the car's side window, the sachet still visible on the bonnet, the husband behind him with his mouth closed. BOY, child voice, slow and clear: "Ayah... sekarang adik nak kencing." The husband slowly closes his eyes. The clip ends in silence.
+
+The boy never mentions a button. The husband never says "bang". Say each line exactly once.
+
+AUDIO: clear close dialogue, light rest-area ambience. No music.
+AVOID: on-screen text, subtitles, other logos, extra sachets, extra people, changing faces or clothes, anyone holding the product.
+```
