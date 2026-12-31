@@ -11,3 +11,16 @@ Cara makan: **1 biji, 2 hari sekali** (Drive: "PAK QU X SD : Product Knowledge K
 | 24-33 | Macam kereta la bang. Bukan tunggu rosak baru nak servis. | Gaya pegang stereng |
 | 33-38 | Tapi kalau bang ada makan ubat, tanya kami dulu. | Muka serius, dekat |
 | 38-45 | Nak cuba? Klik butang di bawah. Motor tu, biar motor yang angkat bang. | Tunjuk bawah, senyum; paket + butang |
+
+## v2 - lokasi tepi sungai (pilihan Sir), menunggu pengesahan
+Lelaki memancing tepi sungai, petang. Lawak motor ditukar kepada memancing; analogi servis ditukar kepada sabar memancing.
+| Masa | Ayat | Visual |
+|---|---|---|
+| 0-3 | Pak Qu ni, nak makan macam mana? | Close-up tangan koyak paket, sungai di belakang |
+| 3-8 | Ha, ramai silap ni bang. Ingat telan hari ni, esok terus boleh tarik ikan paus? | Joran di tangan, muka selamba |
+| 8-11 | Tak bang. Ni herba, bukan magik. | Geleng |
+| 11-18 | Senang je. Sebiji, dua hari sekali. Satu pek sepuluh biji, cukup dua puluh hari. | Kapsul di tapak tangan; teks |
+| 18-24 | Dalam sebiji tu ada Tongkat Ali, Ginseng dengan Safed Musli. Tak payah rebus. | Paket atas kotak pancing |
+| 24-33 | Macam memancing la bang. Baru baling sekali, takkan terus nak dapat. Kena sabar. | Baling joran |
+| 33-38 | Tapi kalau bang ada makan ubat, tanya kami dulu. | Muka dekat, serius |
+| 38-45 | Nak cuba? Klik butang di bawah. | Joran bergegar, tarik sungguh-sungguh: dapat selipar. Pandang kamera: "Ha, sabar." |
