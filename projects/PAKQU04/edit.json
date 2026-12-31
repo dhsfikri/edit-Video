@@ -1,0 +1,92 @@
+{
+ "source": "/tmp/claude-0/s/961657577157/scratchpad/m3/src.mp4",
+ "transcript": "/tmp/claude-0/s/961657577157/scratchpad/m3/tr.json",
+ "workdir": "/tmp/claude-0/s/961657577157/scratchpad/m3",
+ "rotate": "none",
+ "fps": 24,
+ "color": "unsharp=5:5:0.4:3:3:0",
+ "audio_extra": "acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80",
+ "segments": [
+  {
+   "note": "hook",
+   "start": 0.05,
+   "end": 2.73,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "ayah",
+   "start": 2.77,
+   "end": 4.73,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "anak",
+   "start": 4.78,
+   "end": 6.43,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "ayah2",
+   "start": 6.48,
+   "end": 9.02,
+   "zoom": 1,
+   "zoom_to": 1.04,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "dulu",
+   "start": 9.06,
+   "end": 12.1,
+   "zoom": 1,
+   "zoom_to": 1.04,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "rnr",
+   "start": 12.17,
+   "end": 15.95,
+   "zoom": 1,
+   "zoom_to": 1.05,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "siapa",
+   "start": 30.3,
+   "end": 33.15,
+   "zoom": 1,
+   "zoom_to": 1.06,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "cta",
+   "start": 33.25,
+   "end": 39.85,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "punch",
+   "start": 40.2,
+   "end": 44.95,
+   "zoom": 1,
+   "zoom_to": 1.05,
+   "cx": 0.5,
+   "cy": 0.4
+  }
+ ]
+}

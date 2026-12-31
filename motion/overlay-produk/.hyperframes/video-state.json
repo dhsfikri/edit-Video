@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "069813b9-4423-4969-90ae-596549d35dd3",
-  "currentRevision": "4a58e5c0-e24b-4bfd-b97b-f5828911a369",
+  "currentRevision": "da2d926a-2b65-48ca-a050-389fd63252e0",
   "pendingChanges": false,
   "files": {
     "assets/caveat-latin-700-normal.woff2": {
@@ -21,16 +21,16 @@
       "content": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/ba/ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b"
     },
     "data.js": {
-      "hash": "9d93eca387a8f41f6f80e2f116bd39d7e2c2cd440652148dda967508ee42f6b3",
-      "content": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/9d/9d93eca387a8f41f6f80e2f116bd39d7e2c2cd440652148dda967508ee42f6b3"
+      "hash": "10a49675872a15b4eb4548090804cd26725db774b34fc1e9cd0944f78fdfbd2f",
+      "content": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/10/10a49675872a15b4eb4548090804cd26725db774b34fc1e9cd0944f78fdfbd2f"
     },
     "hyperframes.json": {
       "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
       "content": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
     },
     "index.html": {
-      "hash": "b93b44b3b9cc235f5c4037f7edc1521725d66fe026997f705c04bbabd66bdf76",
-      "content": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/b9/b93b44b3b9cc235f5c4037f7edc1521725d66fe026997f705c04bbabd66bdf76"
+      "hash": "6c6869da088d427fbdbb86b91aa9267c0bcbff815fd426ad85383338fcc1f15e",
+      "content": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/6c/6c6869da088d427fbdbb86b91aa9267c0bcbff815fd426ad85383338fcc1f15e"
     },
     "meta.json": {
       "hash": "29bf3b46c285542a418d23c9b07fc877672948da2539fda89bb6402b94e53ec5",
@@ -166,6 +166,40 @@
           "after": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/9d/9d93eca387a8f41f6f80e2f116bd39d7e2c2cd440652148dda967508ee42f6b3"
         }
       }
+    },
+    "32e8a51f-042c-4a77-bec9-ec1c046901e2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798728130499,
+      "endedAt": 1798728130508,
+      "files": {
+        "data.js": {
+          "before": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/9d/9d93eca387a8f41f6f80e2f116bd39d7e2c2cd440652148dda967508ee42f6b3",
+          "after": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/e8/e8ef24b21cdec06997a01892a76b251b7ce3f5a7bb2f9cbbbef397e5064b1dbb"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/b9/b93b44b3b9cc235f5c4037f7edc1521725d66fe026997f705c04bbabd66bdf76",
+          "after": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/6c/6c6869da088d427fbdbb86b91aa9267c0bcbff815fd426ad85383338fcc1f15e"
+        }
+      }
+    },
+    "da2d926a-2b65-48ca-a050-389fd63252e0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798728275357,
+      "endedAt": 1798728275358,
+      "files": {
+        "data.js": {
+          "before": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/e8/e8ef24b21cdec06997a01892a76b251b7ce3f5a7bb2f9cbbbef397e5064b1dbb",
+          "after": "/root/.cache/hyperframes/history/069813b9-4423-4969-90ae-596549d35dd3/blobs/10/10a49675872a15b4eb4548090804cd26725db774b34fc1e9cd0944f78fdfbd2f"
+        }
+      }
     }
   },
   "checks": {
@@ -180,15 +214,15 @@
   },
   "renders": {
     "latest": {
-      "id": "36d002aa-41f1-4b2f-9689-a6293585d06d",
-      "completedAt": 1798710220012,
-      "output": "/tmp/claude-0/s/961657577157/scratchpad/k1/overlay.mov",
+      "id": "52c2ce27-5ba4-4fde-a8cb-2484ef81ba37",
+      "completedAt": 1798728329659,
+      "output": "/tmp/claude-0/s/961657577157/scratchpad/m3/overlay.mov",
       "status": "completed",
-      "revision": "4a58e5c0-e24b-4bfd-b97b-f5828911a369"
+      "revision": "da2d926a-2b65-48ca-a050-389fd63252e0"
     },
     "retainedRevisions": [
-      "4a58e5c0-e24b-4bfd-b97b-f5828911a369",
-      "24c96c7d-89e6-4f3d-adc6-307c98eb14c4"
+      "da2d926a-2b65-48ca-a050-389fd63252e0",
+      "32e8a51f-042c-4a77-bec9-ec1c046901e2"
     ]
   },
   "pendingArtifactCleanup": []

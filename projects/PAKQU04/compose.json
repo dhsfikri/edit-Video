@@ -1,0 +1,48 @@
+{
+ "base": "/tmp/claude-0/s/961657577157/scratchpad/m3/base.mov",
+ "out": "/tmp/claude-0/s/961657577157/scratchpad/m3/PAKQU04_draf_v1.mp4",
+ "fps": 24,
+ "overlay": "/tmp/claude-0/s/961657577157/scratchpad/m3/overlay.mov",
+ "sfx": [
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 1.915,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 6.125,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 8.83,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 11.925,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 15.625,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/shimmer.wav",
+   "at": 21.555,
+   "vol": 0.2
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 23.745,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 28.51,
+   "vol": 0.45
+  }
+ ]
+}
