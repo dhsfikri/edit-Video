@@ -65,5 +65,6 @@ Masalah → orang bagi solution → kenapa Pak Qu (bahan tradisional & bersih) �
 | 0–5s | Baru satu tingkat, dah cari kerusi. Dulu tak macam ni. | Tangan pegang railing tangga, nampak kerusi | POV: umur 38, lif rosak |
 | 5–10s | Kawan: "Nah bro, cuba kenal ni. Pak Qu." | Tangan kawan hulur paket | PAK QU |
 | 10–15s | Bahan tradisional. Bersih pulak tu. | Paket + akar kayu atas meja kemas | Bahan tradisional · Bersih |
-| 15–20s | Nak tahu lagi? Tekan link kat bawah. | Paket di tangan → packshot sebenar | Tekan link di bawah |
+| 15–20s | Nak offer hari ni? Klik link kat bawah. | Paket di tangan → packshot sebenar | Offer hari ni · Klik link di bawah |
 Kos: 4 gambar (8) + 1 video (5) = 13 kredit. Asas dakwaan "bersih" (GMP/MeSTI/Halal) dan status NPRA/KKM disahkan sebelum siar.
+CTA ditukar ikut Sir (offer hari ni). Offer mesti benar-benar ada di link semasa video disiarkan.
