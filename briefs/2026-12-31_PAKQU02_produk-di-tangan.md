@@ -68,3 +68,13 @@ Masalah → orang bagi solution → kenapa Pak Qu (bahan tradisional & bersih) �
 | 15–20s | Nak offer hari ni? Klik link kat bawah. | Paket di tangan → packshot sebenar | Offer hari ni · Klik link di bawah |
 Kos: 4 gambar (8) + 1 video (5) = 13 kredit. Asas dakwaan "bersih" (GMP/MeSTI/Halal) dan status NPRA/KKM disahkan sebelum siar.
 CTA ditukar ikut Sir (offer hari ni). Offer mesti benar-benar ada di link semasa video disiarkan.
+
+### v5 — ikut Proposal Marketing Pak Qu (menunggu approval)
+Sasaran: "Percaya herba lebih berkesan" (angle 3.1/3.2). Lokasi: Rumah Pak Qu (dapur kayu). Panggilan: Tuan. Struktur Sir kekal.
+| Masa | Ayat | Visual POV | Teks skrin |
+|---|---|---|---|
+| 0–5s | Nak amalkan herba, tapi kena rebus. Dah lah pahit. | Tangan kacau periuk tanah berwap | POV: nak amalkan herba, tapi leceh |
+| 5–10s | Kawan: "Tak payah rebus dah. Nah, Pak Qu." | Tangan kawan hulur sachet | PAK QU |
+| 10–15s | Tongkat Ali, Ginseng, Safed Musli. Tiga herba tradisional, satu kapsul. | Sachet di tengah papan kayu bersih; 3 herba tersusun; kapsul | nama herba keluar satu-satu |
+| 15–20s | Nak offer hari ni? Klik link kat bawah. | Sachet di tangan → packshot sebenar | Offer hari ni · Klik link di bawah |
+"Bersih" ditunjuk melalui visual sahaja sehingga sijil Halal/GMP ada. Siaran menunggu no. MAL (syarat dalam proposal, m/s 7). Kos 13 kredit.
