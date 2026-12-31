@@ -40,6 +40,10 @@
         text-shadow: 0 3px 10px rgba(0,0,0,.6); }
       .sw.on { background: var(--key); color: var(--ink); text-shadow: none; }
 
+      /* gaya "pop": perkataan aktif kuning & besar */
+      .pop .sw, .pop .sw.on { background: none; padding: 0; margin: 0 7px; color: #fff; font-size: 54px; line-height: 80px; vertical-align: baseline; -webkit-text-stroke: 10px #0b0b0b; paint-order: stroke fill; text-shadow: 0 4px 10px rgba(0,0,0,.5); }
+      .pop .sw.on { color: #ffd60a; font-size: 70px; }
+      .tk.chip { font-weight: 800; font-size: 36px; color: #fff; background: rgba(11,11,11,.82); border: 3px solid var(--accent); border-radius: 999px; padding: 10px 20px; margin: 8px 5px 0; }
       #cta { position: absolute; left: 60px; right: 180px; text-align: center; }
       #cta span { display: inline-block; background: var(--key); color: var(--ink); font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 999px; }
     </style>
@@ -88,7 +92,7 @@
       });
 
       // Subtitle karaoke
-      const subs = put(`<div id="subs"></div>`);
+      const subs = put(`<div id="subs" class="${E.subStyle || ""}"></div>`);
       const groups = []; let cur = [];
       E.words.forEach((w, i) => {
         const prev = E.words[i - 1];

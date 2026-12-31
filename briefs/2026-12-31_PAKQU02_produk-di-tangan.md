@@ -88,3 +88,13 @@ Sasaran: "Percaya herba lebih berkesan" (angle 3.1/3.2). Lokasi: Rumah Pak Qu (d
 | 15–20s | Nak offer hari ni? Klik link kat bawah. | Sachet di tangan → packshot sebenar | Offer hari ni · Klik link di bawah |
 Kaedah: terus 1 video Muse 2.0 i2v 720p 20s dengan gambar sachet sebagai rujukan (5 kredit); langkah gambar babak dibuang (tool imej hanya guna Muse, harga imej tidak dinyatakan jelas). Had 10 kredit termasuk satu ulangan.
 "Bersih pulak tu" di hujung babak supaya boleh dipotong jika tiada sijil.
+Penjanaan 1: job_fnY_aWonaAvp95XZn_kXdw (5 kredit). Visual diterima sebagai bahan; Sir: tak cukup info, banyak filler kosong (29 patah perkataan / 20s, senyap 7.9–11.4s).
+
+### v7 — skrip padat (menunggu approval)
+| Masa | Ayat | Shot (tukar setiap 1.5–2.5s) |
+|---|---|---|
+| 0–4s | Baru satu tingkat, dah cari kerusi. Dulu tiga tingkat pun steady. | Railing → tapak kaki → kerusi |
+| 4–9s | Kawan: "Umur macam kita ni kena jaga badan, bro. Nah, kenal Pak Qu." | Kawan bercakap → hulur sachet → sachet di tangan |
+| 9–16s | Tongkat Ali, Ginseng, Safed Musli. Tiga herba tradisional dalam satu kapsul. Bersih, tak payah rebus, tak pahit. | Close-up setiap herba → kapsul → sachet |
+| 16–20s | Satu pek sepuluh biji. Nak offer hari ni? Klik link kat bawah. | Sachet di tangan → packshot |
+Kaedah: jana 1 lagi (5 kredit) dengan suara padat + shot baru, digabung dengan shot terbaik penjanaan 1.

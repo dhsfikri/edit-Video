@@ -1,0 +1,35 @@
+{
+ "source": "/tmp/claude-0/s/961657577157/scratchpad/w2/src.mp4",
+ "transcript": "/tmp/claude-0/s/961657577157/scratchpad/w2/tr.json",
+ "workdir": "/tmp/claude-0/s/961657577157/scratchpad/w2",
+ "rotate": "none",
+ "fps": 30,
+ "color": "unsharp=5:5:0.45:3:3:0",
+ "audio_extra": "acompressor=threshold=-20dB:ratio=2:attack=5:release=80",
+ "segments": [
+  {
+   "note": "tangga",
+   "start": 0.25,
+   "end": 4.75,
+   "zoom": 1.0
+  },
+  {
+   "note": "kawan",
+   "start": 5.05,
+   "end": 9.4,
+   "zoom": 1.0
+  },
+  {
+   "note": "herba",
+   "start": 10.75,
+   "end": 14.35,
+   "zoom": 1.0
+  },
+  {
+   "note": "cta",
+   "start": 15.05,
+   "end": 18.95,
+   "zoom": 1.0
+  }
+ ]
+}
