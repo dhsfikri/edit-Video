@@ -155,3 +155,4 @@ v11/v11a DILULUSKAN: penjanaan 4 (25s, r2v, 5 kredit).
 | 21–25s | Result + feelings | Aku: Okay, ngam. Aku ni memilih sikit bab masuk badan. Ni baru rasa yakin. |
 | 25–30s | CTA | Kawan: Grab offer hari ni. Tak menyesal la! |
 Perlu: testimoni sebenar + izin; cara makan ikut label.
+Penjanaan 2 (r2v): sachet & kawan lari, ditolak. Prompt dibetulkan: `projects/PAKQU02/prompt.md` (i2v + gambar sachet, tiada rujukan video). Struktur 6 bahagian (v12) ialah untuk video BARU (PAKQU03), bukan video ini.
