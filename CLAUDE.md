@@ -44,6 +44,7 @@ Setiap kali nak mula edit video baru (atau ubah besar pada video sedia ada):
 ## Rujukan
 - Flow penuh: `FLOW-EDIT-VIDEO.md`
 - Template skrip: `templates/skrip-30s.md`
+- Struktur video ads (6 bahagian wajib): `templates/struktur-video-ads.md`
 - Checklist QC: `templates/checklist-qc.md`
 
 ## Gaya komunikasi

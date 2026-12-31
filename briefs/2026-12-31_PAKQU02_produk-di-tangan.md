@@ -143,3 +143,15 @@ Ayat sama seperti v10. Semua babak di tangga yang sama, satu kejadian bersambung
 | 20–25s | Pandang semula ke kawan, dia tunjuk sachet; berakhir dengan sachet jelas di tangan |
 v11a: babak 3 ditukar → Aku: "Oh, takyah bancuh-bancuh kan?" (ganti "rebus-rebus"). Belum jana. Kemudian Sir sahkan "boleh jana" (hyper realistic).
 v11/v11a DILULUSKAN: penjanaan 4 (25s, r2v, 5 kredit).
+
+### v12 — ikut struktur video ads 6 bahagian (menunggu pengesahan; belum jana)
+30s, semua di tangga.
+| Masa | Bahagian | Ayat |
+|---|---|---|
+| 0–2s | Stopper | Aku (mengeluh, berhenti mengejut): Haih... kejap, kejap. |
+| 2–6s | Problem | Aku: Aku ni baru 35 kot, takkan dah semput? |
+| 6–11s | Prove | Kawan: Nah, Pak Qu. Aku amalkan je ni. Dah ada sejak 1989, bro. + petikan testimoni sebenar sebagai teks |
+| 11–21s | Solution | Kawan: Makanan tambahan untuk lelaki. Ada Tongkat Ali, Ginseng dengan Safed Musli. / Aku: Takyah bancuh-bancuh kan? / Kawan: Kapsul je. [CARA MAKAN IKUT LABEL]. Kecil, senang bawa. |
+| 21–25s | Result + feelings | Aku: Okay, ngam. Aku ni memilih sikit bab masuk badan. Ni baru rasa yakin. |
+| 25–30s | CTA | Kawan: Grab offer hari ni. Tak menyesal la! |
+Perlu: testimoni sebenar + izin; cara makan ikut label.
