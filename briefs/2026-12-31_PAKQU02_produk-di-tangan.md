@@ -1,0 +1,33 @@
+# Brief — PAKQU02 "Produk di tangan" (video AI, ikut rentak video rujukan Jus Saffa)
+
+**Versi brief:** v1 · **Status:** ☑ Menunggu approval  ☐ Approved  ☐ Perlu ubah
+
+## 1. Bedah rujukan (27.4s, 368x464)
+- Tiada muka. Hook B-roll masalah (kek coklat, 4s) → tangan bersarung hitam pegang produk di 4–5 lokasi → produk berdiri + CTA (3s).
+- Suara wanita, santai, ±75 patah perkataan. Subtitle 3–4 perkataan, perkataan aktif kuning & lebih besar.
+- Formula: masalah → "tak payah risau" + produk → cara guna → bahan → jaminan → promo → tekan link.
+- TIDAK ditiru: "selamat diamalkan", "tak perlu pantang lagi" (dakwaan), lokasi masjid.
+
+## 2. Objektif
+Awareness Pak Qu, lelaki 35+. ±26s, 9:16.
+
+## 3. Skrip & babak
+| Masa | Voice-over (lelaki, santai) | Visual |
+|---|---|---|
+| 0–4s | Abang, baru pukul tiga petang dah menguap? Kerja banyak lagi tu. | B-roll: kopi di meja kerja, tangan lelaki tutup laptop / gosok mata, tiada muka penuh |
+| 4–9s | Sambil jaga tidur dengan makan, meh kenal Pak Qu ni. | Tangan pegang paket, latar serambi rumah kampung |
+| 9–15s | Makanan tambahan untuk lelaki. Ada [BAHAN 1], [BAHAN 2]. Dah ada sejak 1989. | Paket atas meja batu, bahan di sebelah, kamera rapat |
+| 15–20s | Paket kecil je. Senang simpan dalam kereta, dalam beg kerja. | Tangan letak paket di konsol kereta → beg kerja |
+| 20–26s | Nak tahu lebih lanjut? Tekan link kat bawah, WhatsApp kami sekarang. | Paket berdiri, latar air/batu, CTA |
+
+## 4. Kaedah & kos (baki 120 kredit)
+1. 5 gambar babak dari gambar paket sebenar (Nano Banana 3, 2 kredit) = 10 → semak tulisan paket.
+2. 1 video Muse 2.0 i2v 720p 26s + voice-over = 5.
+3. Edit: subtitle gaya rujukan, SFX, packshot sebenar di hujung, 1080p.
+Jumlah 15 kredit (RM1.50); had maksimum dengan ulangan 30 kredit (RM3).
+
+## 5. Perlu dari Sir
+1. Bahan sebenar ikut label. 2. Nombor NPRA/MAL atau KKM. 3. CTA: link WhatsApp / website / TikTok Shop; ada promo?
+
+## 6. Pematuhan
+Tiada dakwaan rawat/tambah tenaga/selamat; tiada testimoni; label AI dihidupkan.
