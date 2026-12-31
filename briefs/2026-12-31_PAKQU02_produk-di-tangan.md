@@ -141,3 +141,4 @@ Ayat sama seperti v10. Semua babak di tangga yang sama, satu kejadian bersambung
 | 13–16s | Sachet di tangan aku, latar tangga; kawan angguk |
 | 16–20s | Sachet dibelek dekat dengan mata, masih di tangga |
 | 20–25s | Pandang semula ke kawan, dia tunjuk sachet; berakhir dengan sachet jelas di tangan |
+v11a: babak 3 ditukar → Aku: "Oh, takyah bancuh-bancuh kan?" (ganti "rebus-rebus"). Belum jana.
