@@ -15,3 +15,9 @@ Penjanaan: Muse 2.0, 5 kredit. Risiko: 5 pelakon bercakap, mulut/suara boleh ter
 v3: CTA Sir (klik butang, sembang man to man) masuk; CTA "tag kawan" dibuang supaya satu CTA sahaja.
 v4: babak doktor dinaikkan ke saat 7 (arahan Sir: 10 saat pertama paling penting), dialog dipendekkan.
 v5: masalah dijelaskan (arahan Sir) guna kiasan enjin. Pilihan lain: "bateri dah kong" / "dah tak mampu bagi nafkah batin".
+
+## Draf edit v1 (versi 1, tanpa produk) - menunggu semakan Sir
+22.4s. Senyap dipotong; punchline Joe habis 9.7s. "Kawan aku pun sama" disebut Din (bukan Bob), zoom ke Din.
+Teks: Masalah "KAWAN AKU" / Hampir 1 DALAM 3 lelaki Malaysia / Sembang MAN TO MAN / butang "Klik butang di bawah".
+Sir perlu dengar: 8.2s "Jom, aku teman" (transkrip: "Dah jumpa teman"), 14.2s "Ramai jugak eh".
+Versi placement (job_kO8TVbTrpANYG19YrdXomQ): dijana, belum diedit; sachet terkeluar dari gambar masa CTA.

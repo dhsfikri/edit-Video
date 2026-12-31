@@ -78,11 +78,12 @@ for i, s in enumerate(segs):
     d = s["end"] - s["start"]
     z0, z1 = s.get("zoom", 1.0), s.get("zoom_to", s.get("zoom", 1.0))
     cy = s.get("cy", 0.42)  # pusat zoom menegak (muka)
+    cx = s.get("cx", 0.5)  # pusat zoom mendatar: 0 = kiri, 1 = kanan
     # zoom linear z0 -> z1 sepanjang segmen: scale ikut frame, kemudian crop 1080x1920 berpusat pada muka
     z = f"({z0}+({z1}-{z0})*t/{d:.3f})" if z0 != z1 else str(z0)
     zoom = (
         f"scale=w='trunc({W}*{z}/2)*2':h='trunc({H}*{z}/2)*2':eval=frame:flags=lanczos,"
-        f"crop={W}:{H}:x='(iw-{W})/2':y='(ih-{H})*{cy}'"
+        f"crop={W}:{H}:x='(iw-{W})*{cx}':y='(ih-{H})*{cy}'"
     )
     vf = (
         f"[0:v]trim={s['start']}:{s['end']},setpts=PTS-STARTPTS,{rot}fps={fps},"

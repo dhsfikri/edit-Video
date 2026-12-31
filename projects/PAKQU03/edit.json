@@ -1,0 +1,83 @@
+{
+ "source": "/tmp/claude-0/s/961657577157/scratchpad/k1/src.mp4",
+ "transcript": "/tmp/claude-0/s/961657577157/scratchpad/k1/tr.json",
+ "workdir": "/tmp/claude-0/s/961657577157/scratchpad/k1",
+ "rotate": "none",
+ "fps": 24,
+ "color": "unsharp=5:5:0.4:3:3:0",
+ "audio_extra": "acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80",
+ "segments": [
+  {
+   "note": "hook",
+   "start": 0.55,
+   "end": 4.15,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cx": 0.4,
+   "cy": 0.3
+  },
+  {
+   "note": "enjin",
+   "start": 4.58,
+   "end": 7.55,
+   "zoom": 1.0,
+   "zoom_to": 1.04,
+   "cx": 0.3,
+   "cy": 0.3
+  },
+  {
+   "note": "doktor",
+   "start": 8.55,
+   "end": 13.0,
+   "zoom": 1.12,
+   "zoom_to": 1.18,
+   "cx": 0.5,
+   "cy": 0.3
+  },
+  {
+   "note": "din",
+   "start": 13.5,
+   "end": 14.95,
+   "zoom": 1.4,
+   "zoom_to": 1.43,
+   "cx": 1.0,
+   "cy": 0.3
+  },
+  {
+   "note": "pekerja",
+   "start": 15.6,
+   "end": 17.2,
+   "zoom": 1.0,
+   "zoom_to": 1.0,
+   "cx": 0.5,
+   "cy": 0.3
+  },
+  {
+   "note": "ramai",
+   "start": 18.75,
+   "end": 21.3,
+   "zoom": 1.3,
+   "zoom_to": 1.33,
+   "cx": 0,
+   "cy": 0.28
+  },
+  {
+   "note": "cta",
+   "start": 23.36,
+   "end": 26.95,
+   "zoom": 1.0,
+   "zoom_to": 1.0,
+   "cx": 0.5,
+   "cy": 0.3
+  },
+  {
+   "note": "teh",
+   "start": 27.7,
+   "end": 30.0,
+   "zoom": 1.0,
+   "zoom_to": 1.03,
+   "cx": 0.5,
+   "cy": 0.4
+  }
+ ]
+}
