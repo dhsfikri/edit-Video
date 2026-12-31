@@ -57,3 +57,13 @@ Teks hook: "POV: kau jenis cek dulu, baru beli". Sambungan "cek 3 benda" dari PA
 | 19–25s | Ada soalan? Tekan link, tanya terus kat WhatsApp. | Tangan pegang telefon (chat generik); packshot + CTA |
 Syarat: semua [ ] mesti ikut label sebenar; jika tiada nombor pendaftaran, poin 1 dibuang dan video tidak disiarkan sebelum status disahkan.
 Kos kekal 15 kredit.
+
+### v4 — ringkas, struktur Sir (menggantikan v3; menunggu approval)
+Masalah → orang bagi solution → kenapa Pak Qu (bahan tradisional & bersih) → CTA. POV, 20s, satu mesej sebabak.
+| Masa | Ayat | Visual | Teks skrin |
+|---|---|---|---|
+| 0–5s | Baru satu tingkat, dah cari kerusi. Dulu tak macam ni. | Tangan pegang railing tangga, nampak kerusi | POV: umur 38, lif rosak |
+| 5–10s | Kawan: "Nah bro, cuba kenal ni. Pak Qu." | Tangan kawan hulur paket | PAK QU |
+| 10–15s | Bahan tradisional. Bersih pulak tu. | Paket + akar kayu atas meja kemas | Bahan tradisional · Bersih |
+| 15–20s | Nak tahu lagi? Tekan link kat bawah. | Paket di tangan → packshot sebenar | Tekan link di bawah |
+Kos: 4 gambar (8) + 1 video (5) = 13 kredit. Asas dakwaan "bersih" (GMP/MeSTI/Halal) dan status NPRA/KKM disahkan sebelum siar.
