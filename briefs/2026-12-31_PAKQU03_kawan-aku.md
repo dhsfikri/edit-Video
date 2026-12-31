@@ -1,4 +1,4 @@
-# PAKQU03 "Kawan Aku Lah..." (TOFU, tanpa produk/jenama) - skrip v5, menunggu kelulusan
+# PAKQU03 "Kawan Aku Lah..." (TOFU, tanpa produk/jenama) - skrip v5, ayat A dipilih Sir; prompt siap, menunggu arahan jana
 (v1 "Abang Penat" ditolak: tak best. Slow, sedih, boleh diagak.)
 ~30s, 9:16, kedai mamak malam, 4 lelaki 38-45 (Man, Joe, Bob, Din) + pekerja kedai. Lakonan selamba, muka serius.
 0-3   Man (bisik): "Weh, nak tanya. Kawan aku lah..."
