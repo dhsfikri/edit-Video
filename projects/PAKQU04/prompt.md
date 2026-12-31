@@ -94,7 +94,7 @@ Semakan versi 2 (transkrip + gambar + nada suara; suami ~120-170 Hz, isteri ~210
 Pengajaran: 12 ayat dalam satu jana terlalu banyak. Bahagi dua klip, maksimum ~3 giliran untuk babak akhir.
 
 ---
-# Bahagian 2 (mode extend dari job_2emSLFlNzMa2Os7QtVUTsQ, 15s, 5 kredit) - BELUM dijana
+# Bahagian 2 (mode extend dari job_2emSLFlNzMa2Os7QtVUTsQ, 15s, 5 kredit) - job_bBA0l_R9ocDV7SDeGP5mUg
 Guna versi 2 saat 0-15.7, sambung dengan klip ini.
 ```
 Continue the same scene at the highway rest area: same husband (navy polo with white piping), same wife (beige headscarf, olive blouse), same boy (yellow t-shirt), same silver car, same warm late afternoon light, same realistic cinema look. The turquoise PAK QU sachet stands upright on the bonnet with its design unchanged. Nobody touches it. Deadpan comedy, nobody laughs.
