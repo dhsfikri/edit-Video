@@ -39,3 +39,8 @@ AVOID: on-screen text, subtitles, other logos or brand names, readable signboard
 Mulut ikut orang betul · muka/baju sama · pemandu di kanan · loghat Malaysia · "Safed Musli" jelas · sachet betul & nampak sampai saat 30 · isteri pandang kamera pada CTA
 
 Job: job_9XQ7Y9vcmcdiMuuwoLbL0g (5 kredit)
+Semakan: visual lulus (paket, muka, pemandu kanan, sachet sampai 30s). Audio (transkrip, Sir perlu dengar):
+- 26.3-29.2s SALAH: punchline anak jadi "Ayah, sekali(an) muda, klik butang di bawah".
+- 10.7-12.5s "Dulu KL ke" tak dikesan, hanya "Kelantan sekali jalan je".
+- 14.1s "Safed Musli" didengar "Safiq Musli"; 21.1s "Dah siap dalam ni" didengar "dah lelang ni".
+Cadangan: mode extend dari job ini (4s+, 5 kredit) untuk punchline anak; potong asal pada ~26.0s.
