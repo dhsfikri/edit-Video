@@ -46,7 +46,7 @@ Semakan: visual lulus (paket, muka, pemandu kanan, sachet sampai 30s). Audio (tr
 Cadangan: mode extend dari job ini (4s+, 5 kredit) untuk punchline anak; potong asal pada ~26.0s.
 
 ---
-# Versi 2 (dibetulkan selepas semakan; BELUM dijana, tunggu "jana")
+# Versi 2 (dibetulkan selepas semakan; dijana)
 Disahkan salah dalam job 1: (a) "Dulu KL ke" tiada, 10.7-11.1s senyap; (b) punchline anak jadi ayat CTA; (c) "Adik je tak tahu" keluar masa mulut isteri bergerak; (d) "Safiq" bukan "Safed" (berkemungkinan); (e) "dalam ni" jadi "dah lelang ni" (berkemungkinan). (f) "Herba la, bang" keluar masa mulut suami bergerak (Sir jumpa, disahkan pada gambar 17.7-18.4s); (c) disahkan suara isteri ikut nada (267 Hz, ayah ~125 Hz). Baris lain betul.
 Semakan guna Whisper sahaja; AssemblyAI menolak kunci ("Invalid API key").
 ```
@@ -85,3 +85,4 @@ AUDIO: clear close dialogue, soft car interior sound, then light rest-area ambie
 
 AVOID: on-screen text, subtitles, other logos or brand names, readable signboards or number plates, extra sachets, extra fingers, changing faces or clothes, extra people near the car, laughing, exaggerated acting, anyone swallowing or holding the product.
 ```
+Job versi 2: job_2emSLFlNzMa2Os7QtVUTsQ (5 kredit, baki 85)
