@@ -1,6 +1,6 @@
 # Prompt PAKQU02 — tangga (skrip v11a, 25s)
 Tetapan: Muse 2.0 · mode **i2v** · 9:16 · 720p · 25s · 5 kredit
-Rujukan: **1 gambar sachet sebenar sahaja** (@Image1). JANGAN guna rujukan video (r2v): sachet, muka dan lokasi lari.
+Rujukan: **1 gambar sachet sebenar sahaja** (@Image1). Suara: 1 audio (@Audio1) untuk AKU. JANGAN guna rujukan video (r2v): sachet, muka dan lokasi lari.
 
 ```
 PRODUCT LOCK (most important). @Image1 is the real product. Every time the sachet appears it must be this exact sachet, copied from @Image1:
@@ -26,7 +26,11 @@ ACTION AND DIALOGUE
 16-20s: AKU brings the sachet closer, front flat to camera, sharp and readable, stairs soft behind. AKU, satisfied: "Okay, ngam. Aku ni memilih sikit kalau bab masuk badan."
 20-25s: View lifts to KAWAN, who points at the sachet. KAWAN, cheerful: "Grab offer hari ni. Tak menyesal la!" The sachet stays in the lower foreground, front to camera, sharp and steady to the last frame.
 
-SOUND. Casual Kuala Lumpur Malay, not Indonesian, brisk like two friends chatting, no silent gap over 0.4 seconds. AKU's voice close and warm, KAWAN's clearly different. "Pak Qu" is pronounced "Pak Ku". Only these lines are spoken. Stairwell echo, footsteps, breathing, foil rustle. No music.
+VOICE. @Audio1 is the voice reference for AKU: copy its tone, accent and pace, but speak only the lines written above. KAWAN has a clearly different male voice.
+
+SOUND. Casual Kuala Lumpur Malay, not Indonesian, brisk like two friends chatting, no silent gap over 0.4 seconds. AKU's voice is close and warm. "Pak Qu" is pronounced "Pak Ku". Only these lines are spoken. Stairwell echo, footsteps, breathing, foil rustle. No music.
 
 NEVER: on-screen text, subtitles, other logos, a second product design, anyone opening or swallowing anything, anyone becoming more energetic after receiving the sachet.
 ```
+
+Sir jana sendiri. Kalau tiada audio, buang perenggan VOICE. Kalau ada audio kedua untuk kawan, tambah: `@Audio2 is the voice reference for KAWAN.`
