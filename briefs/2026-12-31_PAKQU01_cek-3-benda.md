@@ -1,7 +1,7 @@
 # Brief Edit — PAKQU01 "Dah masuk 35? Cek 3 benda ni"
 
 **Fail asal:** upload chat (video AI, avgbot) · **Versi brief:** v1
-**Status:** ☑ Menunggu approval  ☐ Approved  ☐ Perlu ubah
+**Status:** ☐ Menunggu approval  ☑ Approved (Sir: rentak laju, SFX sahaja)  ☐ Perlu ubah
 
 ## 0. Spec
 720x1280, 30fps, 30.0s, 1.6 Mbps. Upscale ke 1080x1920 (nampak sedikit lembut). Audio jelas, perlu dikuatkan (mean -21 dB).
@@ -33,3 +33,7 @@ Gaya v2, warna aksen turquoise/emas ikut paket Pak Qu. Tiada badge siri & tiada 
 1. Status pendaftaran/kelulusan produk (KKM/NPRA/MAL).
 2. Akaun mana & CTA.
 3. Muzik latar.
+
+---
+## Revisi
+- **Draf v1 (19.8s):** Sir minta fast pace + SFX sahaja (tiada muzik). Senyap dibuang, suara 1.1x, SFX sintetik (`projects/PAKQU01/sfx/`), cutaway ikat kasut, packshot 3s. Overlay: `motion/overlay-produk/`.

@@ -1,0 +1,126 @@
+{
+ "source": "/tmp/claude-0/s/961657577157/scratchpad/w/fast.mov",
+ "transcript": "/tmp/claude-0/s/961657577157/scratchpad/w/tr_fast.json",
+ "workdir": "/tmp/claude-0/s/961657577157/scratchpad/w",
+ "rotate": "none",
+ "fps": 30,
+ "color": "unsharp=5:5:0.5:3:3:0,eq=contrast=1.03:saturation=1.03",
+ "audio_extra": "acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80",
+ "corrections": {
+  "cek": "cek"
+ },
+ "segments": [
+  {
+   "note": "hook",
+   "start": 0.2,
+   "end": 1.927,
+   "zoom": 1,
+   "zoom_to": 1.05,
+   "cy": 0.3
+  },
+  {
+   "note": "hook2",
+   "start": 2.2,
+   "end": 3.727,
+   "zoom": 1.12,
+   "zoom_to": 1.16,
+   "cy": 0.3
+  },
+  {
+   "note": "satu",
+   "start": 5.273,
+   "end": 5.836,
+   "zoom": 1,
+   "zoom_to": 1,
+   "cy": 0.3
+  },
+  {
+   "note": "kesihatan",
+   "start": 6.109,
+   "end": 6.773,
+   "zoom": 1.14,
+   "zoom_to": 1.18,
+   "cy": 0.3
+  },
+  {
+   "note": "bila",
+   "start": 7.318,
+   "end": 9.155,
+   "zoom": 1,
+   "zoom_to": 1.04,
+   "cy": 0.3
+  },
+  {
+   "note": "gula",
+   "start": 9.336,
+   "end": 10.655,
+   "zoom": 1.1,
+   "zoom_to": 1.14,
+   "cy": 0.3
+  },
+  {
+   "note": "dua tenaga",
+   "start": 13.336,
+   "end": 14.164,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cy": 0.3
+  },
+  {
+   "note": "bangun",
+   "start": 14.482,
+   "end": 15.455,
+   "zoom": 1.12,
+   "zoom_to": 1.16,
+   "cy": 0.3
+  },
+  {
+   "note": "belum",
+   "start": 15.655,
+   "end": 16.955,
+   "zoom": 1,
+   "zoom_to": 1.04,
+   "cy": 0.3
+  },
+  {
+   "note": "tiga",
+   "start": 18.936,
+   "end": 20.0,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cy": 0.3
+  },
+  {
+   "note": "marah",
+   "start": 20.273,
+   "end": 21.0,
+   "zoom": 1.08,
+   "zoom_to": 1.12,
+   "cy": 0.3
+  },
+  {
+   "note": "simpan",
+   "start": 21.182,
+   "end": 22.318,
+   "zoom": 1,
+   "zoom_to": 1.03,
+   "cy": 0.3
+  },
+  {
+   "note": "jaga",
+   "start": 23.109,
+   "end": 23.955,
+   "zoom": 1.15,
+   "zoom_to": 1.2,
+   "cy": 0.3
+  },
+  {
+   "note": "keluarga",
+   "start": 24.091,
+   "end": 25.727,
+   "zoom": 1.3,
+   "zoom_to": 1.4,
+   "cy": 0.3
+  }
+ ]
+}

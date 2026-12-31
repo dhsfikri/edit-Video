@@ -1,0 +1,179 @@
+{
+ "base": "/tmp/claude-0/s/961657577157/scratchpad/w/base.mov",
+ "out": "/tmp/claude-0/s/961657577157/scratchpad/w/PAKQU01_draf_v1.mp4",
+ "fps": 30,
+ "insert": {
+  "at": 16.75,
+  "dur": 2.95
+ },
+ "broll": [
+  {
+   "src": "/tmp/claude-0/s/961657577157/scratchpad/w/kasut.mp4",
+   "start": 10.133,
+   "dur": 0.7
+  },
+  {
+   "src": "/tmp/claude-0/s/961657577157/scratchpad/w/pack.mp4",
+   "start": 16.767,
+   "dur": 3.4
+  }
+ ],
+ "overlay": "/tmp/claude-0/s/961657577157/scratchpad/w/overlay.mov",
+ "sfx": [
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 0,
+   "vol": 0.5
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 0.25,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 1.7,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 1.85,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 3.19,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 3.39,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 7.787,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 7.987,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 10.983,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 11.183,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 13.93,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 14.13,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 3.97,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 8.34,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 11.6,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 15.4,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 5.8,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 5.8,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 6.72,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 6.72,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 7.33,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 7.33,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 4.576,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 8.76,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 12.162,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 12.874,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/swish.wav",
+   "at": 10.02,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/riser.wav",
+   "at": 16.067,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 16.767,
+   "vol": 0.7
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/shimmer.wav",
+   "at": 16.967,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 17.367,
+   "vol": 0.4
+  }
+ ]
+}
