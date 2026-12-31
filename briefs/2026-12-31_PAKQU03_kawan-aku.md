@@ -1,15 +1,16 @@
-# PAKQU03 "Kawan Aku Lah..." (TOFU, tanpa produk/jenama) - skrip v3, menunggu kelulusan
+# PAKQU03 "Kawan Aku Lah..." (TOFU, tanpa produk/jenama) - skrip v4, menunggu kelulusan
 (v1 "Abang Penat" ditolak: tak best. Slow, sedih, boleh diagak.)
 ~30s, 9:16, kedai mamak malam, 4 lelaki 38-45 (Man, Joe, Bob, Din) + pekerja kedai. Lakonan selamba, muka serius.
 0-3   Man (bisik): "Weh, nak tanya. Kawan aku lah..."
 3-7   Joe: "Kenapa kawan kau?" Man: "Dia... dah tak boleh sangat dengan bini dia."
-7-9   Senyap. Sudu berhenti kacau.
-9-11  Bob: "Kawan aku pun sama." Din angguk sahaja (dialog dibuang).
-11-13 Pekerja letak teh tarik: "Kawan saya pun, bang."
-13-15 Man: "Ramai jugak eh... kawan kita."
-15-21 Joe: "Dah jumpa doktor?" Man: "Belum. Dia malu." Joe: "Aku teman. Kawan aku pun nak pergi."
-21-27 Joe pandang kamera: "Kalau 'kawan' kau pun sama... klik butang kat bawah. Kita sembang, man to man."
-27-30 Semua hirup teh. Teks: "Hampir 1 dalam 3 lelaki. Semua 'kawan aku'." + "Klik butang di bawah / Sembang man to man"
+7-11  Joe: "Dah jumpa doktor?" Man: "Dia malu." Joe: "Jom, aku teman. Kawan aku pun nak pergi."
+11-12 Senyap. Man pandang Joe. Sudu berhenti kacau.
+12-14 Bob: "Kawan aku pun sama." Din angguk.
+14-16 Pekerja letak teh tarik: "Kawan saya pun, bang."
+16-19 Man: "Ramai jugak eh... kawan kita."
+19-26 Joe pandang kamera: "Kalau 'kawan' kau pun sama... klik butang kat bawah. Kita sembang, man to man."
+26-30 Semua hirup teh. Teks: "Hampir 1 dalam 3 lelaki. Semua 'kawan aku'." + "Klik butang di bawah / Sembang man to man"
 Angka: 31.6%, NHMS 2019, lelaki 18+ (PMC10700487).
 Penjanaan: Muse 2.0, 5 kredit. Risiko: 5 pelakon bercakap, mulut/suara boleh tertukar. Label AI dihidupkan.
 v3: CTA Sir (klik butang, sembang man to man) masuk; CTA "tag kawan" dibuang supaya satu CTA sahaja.
+v4: babak doktor dinaikkan ke saat 7 (arahan Sir: 10 saat pertama paling penting), dialog dipendekkan.
