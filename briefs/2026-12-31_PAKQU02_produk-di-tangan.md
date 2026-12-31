@@ -159,3 +159,5 @@ Penjanaan 2 (r2v): sachet & kawan lari, ditolak. Prompt dibetulkan: `projects/PA
 
 ### Edit draf v1 (video tangga job_5Is51NRwBOikVg9UpkDS7w)
 Sir sahkan guna video ini. 19.25s, potong senyap 5.7s, B-roll herba (Tongkat Ali / Ginseng / Safed Musli) dari penjanaan 2 dengan crop supaya sachet salah tak nampak. SFX sahaja, tiada muzik. Menunggu semakan Sir.
+
+**FINAL** — draf v1 diluluskan Sir ("Ok, buat final"). Fail: `20261231_pakqu-baru-35-kot.mp4` (sama seperti draf v1). Sebelum post: bukti "Bersih", nombor MAL, offer di link, label AI.
