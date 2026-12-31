@@ -24,3 +24,6 @@ Lelaki memancing tepi sungai, petang. Lawak motor ditukar kepada memancing; anal
 | 24-33 | Macam memancing la bang. Baru baling sekali, takkan terus nak dapat. Kena sabar. | Baling joran |
 | 33-38 | Tapi kalau bang ada makan ubat, tanya kami dulu. | Muka dekat, serius |
 | 38-45 | Nak cuba? Klik butang di bawah. | Joran bergegar, tarik sungguh-sungguh: dapat selipar. Pandang kamera: "Ha, sabar." |
+
+## v3 - dua jana (18s + 20s), siap ±33-35s
+Ayat sama seperti v2 kecuali "tanya kami dulu" -> "tanya doktor dulu". Produk ditampal masa edit. Prompt & semakan: projects/PAKQU05/prompt.md. Menunggu "jana".
