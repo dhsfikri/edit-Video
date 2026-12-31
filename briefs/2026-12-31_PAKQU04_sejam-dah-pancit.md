@@ -1,4 +1,4 @@
-# PAKQU04 "Sejam Dah Pancit" - skrip diluluskan Sir; prompt siap, MENUNGGU ARAHAN JANA
+# PAKQU04 "Sejam Dah Pancit" - skrip diluluskan Sir; prompt siap, DIJANA (job_9XQ7Y9vcmcdiMuuwoLbL0g)
 Angle (idea Sir): dulu drive jauh selamba, sekarang banyak berhenti, anak jadi alasan. Lawak selamba + placement Pak Qu.
 Headline: DULU 8 JAM STEADY. SEKARANG SEJAM DAH PANCIT. (ditolak: "4 jam baru Temerloh", tak sampai isu tenaga)
 Skrip: lihat projects/PAKQU04/prompt.md. CTA Sir: "Nak yang lebih mudah? Klik butang di bawah."

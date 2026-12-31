@@ -37,3 +37,5 @@ AVOID: on-screen text, subtitles, other logos or brand names, readable signboard
 
 ## Semak lepas jana
 Mulut ikut orang betul · muka/baju sama · pemandu di kanan · loghat Malaysia · "Safed Musli" jelas · sachet betul & nampak sampai saat 30 · isteri pandang kamera pada CTA
+
+Job: job_9XQ7Y9vcmcdiMuuwoLbL0g (5 kredit)
