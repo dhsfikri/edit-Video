@@ -16,8 +16,7 @@ def slot(m):
     return f'<{m[1]} class="{c}" style="aspect-ratio:{info[k][1].replace(":","/")}"><img src="{B+URL[k]}" alt="{info[k][0]}"{"" if k=="G1" else " loading=lazy"}></{m[1]}>'
 s = re.sub(r'<(div|figure)(?: class="([^"]*)")? data-g="(\w+)"></\1>', slot, s)
 s = s.replace("img/pek.webp", B+URL["pek"]).replace("img/musli.jpg", B+URL["musli"])
-# nota draf, S7, S8 dan item dokumen dibuang
-rx(r'<section data-perlu="S8">.*?</section>\n\n', ""); rx(r'<section class="teal" data-perlu="S7">.*?</section>\n\n', "")
+# senarai gambar dibuang
 rx(r'<section id="senarai".*?</section>\n\n', "")
 s = s.replace(' data-draf', "")
 # tetapan dan skrip ringkas (pixel diurus dalam tetapan BCL)
