@@ -127,3 +127,6 @@ Tak jadi: banyak senyap; dipotong supaya laju.
 | Butang CTA kena dagu anak | Turunkan ke y 1035 |
 | Bunyi draf -12.7 LUFS | Kurangkan 1.3 dB → -14.0 |
 | `extend` ditolak `party_server` (2027-01-01, PAKQU05 bahagian 2, dua cubaan, 0 kredit): mod ini hanya di Server 2, dikhaskan untuk Muse Party | Tunggu acara tamat dan cuba semula (klip sumber disimpan 48 jam). `t2v`/`i2v` 9:16 masih jalan di Server 1 |
+| Grafik edit: teks lebar bertindih paket yang dipegang (PAKQU05) | Hadkan sari kata 2 perkataan, x 60–590, masa paket di kanan |
+| Frame pertama overlay tunjuk semua teks serentak | Sembunyi dengan `gsap.set`, bukan `tl.set(...,0)` |
+| Render HyperFrames mati bila dijalankan dengan `&` dalam satu arahan | Jalankan sebagai tugas latar sendiri |

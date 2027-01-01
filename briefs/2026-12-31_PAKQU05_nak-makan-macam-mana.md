@@ -29,3 +29,8 @@ Lelaki memancing tepi sungai, petang. Lawak motor ditukar kepada memancing; anal
 Ayat sama seperti v2 kecuali "tanya kami dulu" -> "tanya doktor dulu". Produk ditampal masa edit. Prompt & semakan: projects/PAKQU05/prompt.md. Menunggu "jana".
 
 v4 (Sir): dia pegang paket Pak Qu masa jana (i2v + gambar paket); ayat tak berubah. Menunggu "jana".
+
+## Edit draf v1 (2027-01-01)
+Sir pilih tajuk gaya B "nak lebih motion graphic". Template baru `motion/ads-kinetik/`. Siap 32.8s (dari 38s).
+0-2 tajuk besar · 6.1 ikan paus · 8.3 BUKAN MAGIK · 10.3 1 BIJI / 2 HARI SEKALI · 13.1 10 BIJI = 20 HARI + 10 kapsul · 15.8-18.2 skrin paket sebenar + 3 herba · 22.3 KENA SABAR · 26.7 butang, kekal sampai habis · 27.6 selipar.
+Dos ikut dokumen Product Knowledge Sir; perlu disahkan dengan label. Menunggu semakan Sir.

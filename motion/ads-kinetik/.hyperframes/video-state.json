@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "historyId": "ad4a35fe-b444-485b-8846-3cfe9e975bee",
+  "currentRevision": "c8f7469d-a608-4318-bb0d-6443af6f97f9",
+  "pendingChanges": false,
+  "files": {
+    "assets/anton-latin-400-normal.woff2": {
+      "hash": "d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/d0/d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/montserrat-latin-800-normal.woff2": {
+      "hash": "ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/ba/ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b"
+    },
+    "assets/produk.jpg": {
+      "hash": "388b0532bb2c99b772a5b983281f921d90b3b598be13ed52da5f2fb139602667",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/38/388b0532bb2c99b772a5b983281f921d90b3b598be13ed52da5f2fb139602667"
+    },
+    "data.js": {
+      "hash": "2038a51f696f771a038491129eabe90edb3446e88e79932d6feb310717c7aa2a",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/20/2038a51f696f771a038491129eabe90edb3446e88e79932d6feb310717c7aa2a"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "b46b1dfcf11f2580b67ea97651d059f332fd4fcf4c64beba93b5c4d7b67668e0",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/b4/b46b1dfcf11f2580b67ea97651d059f332fd4fcf4c64beba93b5c4d7b67668e0"
+    },
+    "meta.json": {
+      "hash": "a4310c9c13afa024c59582ea556f534b908d5a17c385f9881a1dc8aefb05396c",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/a4/a4310c9c13afa024c59582ea556f534b908d5a17c385f9881a1dc8aefb05396c"
+    },
+    "package.json": {
+      "hash": "d65072d9adb98a231fbce786472973c9f7a7d6416b552ae01350e72077a2931f",
+      "content": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/d6/d65072d9adb98a231fbce786472973c9f7a7d6416b552ae01350e72077a2931f"
+    }
+  },
+  "revisions": {
+    "c8f7469d-a608-4318-bb0d-6443af6f97f9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798767833646,
+      "endedAt": 1798767833647,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/72/72e25e0a1b11da2a39adcc62d0a440c81ed68e0f79e96a6c15dedcf8242d51b5",
+          "after": "/root/.cache/hyperframes/history/ad4a35fe-b444-485b-8846-3cfe9e975bee/blobs/b4/b46b1dfcf11f2580b67ea97651d059f332fd4fcf4c64beba93b5c4d7b67668e0"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "4e7562bc-71c8-41d2-848e-4a083f5b8ac7",
+      "completedAt": 1798767913460,
+      "output": "/tmp/claude-0/s/961657577157/scratchpad/e5/overlay.mov",
+      "status": "completed",
+      "revision": "c8f7469d-a608-4318-bb0d-6443af6f97f9"
+    },
+    "retainedRevisions": [
+      "c8f7469d-a608-4318-bb0d-6443af6f97f9"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

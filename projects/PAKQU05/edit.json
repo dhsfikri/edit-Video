@@ -1,0 +1,92 @@
+{
+ "source": "/tmp/claude-0/s/961657577157/scratchpad/e5/src.mov",
+ "transcript": "/tmp/claude-0/s/961657577157/scratchpad/e5/tr.json",
+ "workdir": "/tmp/claude-0/s/961657577157/scratchpad/e5",
+ "rotate": "none",
+ "fps": 24,
+ "color": "unsharp=5:5:0.4:3:3:0",
+ "audio_extra": "acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80",
+ "segments": [
+  {
+   "note": "hook",
+   "start": 0.2,
+   "end": 2.28,
+   "zoom": 1,
+   "zoom_to": 1.06,
+   "cx": 0.5,
+   "cy": 0.3
+  },
+  {
+   "note": "silap",
+   "start": 2.66,
+   "end": 7.5,
+   "zoom": 1,
+   "zoom_to": 1.06,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "magik",
+   "start": 7.88,
+   "end": 10.08,
+   "zoom": 1,
+   "zoom_to": 1.07,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "dos",
+   "start": 10.55,
+   "end": 16.55,
+   "zoom": 1,
+   "zoom_to": 1.05,
+   "cx": 0.5,
+   "cy": 0.35
+  },
+  {
+   "note": "herba",
+   "start": 18.3,
+   "end": 22.42,
+   "zoom": 1,
+   "zoom_to": 1.04,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "pancing",
+   "start": 22.6,
+   "end": 26.55,
+   "zoom": 1,
+   "zoom_to": 1.05,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "ubat",
+   "start": 26.78,
+   "end": 29.25,
+   "zoom": 1,
+   "zoom_to": 1.05,
+   "cx": 0.5,
+   "cy": 0.4
+  },
+  {
+   "note": "cta",
+   "start": 29.82,
+   "end": 31.95,
+   "zoom": 1.06,
+   "zoom_to": 1.1,
+   "cx": 0.5,
+   "cy": 0.3
+  },
+  {
+   "note": "joran",
+   "start": 32.8,
+   "end": 37.95,
+   "zoom": 1,
+   "zoom_to": 1,
+   "cx": 0.5,
+   "cy": 0.4
+  }
+ ]
+}

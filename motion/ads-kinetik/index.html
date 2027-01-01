@@ -1,0 +1,105 @@
+<!doctype html>
+<!-- ADS KINETIK (telus 1080x1920): tajuk besar "slam", kotak kuning, sapuan jalur, kapsul, butang.
+     Data: data.js -> window.EDIT (lihat projects/PAKQU05/build.py). Semua teks x 60-900, y 220-1440. -->
+<html lang="ms" data-resolution="portrait"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script><script src="data.js"></script>
+<style>
+@font-face{font-family:"Montserrat";font-weight:800;src:url("assets/montserrat-latin-800-normal.woff2") format("woff2")}
+@font-face{font-family:"Anton";src:url("assets/anton-latin-400-normal.woff2") format("woff2")}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent}
+#root{position:relative;width:100%;height:100%;font-family:"Montserrat",sans-serif;overflow:hidden}
+.a{position:absolute}.sh{filter:drop-shadow(0 8px 0 rgba(0,0,0,.55))}
+svg{position:absolute;overflow:visible;display:block}
+.bar{position:absolute;top:-200px;height:2320px;width:900px;transform:skewX(-14deg)}
+.grp{position:absolute;left:60px;width:840px;text-align:center}
+.grp{white-space:nowrap}.sw{display:inline-block;margin:0 7px;font-weight:800;color:#fff;font-size:56px;line-height:80px;-webkit-text-stroke:10px #0b0b0b;paint-order:stroke fill}
+.sw.on{color:#ffd60a;font-size:70px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="32.79" data-width="1080" data-height="1920">
+<div id="layer" class="clip" data-start="0" data-duration="32.79" data-track-index="0"></div></div>
+<script>
+const E=window.EDIT,D=E.duration,Y="#FFD60A",K="#0B0B0B",T="#25C4C9",layer=document.getElementById("layer"),tl=gsap.timeline({paused:true});
+const el=h=>{const t=document.createElement("template");t.innerHTML=h.trim();return t.content.firstChild};
+const put=(h,p)=>(p||layer).appendChild(el(h));
+// kumpulan muncul pada s, hilang pada e
+const G=(s,e,x,y,w,h)=>{const g=put(`<div class="a" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"></div>`);if(s>0){gsap.set(g,{autoAlpha:0});tl.set(g,{autoAlpha:1},s)}if(e<D)tl.set(g,{autoAlpha:0},e);return g};
+// teks Anton dipadankan tepat kepada kotak w x h (tinggi huruf besar = h)
+const CAP=.8633;
+const txt=(p,t,x,y,w,h,c,cls="")=>put(`<div class="a ${cls}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><svg width="${w}" height="${h}"><text x="0" y="${h}" font-family="Anton" font-size="${h/CAP}" fill="${c}" textLength="${w}" lengthAdjust="spacingAndGlyphs">${t}</text></svg></div>`,p);
+const box=(p,x,y,w,h,c)=>put(`<div class="a" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${c}"></div>`,p);
+const slam=(n,t,r=0,d=.2)=>tl.fromTo(n,{opacity:0,scale:2.1,rotation:r},{opacity:1,scale:1,rotation:0,duration:d,ease:"power4.in"},t);
+const shake=(n,t,a=12)=>tl.to(n,{keyframes:[{x:-a,y:a*.6},{x:a*.8,y:-a*.5},{x:-a*.4,y:a*.3},{x:0,y:0}],duration:.2,ease:"none"},t);
+const wipeIn=(n,t,d=.2)=>tl.fromTo(n,{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:d,ease:"power3.out"},t);
+
+// 1. HOOK: perkataan jatuh satu-satu, kotak kuning disapu masuk, pecah dua masa keluar
+{const e=E.hook.end+.1,g=G(0,e,0,0,1080,1920);
+ const sh=put(`<div class="a" style="left:0;top:760px;width:1080px;height:1160px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.8) 32%,rgba(0,0,0,.8))"></div>`,g);
+ const A=put(`<div class="a" style="inset:0;transform-origin:480px 1100px"></div>`,g),B=put(`<div class="a" style="inset:0;transform-origin:480px 1330px"></div>`,g);
+ const tag=put(`<div class="a" style="left:60px;top:912px;width:250px;height:72px;background:${T}"></div>`,A);txt(tag,"PAK QU NI,",20,15,210,42,K);
+ const n=txt(A,"NAK",60,1006,275,190,"#fff","sh"),m=txt(A,"MAKAN",375,1006,525,190,"#fff","sh");
+ const ob=box(B,70,1232,830,206,K),yb=box(B,60,1218,830,206,Y),c=txt(B,"MACAM",84,1242,420,158,K),q=txt(B,"MANA?",530,1242,336,158,K);
+ tl.set(n,{scale:1},0);tl.fromTo(n,{scale:1.1},{scale:1,duration:.12,ease:"power3.in"},0);
+ slam(m,.06,8,.16);shake(A,.22);tl.fromTo(tag,{x:-340},{x:0,duration:.2,ease:"back.out(1.6)"},.24);
+ wipeIn(yb,.3,.18);wipeIn(ob,.36,.18);slam(c,.38,-8,.16);slam(q,.52,10,.16);shake(B,.68,16);
+ tl.to(B,{rotation:-2.5,duration:.18,ease:"back.out(3)"},.7);
+ tl.to(A,{scale:1.035,duration:E.hook.end-1,ease:"none"},.8);
+ tl.to(q,{keyframes:[{rotation:7,scale:1.12},{rotation:-6},{rotation:4},{rotation:0,scale:1}],duration:.5,ease:"sine.inOut"},1.25);
+ tl.to(A,{x:-1100,duration:.2,ease:"power3.in"},E.hook.end-.18);tl.to(B,{x:1100,duration:.2,ease:"power3.in"},E.hook.end-.18);}
+
+// 2. IKAN PAUS melompat
+{const p=E.paus,g=G(p.t,p.end,0,0,1080,1920);
+ const w=put(`<div class="a sh" style="left:60px;top:945px;width:475px;height:300px"><svg width="475" height="300" viewBox="0 0 380 240"><path d="M20 130C30 50 130 20 215 45c60 18 85 55 105 75 5-30 0-55-15-75 30 0 45 15 50 35 8-18 20-28 25-28 2 45-12 90-50 110-50 60-160 75-235 45C50 185 15 170 20 130Z" fill="${T}" stroke="${K}" stroke-width="9" stroke-linejoin="round"/><path d="M24 150c50 30 120 35 175 12-20 40-60 58-104 45C55 195 30 175 24 150Z" fill="#fff"/><circle cx="92" cy="112" r="11" fill="${K}"/><path d="M130 40C120 5 95 5 88 18M130 40C140 5 165 5 172 18" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg></div>`,g);
+ const R=put(`<div class="a" style="inset:0;transform-origin:330px 1360px"></div>`,g);const b=box(R,60,1282,500,138,Y),t=txt(R,"IKAN PAUS?",84,1300,452,102,K);
+ tl.fromTo(w,{y:330,x:-60,rotation:35,opacity:0},{y:-30,x:30,rotation:-14,opacity:1,duration:.3,ease:"power2.out"},p.t);tl.to(w,{y:20,rotation:6,duration:.4,ease:"sine.inOut"},p.t+.3);
+ wipeIn(b,p.t+.08);slam(t,p.t+.14,-6,.16);tl.to(R,{rotation:-3,duration:.15,ease:"back.out(3)"},p.t+.3);}
+
+// 3. BUKAN MAGIK: cop
+{const p=E.magik,g=G(p.t,p.end,0,0,1080,1920),R=put(`<div class="a sh" style="left:100px;top:1288px;width:760px;height:146px;background:${K};border:8px solid ${Y}"></div>`,g);
+ txt(R,"BUKAN",28,16,310,98,"#fff");txt(R,"MAGIK",376,16,340,98,Y);tl.fromTo(R,{scale:2.4,rotation:14,opacity:0},{scale:1,rotation:-3,opacity:1,duration:.18,ease:"power4.in"},p.t);shake(g,p.t+.18,14);}
+
+// 4. DOS: 1 BIJI + 2 HARI SEKALI, kemudian 10 kapsul = 20 HARI
+{const p=E.dos,cut=p.pek-.06,g=G(p.biji,cut,0,0,1080,1920);
+ const a=put(`<div class="a" style="left:60px;top:228px;width:280px;height:170px;background:${K};transform-origin:50% 50%"></div>`,g);txt(a,"1 BIJI",24,26,232,118,Y);slam(a,p.biji,-10,.17);shake(g,p.biji+.17,10);
+ const b=put(`<div class="a" style="left:340px;top:228px;width:560px;height:170px;background:${Y}"></div>`,g),t=txt(b,"2 HARI SEKALI",24,26,512,118,K);
+ tl.set(b,{clipPath:"inset(0 100% 0 0)"},0);wipeIn(b,p.hari,.2);tl.fromTo(t,{x:-120},{x:0,duration:.25,ease:"back.out(1.8)"},p.hari);
+ tl.to(g,{y:-10,duration:.12,yoyo:true,repeat:1,ease:"sine.out"},p.hari+.5);
+ const h=G(cut,p.end,0,0,1080,1920),c=put(`<div class="a" style="left:60px;top:228px;width:330px;height:170px;background:${K}"></div>`,h);txt(c,"10 BIJI",24,26,282,118,"#fff");
+ slam(c,p.pek-.06,8,.14);
+ const q=put(`<div class="a" style="left:390px;top:228px;width:510px;height:170px;background:${Y}"></div>`,h);txt(q,"= 20 HARI",26,26,458,118,K);tl.set(q,{clipPath:"inset(0 100% 0 0)"},0);wipeIn(q,p.cukup,.2);shake(h,p.cukup+.2,10);
+ const r=put(`<div class="a" style="left:60px;top:1338px;width:840px;height:96px;background:rgba(11,11,11,.85);border-radius:48px"></div>`,h);
+ tl.fromTo(r,{scaleX:0},{scaleX:1,duration:.15,ease:"power2.out"},cut);
+ for(let i=0;i<10;i++){const k=put(`<div class="a" style="left:${34+i*78}px;top:12px;width:40px;height:72px;border-radius:20px;border:4px solid #fff;overflow:hidden;background:linear-gradient(${T} 50%,${Y} 50%)"></div>`,r);tl.fromTo(k,{scale:0,rotation:-160},{scale:1,rotation:12,duration:.18,ease:"back.out(2.5)"},p.pek+i*.05)}}
+
+// 5. HERBA: skrin penuh, paket sebenar + nama jatuh satu-satu
+{const p=E.herba,g=G(p.t,p.end,0,0,1080,1920);box(g,0,0,1080,1920,Y);
+ const ray=put(`<div class="a" style="left:-960px;top:-540px;width:3000px;height:3000px;background:repeating-conic-gradient(#ffe45c 0 9deg,#FFD60A 9deg 18deg)"></div>`,g);tl.fromTo(ray,{rotation:0},{rotation:28,duration:p.end-p.t,ease:"none"},p.t);
+ const s=put(`<div class="a" style="left:255px;top:228px;width:450px;height:598px;border-radius:8px;box-shadow:0 26px 40px rgba(0,0,0,.35);overflow:hidden"><img src="assets/produk.jpg" style="width:100%;height:100%"/></div>`,g);
+ tl.fromTo(s,{y:900,rotation:-24},{y:0,rotation:-4,duration:.32,ease:"back.out(1.5)"},p.t+.02);tl.to(s,{rotation:3,scale:1.04,duration:p.end-p.t-.34,ease:"sine.inOut"},p.t+.34);
+ [["TONGKAT ALI",K,"#fff",-2],["GINSENG","#fff",K,1.5],["SAFED MUSLI",K,Y,-1.5]].forEach(([t,bg,c,r],i)=>{const w=i==1?600:840,b=put(`<div class="a" style="left:${480-w/2}px;top:${872+i*188}px;width:${w}px;height:170px;background:${bg}"></div>`,g);
+  txt(b,t,34,26,w-68,118,c);tl.fromTo(b,{x:i%2?1100:-1100,rotation:r*5},{x:0,rotation:r,duration:.2,ease:"back.out(1.3)"},p.n[i]-.04);shake(s,p.n[i]+.1,8)});}
+
+// 6. KENA SABAR
+{const p=E.sabar,g=G(p.t,p.end,0,0,1080,1920),R=put(`<div class="a" style="left:130px;top:1284px;width:700px;height:146px;background:${Y}"></div>`,g);wipeIn(R,p.t,.16);const a=txt(R,"KENA",28,22,270,102,K),b=txt(R,"SABAR.",336,22,336,102,K);slam(a,p.t+.04,0,.13);slam(b,p.t+.17,6,.15);tl.to(R,{rotation:-2.5,duration:.15,ease:"back.out(3)"},p.t+.34);}
+
+// 7. BUTANG: kekal sampai habis, mengecil ke kiri bawah masa punchline
+{const p=E.cta,g=G(p.t,D+1,0,0,1080,1920),b=put(`<div class="a" style="left:60px;top:1262px;width:840px;height:168px;border-radius:84px;background:${Y};border:8px solid ${K};transform-origin:0 100%;box-shadow:0 12px 0 rgba(0,0,0,.55)"></div>`,g);
+ txt(b,"KLIK BUTANG DI BAWAH",58,34,600,84,K);const ar=put(`<div class="a" style="left:700px;top:18px;width:116px;height:116px;border-radius:58px;background:${K}"><svg width="116" height="116"><path d="M58 24V84M32 60L58 88L84 60" stroke="${Y}" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`,b);
+ tl.fromTo(b,{y:420,scale:.7},{y:0,scale:1,duration:.3,ease:"back.out(1.7)"},p.t);
+ tl.to(b,{keyframes:[{scale:.93},{scale:1.03},{scale:1}],duration:.3},p.t+.42);
+ tl.to(b,{scale:.68,duration:.25,ease:"power2.inOut"},p.small);
+ const m=Math.floor((D-p.t-.4)/.5);tl.fromTo(ar,{y:-7},{y:9,duration:.25,yoyo:true,repeat:m*2-1,ease:"sine.inOut"},p.t+.35);}
+
+// SAPUAN JALUR pada sambungan
+E.wipe.forEach(t=>{[K,T,Y].forEach((c,i)=>{const b=put(`<div class="bar" style="left:0;background:${c};width:${[1500,420,300][i]}px"></div>`);const off=[0,1480,1880][i];
+ gsap.set(b,{x:-2600+off,skewX:-14,autoAlpha:0});tl.set(b,{autoAlpha:1},t-.17);tl.fromTo(b,{x:-2600+off},{x:1400+off,duration:.36,ease:"none",immediateRender:false},t-.17);tl.set(b,{autoAlpha:0},t+.2)})});
+
+// SUBTITLE
+{const hid=w=>E.hide.some(([a,b])=>w.s>=a&&w.s<b),gs=[];let cur=[];
+ E.words.forEach((w,i)=>{const q=E.words[i-1];if(hid(w)){if(cur.length)gs.push(cur);cur=[];return}
+  if(cur.length&&(cur.length>=(q.s<E.paus.t&&q.s>E.hook.end?E.subMax||2:3)||w.s-q.e>.3||/[.,?!]$/.test(q.w))){gs.push(cur);cur=[]}cur.push(w)});if(cur.length)gs.push(cur);
+ gs.forEach((g,i)=>{const [,top,sw=840]=E.subPos.filter(([t])=>g[0].s>=t-.03).pop(),n=put(`<div class="grp" style="top:${top}px;width:${sw}px"></div>`),sp=g.map(w=>put(`<span class="sw">${w.w}</span>`,n)),s0=Math.max(g[0].s-.05,0),nx=gs[i+1];
+  let e=Math.min(g[g.length-1].e+.35,nx?nx[0].s-.05:D);E.hide.forEach(([a])=>{if(a>s0&&a<e)e=a});
+  gsap.set(n,{autoAlpha:0});tl.set(n,{autoAlpha:1},s0);tl.fromTo(n,{scale:.8,y:14},{scale:1,y:0,duration:.13,ease:"back.out(2)"},s0);tl.set(n,{autoAlpha:0},e);
+  g.forEach((w,j)=>{tl.set(sp[j],{className:"sw on"},w.s);tl.set(sp[j],{className:"sw"},g[j+1]?g[j+1].s:w.e+.15)})});}
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

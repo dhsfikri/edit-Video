@@ -1,0 +1,138 @@
+{
+ "base": "/tmp/claude-0/s/961657577157/scratchpad/e5/base.mov",
+ "out": "/tmp/claude-0/s/961657577157/scratchpad/e5/PAKQU05_draf_v1.mp4",
+ "fps": 24,
+ "overlay": "/tmp/claude-0/s/961657577157/scratchpad/e5/overlay.mov",
+ "sfx": [
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 0.02,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 0.3,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 1.825,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 15.575,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/whoosh.wav",
+   "at": 27.405,
+   "vol": 0.3
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 6.1,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 8.385,
+   "vol": 0.25
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 10.28,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 11.17,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 13.95,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.16,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.21,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.26,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.31,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.36,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.41,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.46,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.51,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.56,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 13.61,
+   "vol": 0.16
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 15.995,
+   "vol": 0.22
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 16.895,
+   "vol": 0.22
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/impact.wav",
+   "at": 17.475,
+   "vol": 0.22
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 22.32,
+   "vol": 0.35
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/pop.wav",
+   "at": 26.665,
+   "vol": 0.4
+  },
+  {
+   "src": "/home/user/edit-Video/projects/PAKQU01/sfx/tick.wav",
+   "at": 27.115,
+   "vol": 0.4
+  }
+ ]
+}
