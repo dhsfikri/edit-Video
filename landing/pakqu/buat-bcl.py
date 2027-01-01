@@ -19,7 +19,6 @@ s = s.replace("img/pek.webp", B+URL["pek"]).replace("img/musli.jpg", B+URL["musl
 # nota draf, S7, S8 dan item dokumen dibuang
 rx(r'<section data-perlu="S8">.*?</section>\n\n', ""); rx(r'<section class="teal" data-perlu="S7">.*?</section>\n\n', "")
 rx(r'<section id="senarai".*?</section>\n\n', "")
-rx(r'    <li><b>Dokumen yang boleh disemak</b>.*?</li>\n', ""); s = s.replace("semak tiga benda ni dulu", "semak dua benda ni dulu")
 s = s.replace(' data-draf', "")
 # tetapan dan skrip ringkas (pixel diurus dalam tetapan BCL)
 rx(r'<meta name="claude:search".*?>\n', "")
