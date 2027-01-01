@@ -2,7 +2,7 @@
 import re, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 B = "https://platform-bcl.bsb-cdn.com/media/2027/01/inline-image-"
-URL = {"G1":"bHCCXTJs-6b3732a960cab.jpg","G2":"Y8WKpH8k-6b3732ab19bab.jpg","G3":"newKVjCR-6b3732acc19d5.jpg","G4":"vj28x1p3-6b3732ae9c046.jpg","G5":"m0VUBoF8-6b3732afd2c79.jpg","G6":"Nw3KFShR-6b3732b11f197.jpg","G7":"pPmqLVbP-6b3732b24ec89.jpg","G8":"J2TNAAOL-6b3732b38bd35.jpg","G9":"pLUl7r5N-6b3732b4b9cae.jpg","G10":"0SOhglap-6b3732b5e23d2.jpg","pek":"aKeHgb7r-6b3732e9450bf.webp"}
+URL = {"G1":"bHCCXTJs-6b3732a960cab.jpg","G2":"Y8WKpH8k-6b3732ab19bab.jpg","G3":"newKVjCR-6b3732acc19d5.jpg","G4":"vj28x1p3-6b3732ae9c046.jpg","G5":"m0VUBoF8-6b3732afd2c79.jpg","G6":"Nw3KFShR-6b3732b11f197.jpg","G7":"pPmqLVbP-6b3732b24ec89.jpg","G8":"J2TNAAOL-6b3732b38bd35.jpg","G9":"pLUl7r5N-6b3732b4b9cae.jpg","G10":"0SOhglap-6b3732b5e23d2.jpg","pek":"aKeHgb7r-6b3732e9450bf.webp","musli":"tvAkHxZl-6b375f5a02680.jpg"}
 s = open("index.html").read()
 info = {k:(n,r) for k,n,r in re.findall(r'^  (\w+):\{src:"[^"]*",n:"([^"]*)".*?r:"([^"]*)"', s, re.M)}
 def rx(p, b, n=1):
@@ -15,7 +15,7 @@ def slot(m):
     c = ((m[2] or "") + " slot").strip()
     return f'<{m[1]} class="{c}" style="aspect-ratio:{info[k][1].replace(":","/")}"><img src="{B+URL[k]}" alt="{info[k][0]}"{"" if k=="G1" else " loading=lazy"}></{m[1]}>'
 s = re.sub(r'<(div|figure)(?: class="([^"]*)")? data-g="(\w+)"></\1>', slot, s)
-s = s.replace("img/pek.webp", B+URL["pek"])
+s = s.replace("img/pek.webp", B+URL["pek"]).replace("img/musli.jpg", B+URL["musli"])
 # nota draf, S7, S8 dan item dokumen dibuang
 rx(r'<section data-perlu="S8">.*?</section>\n\n', ""); rx(r'<section class="teal" data-perlu="S7">.*?</section>\n\n', "")
 rx(r'<section id="senarai".*?</section>\n\n', ""); rx(r'<div class="bar" data-draf>.*?</div>\n', "")
