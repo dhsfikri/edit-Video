@@ -21,15 +21,16 @@ const TETAPAN = {
 /* ===== GAMBAR: isi "src" bila gambar siap, contoh "img/G1.jpg" ===== */
 const GAYA = " Photorealistic documentary photo, natural light, real skin texture, Malaysian setting, warm but not staged, shot on 35mm lens. No text, no logos, no watermark, no product packaging.";
 const GAMBAR = {
-  G1:{src:"",n:"Ayah terbaring, anak ajak main",d:"Ayah masih berbaju kerja di sofa. Anak pegang bola, tarik tangannya.",r:"4:3",p:"A Malay man around 40, short black hair and light moustache, wearing a dusty navy work shirt, lying exhausted on a worn sofa in a modest Malaysian flat living room at dusk, eyes half closed. His 6-year-old son in a t-shirt and shorts holds a football and gently pulls his father's hand, wanting to play. Wide shot, subjects in the lower two thirds, calm empty wall above."},
+  G1:{src:"",n:"Lelaki diam, simpan masalah",d:"Masih berbaju kerja, duduk di hujung sofa, pandang bawah. Isteri dan anak kabur di belakang.",r:"4:3",p:"A Malay man around 40, short black hair and light moustache, wearing a dusty navy work shirt, sitting on the edge of a worn sofa in a modest Malaysian flat at dusk, elbows on his knees, hands clasped, looking down in silence with tired worried eyes. Softly out of focus behind him, his wife in a hijab and young son at the dining table. Wide shot, strong side light, moody but dignified."},
   G2:{src:"",n:"Buruh binaan lepas Zohor",d:"Duduk di tapak, lap peluh, mata berat.",r:"4:3",p:"A Malay construction worker in his late 30s sitting on a stack of cement bags at a building site in harsh early afternoon sun, safety helmet on his knee, wiping sweat from his forehead with a small towel, heavy tired eyes. Medium shot."},
-  G3:{src:"",n:"Mekanik pegang bahu",d:"Di bengkel, badan sengal.",r:"4:3",p:"A Malay mechanic in his early 40s in a grease-stained grey coverall standing beside a car with an open bonnet in a small Malaysian workshop, one hand pressing his sore shoulder, tired expression. Medium shot."},
+  G3:{src:"",n:"Suami isteri, ada jarak",d:"Duduk satu sofa, masing-masing diam. Sopan, di ruang tamu.",r:"4:3",ref:"G1",p:"The same man as in the reference image and his wife in a hijab, both fully and modestly dressed, sitting at opposite ends of the same living room sofa in the evening, a clear gap between them, he looks away tired while she glances at him with concern. Quiet, respectful family mood."},
   G4:{src:"",n:"Ayah main bola dengan anak",d:"Orang yang sama dengan G1, petang, ketawa.",r:"4:3",ref:"G1",p:"The same father and son as in the reference image, now playing football together on a grassy field beside Malaysian flats in golden late afternoon light. The father is in a clean t-shirt, mid-step and laughing, the boy running with the ball. Wide energetic shot."},
   G5:{src:"",n:"Tiga herba satu susunan",d:"Tengah dikosongkan untuk pek sebenar.",r:"1:1",p:"Top-down still life on a dark wooden table: sliced Tongkat Ali root on the left, whole fresh Panax ginseng roots on the right, a small pile of dried white Safed Musli roots at the bottom. A clear empty space in the centre for a small packet. Soft side light, rich natural colour."},
   G6:{src:"",n:"Rider penghantaran",d:"Rehat atas motor di tepi jalan.",r:"3:4",p:"A Malay delivery rider in his early 30s resting on his small motorcycle at a shaded Malaysian roadside, plain unbranded dark jacket, helmet in his lap, looking at the camera with a calm tired face. Vertical portrait."},
   G7:{src:"",n:"Pemandu lori",d:"Di tempat duduk pemandu.",r:"3:4",p:"A Malay lorry driver in his mid 40s seated in the cab of his truck, arm resting on the open window, early morning light, looking at the camera with a calm face. Vertical portrait."},
   G8:{src:"",n:"Pekerja kilang syif",d:"Habis syif malam, di pintu kilang.",r:"3:4",p:"A Malay factory worker in his late 30s in a plain light blue uniform leaving a factory gate at dawn after a night shift, bag over his shoulder, looking at the camera with a calm tired face. Vertical portrait."},
   G9:{src:"",n:"Keluarga makan malam",d:"Orang yang sama dengan G1, segar dan senyum.",r:"4:3",ref:"G1",p:"The same father and son as in the reference image, with the mother wearing a hijab and a younger daughter, having a simple home-cooked dinner together at a small dining table in a Malaysian flat. The father is smiling and attentive. Warm lamp light, medium-wide shot."},
+  G10:{src:"",n:"Lelaki seorang diri dalam kereta",d:"Dah sampai rumah, tapi belum turun. Malam.",r:"4:3",ref:"G1",p:"The same man as in the reference image sitting alone in his parked old Malaysian sedan outside a flat at night, engine off, both hands resting on the steering wheel, staring ahead deep in thought, soft streetlight through the windscreen. Medium shot from outside the side window."},
   S1:{src:"",n:"Parcel tertutup",d:"Parcel sebenar yang pelanggan terima, tiada nama produk.",r:"4:3"},
   S2:{src:"",n:"2 kapsul di tapak tangan",d:"Kapsul sebenar, latar kosong, dekat tingkap.",r:"1:1"},
   S3:{src:"img/hero.jpg",n:"Pek dari depan",d:"Sementara guna frame video. Ganti dengan foto yang tajam.",r:"1:1",sementara:true},
@@ -66,7 +67,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .tag{position:absolute;left:10px;top:10px;background:var(--ink);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
 
 .atas{display:flex;justify-content:space-between;align-items:baseline}.logo{font-size:28px}
-.hero{padding-top:18px;gap:18px}.hero h1{font-size:clamp(30px,9.2vw,56px)}.hero h1 span{display:block;color:var(--gold);font-size:1.62em;line-height:.95;margin-bottom:.12em;white-space:nowrap}.sub{font-size:19px;line-height:1.35}
+.hero{padding-top:18px;gap:18px}.hero h1{font-size:clamp(30px,9.2vw,56px)}.hero h1 span{display:block;color:var(--gold);font-size:1.3em;line-height:.98;margin-bottom:.12em}.masalah{counter-reset:m;font-weight:600;font-size:19px;line-height:1.3}.masalah li{counter-increment:m;display:grid;grid-template-columns:30px 1fr;gap:10px;padding:10px 0;border-top:1px solid #ffffff44}.masalah li::before{content:counter(m);font:700 24px/1 "Zilla Slab",serif;color:var(--gold)}.poster .btn{margin-top:10px;font-size:18px;min-height:56px}
 .heroimg{position:relative}.heroimg .pek{position:absolute;right:14px;bottom:-26px;width:34%;rotate:5deg;border:4px solid #fff;border-radius:10px;box-shadow:0 8px 22px #0006}
 .heroimg .pek .tag{display:none}
 .tick{display:grid;gap:12px;font-weight:600;font-size:19px}
@@ -124,11 +125,15 @@ footer{font-size:15px;gap:12px;padding-block:32px!important}
 
 <header class="hero gelap">
   <div class="atas"><div class="logo">PAK QU</div><div>Sejak 1989</div></div>
-  <h1><span>Cepat penat?</span> Ini kapsul tenaga untuk lelaki kerja kuat.</h1>
-  <p class="sub">Balik kerja tak larat nak layan anak? Pak Qu dibuat untuk Tuan.</p>
+  <h1><span>Lelaki tak cerita pun,</span> kami dah tahu masalah awak apa.</h1>
+  <ol class="masalah">
+    <li>Tenaga tak cukup nak jemput rezeki</li>
+    <li>Dengan pasangan, dah tak macam dulu</li>
+    <li>Kepala serabut, tapi simpan seorang diri</li>
+  </ol>
   <div class="heroimg penuh"><div data-g="G1"></div><div class="pek" data-g="S3"></div></div>
   <ul class="tick" style="margin-top:22px">
-    <li>Tongkat Ali, Ginseng dan Safed Musli dalam 1 kapsul</li>
+    <li>Kapsul tenaga lelaki: Tongkat Ali, Ginseng dan Safed Musli</li>
     <li>Tak perlu bancuh, telan sahaja</li>
     <li>Parcel tertutup, tiada nama produk di luar</li>
   </ul>
@@ -137,9 +142,10 @@ footer{font-size:15px;gap:12px;padding-block:32px!important}
 </header>
 
 <section>
-  <h2>Kalau ini yang Tuan rasa, Tuan tak keseorangan</h2>
-  <article class="poster"><div data-g="G2"></div><div><h3>Lepas Zohor, badan dah lembik</h3><p>Pagi okay lagi. Lepas makan tengah hari, mata berat dan kerja jadi perlahan.</p></div></article>
-  <article class="poster"><div data-g="G3"></div><div><h3>Badan sengal, lambat pulih</h3><p>Kerja yang sama macam dulu, tapi sekarang rasa dua kali lebih berat.</p></div></article>
+  <h2>Tiga benda yang lelaki selalu simpan</h2>
+  <article class="poster"><div data-g="G2"></div><div><h3>Tenaga untuk jemput rezeki</h3><p>Pagi okay lagi. Lepas Zohor badan dah lembik. Hari tak larat kerja, hari tu rezeki pun kurang.</p><a class="btn" data-wa="rezeki" data-mesej="PQTENAGA">Ini masalah saya</a></div></article>
+  <article class="poster"><div data-g="G3"></div><div><h3>Masa bersama pasangan</h3><p>Isteri tak cakap apa, tapi Tuan perasan. Balik rumah badan dah habis, nak berbual pun tak ada mood.</p><a class="btn" data-wa="pasangan" data-mesej="PQLELAKI">Ini masalah saya</a></div></article>
+  <article class="poster"><div data-g="G10"></div><div><h3>Kepala yang tak pernah rehat</h3><p>Hutang, kerja, anak, rumah. Semua Tuan fikir, tapi bila orang tanya, jawab "okay je".</p><p class="kecil" style="text-align:left">Pak Qu untuk tenaga badan, bukan rawatan kesihatan mental. Kalau fikiran dah terlalu berat, hubungi Talian HEAL 15555 atau jumpa doktor.</p></div></article>
 </section>
 
 <section class="teal">
@@ -294,10 +300,10 @@ footer{font-size:15px;gap:12px;padding-block:32px!important}
   // WhatsApp
   if (T.kosPos) $$("[data-pos]").forEach(e => e.textContent = `Tuan bayar kos pos RM${T.kosPos} sahaja.`);
   $$("[data-wa]").forEach(a => {
-    a.href = nombor ? `https://wa.me/${nombor}?text=${encodeURIComponent(T.mesej)}` : "#offer";
+    a.href = nombor ? `https://wa.me/${nombor}?text=${encodeURIComponent(a.dataset.mesej || T.mesej)}` : "#offer";
     a.insertAdjacentHTML("afterbegin", '<svg aria-hidden="true"><use href="#wa"/></svg>');
     a.addEventListener("click", e => {
-      if (!nombor) { e.preventDefault(); return papar(`Draf: nombor WhatsApp belum diisi. Mesej nanti: ${T.mesej}`); }
+      if (!nombor) { e.preventDefault(); return papar(`Draf: nombor WhatsApp belum diisi. Mesej nanti: ${a.dataset.mesej || T.mesej}`); }
       if (window.fbq) fbq("track", "Contact", { content_name: a.dataset.wa });
       if (window.ttq) ttq.track("Contact", { content_name: a.dataset.wa });
     });

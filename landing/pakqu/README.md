@@ -2,10 +2,12 @@
 
 `index.html`: page statik versi 2, gaya poster. Di bahagian atas fail:
 - `TETAPAN`: nombor WhatsApp, keyword chatbot, kos pos, pixel. `draf: false` buang semua nota draf, kotak kosong, dan bahagian S7/S8 yang tiada gambar.
-- `GAMBAR`: 17 tempat gambar (G1-G9 generate, S1-S8 gambar sebenar) bersama prompt. Isi `src` bila gambar siap, contoh `img/G1.jpg`.
+- `GAMBAR`: 18 tempat gambar (G1-G10 generate, S1-S8 gambar sebenar) bersama prompt. Isi `src` bila gambar siap, contoh `img/G1.jpg`.
 
-Jana G1 dahulu. G4 dan G9 guna G1 sebagai rujukan muka.
+Jana G1 dahulu. G3, G4, G9 dan G10 guna G1 sebagai rujukan muka.
 
 Jangan reka dokumen KKM, Halal, makmal atau testimoni (S6, S7). Harga pakej perlu disahkan sebelum page digunakan.
 
 `bcl.html` ialah versi 1 yang ada dalam form BCL 29052 (`/form/pakqu-tenaga`, Disabled tetapi link masih boleh dibuka). Ganti dengan versi 2 bila gambar siap.
+
+Butang "Masa bersama pasangan" hantar keyword `PQLELAKI`; butang lain `PQTENAGA`.
