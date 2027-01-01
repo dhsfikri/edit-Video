@@ -8,7 +8,7 @@ Jana G1 dahulu. G3, G4, G9 dan G10 guna G1 sebagai rujukan muka.
 
 Jangan reka dokumen KKM, Halal, makmal atau testimoni (S6, S7). Harga pakej perlu disahkan sebelum page digunakan.
 
-`bcl.html` ialah versi 1 yang ada dalam form BCL 29052 (`/form/pakqu-tenaga`, Disabled tetapi link masih boleh dibuka). Ganti dengan versi 2 bila gambar siap.
+`bcl.html` ialah versi bersih (tanpa kotak kosong dan nota gambar) dalam form BCL 29052 (`/form/pakqu-tenaga`, Disabled tetapi link masih boleh dibuka). Jana semula dengan `python3 buat-bcl.py`, kemudian hantar ke BCL.
 
 Butang "Masa bersama pasangan" hantar keyword `PQLELAKI`; butang lain `PQTENAGA`.
 
