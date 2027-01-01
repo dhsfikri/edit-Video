@@ -112,6 +112,7 @@ Tak jadi: banyak senyap; dipotong supaya laju.
 
 - 2026-12-31: untuk PAKQU05 Sir pilih watak **pegang** paket (bukan paket berdiri sendiri).
   - Jana bahagian 1, `job_6BxcablYhG31vqe_NZGtow`, i2v 18s 720p, 5 kredit, siap ±2 minit. **Jadi:** keempat-empat ayat tepat, muka/baju konsisten, paket dipegang dengan saiz betul, jari 1 kemudian 2, tamat mulut tertutup. **Kurang:** tepi paket nampak berlapis (macam lebih sekeping), tulisan kecil/"1989" pecah bila dizoom, hujung slogan ditutup jari. Menunggu penilaian Sir tentang placement.
+  - Jana bahagian 2, `job_saSu7AojrEwXRrjdeL9mpQ`, 20s, 5 kredit, siap ±4 minit. `extend` tutup, jadi Sir pilih **i2v di Server 1** dengan 3 rujukan: @Image1 frame lelaki (260px), @Image2 paket (160px), @Audio1 suara dia 3.4s (ogg opus 10 kbps, 4.7 KB). **Jadi:** muka, baju, lokasi sepadan; nada suara ±160 Hz seperti bahagian 1; semua ayat ada; tarik joran + selipar nampak munasabah. **Kurang:** "Safed" berbunyi "Safiq", "baru" kurang jelas, jari tutup huruf "P" pada paket sekejap, tangan lintas muka masa CTA, dia tersenyum ±14.2s, warna joran sedikit lain.
 
 ## Log teknikal
 | Isu | Penyelesaian |

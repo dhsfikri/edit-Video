@@ -1,4 +1,4 @@
-# PAKQU05 "Nak Makan Macam Mana?" (tepi sungai) - bahagian 1 siap (job_6BxcablYhG31vqe_NZGtow), bahagian 2 belum
+# PAKQU05 "Nak Makan Macam Mana?" (tepi sungai) - bahagian 1 siap (job_6BxcablYhG31vqe_NZGtow), bahagian 2 siap (job_saSu7AojrEwXRrjdeL9mpQ, i2v + frame lelaki + paket + audio rujukan; lihat LOG)
 Muse 2.0, 9:16, 720p. Bahagian 1: i2v 18s. Bahagian 2: extend dari bahagian 1, 20s. 5 + 5 kredit.
 v4 (Sir): lelaki PEGANG paket. @Image1 = projects/PAKQU02/rujukan/sachet-pakqu.jpg (160px), dihantar pada kedua-dua jana. Joran atas penyangga supaya tangan bebas. Teks dan butang ditambah masa edit.
 
