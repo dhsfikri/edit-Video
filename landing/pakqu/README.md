@@ -1,12 +1,12 @@
 # Landing page Pak Qu (segmen Tenaga Harian)
 
 `index.html`: page statik versi 2, gaya poster. Di bahagian atas fail:
-- `TETAPAN`: nombor WhatsApp, keyword chatbot, kos pos, pixel. `draf: false` buang semua nota draf, kotak kosong, dan bahagian S7/S8 yang tiada gambar.
+- `TETAPAN`: nombor WhatsApp, keyword chatbot, pixel. `draf: false` buang semua nota draf, kotak kosong, dan bahagian S7/S8 yang tiada gambar.
 - `GAMBAR`: 18 tempat gambar (G1-G10 generate, S1-S8 gambar sebenar) bersama prompt. Isi `src` bila gambar siap, contoh `img/G1.jpg`.
 
 Jana G1 dahulu. G3, G4, G9 dan G10 guna G1 sebagai rujukan muka.
 
-Jangan reka dokumen KKM, Halal, makmal atau testimoni (S6, S7). Harga pakej perlu disahkan sebelum page digunakan.
+Jangan reka dokumen KKM, Halal, makmal atau testimoni (S6, S7). Harga (disahkan): cuba 2 kapsul RM20, 1 pek RM80, 2 pek RM120, 3 pek RM150, semua pos percuma.
 
 `bcl.html` ialah versi bersih (tanpa kotak kosong dan nota gambar) dalam form BCL 29052 (`/form/pakqu-tenaga`, Disabled tetapi link masih boleh dibuka). Jana semula dengan `python3 buat-bcl.py`, kemudian hantar ke BCL.
 

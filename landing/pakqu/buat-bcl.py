@@ -20,12 +20,12 @@ s = s.replace("img/pek.webp", B+URL["pek"])
 rx(r'<section data-perlu="S8">.*?</section>\n\n', ""); rx(r'<section class="teal" data-perlu="S7">.*?</section>\n\n', "")
 rx(r'<section id="senarai".*?</section>\n\n', ""); rx(r'<div class="bar" data-draf>.*?</div>\n', "")
 rx(r'    <li><b>Dokumen yang boleh disemak</b>.*?</li>\n', ""); s = s.replace("semak tiga benda ni dulu", "semak dua benda ni dulu")
-s = s.replace("Harga dan bonus ikut sheet Sir, belum disahkan.", "Draf: harga dan bonus belum muktamad.").replace(' data-draf', "")
+s = s.replace(' data-draf', "")
 # tetapan dan skrip ringkas (pixel diurus dalam tetapan BCL)
 rx(r'<meta name="claude:search".*?>\n', "")
 rx(r'<script>\n/\* ===== TETAPAN.*?</script>', '''<script>
-/* ===== TETAPAN ===== whatsapp contoh "60123456789", kosPos contoh "8" */
-const TETAPAN = { whatsapp: "", mesej: "PQTENAGA", kosPos: "" };
+/* ===== TETAPAN ===== whatsapp contoh "60123456789" */
+const TETAPAN = { whatsapp: "", mesej: "PQTENAGA" };
 </script>''')
 rx(r'  const butang =.*?(?=  // WhatsApp)', "")
 s = s.replace("Draf: nombor WhatsApp belum diisi. Mesej nanti: ${a.dataset.mesej || T.mesej}", "Nombor WhatsApp belum dimasukkan.").replace("papar(`Nombor WhatsApp belum dimasukkan.`)", 'papar("Nombor WhatsApp belum dimasukkan.")')
