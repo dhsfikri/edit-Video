@@ -1,13 +1,11 @@
 # Landing page Pak Qu (segmen Tenaga Harian)
 
-Page statik: `index.html` + `img/`. Semua tetapan ada di bahagian `TETAPAN` di atas `index.html`:
-nombor WhatsApp, keyword chatbot, kos pos, Meta Pixel, TikTok Pixel. Klik butang dihantar sebagai event `Contact`.
+`index.html`: page statik versi 2, gaya poster. Di bahagian atas fail:
+- `TETAPAN`: nombor WhatsApp, keyword chatbot, kos pos, pixel. `draf: false` buang semua nota draf, kotak kosong, dan bahagian S7/S8 yang tiada gambar.
+- `GAMBAR`: 17 tempat gambar (G1-G9 generate, S1-S8 gambar sebenar) bersama prompt. Isi `src` bila gambar siap, contoh `img/G1.jpg`.
 
-Segmen lain: salin folder, tukar `mesej` (PQLELAKI, PQLARI, PQBASIKAL, PQSUAMI), headline dan masalah.
+Jana G1 dahulu. G4 dan G9 guna G1 sebagai rujukan muka.
 
-Jangan letak dakwaan KKM, Halal, makmal atau testimoni sebelum dokumen sebenar ada.
+Jangan reka dokumen KKM, Halal, makmal atau testimoni (S6, S7). Harga pakej perlu disahkan sebelum page digunakan.
 
-## Versi BCL
-
-`bcl.html` ialah kandungan form BCL 29052 (`/form/pakqu-tenaga`, jenis custom HTML, dicipta tidak aktif).
-Gambar dari media BCL; pixel diurus dalam tetapan BCL. Form bayaran disembunyikan dengan CSS sampai kos pos ditetapkan.
+`bcl.html` ialah versi 1 yang ada dalam form BCL 29052 (`/form/pakqu-tenaga`, Disabled tetapi link masih boleh dibuka). Ganti dengan versi 2 bila gambar siap.

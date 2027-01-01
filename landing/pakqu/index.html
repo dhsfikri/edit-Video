@@ -3,189 +3,283 @@
 <head>
 <meta charset="utf-8">
 <title>Pak Qu Tenaga Harian</title>
-<meta name="claude:search" content="Landing page for Pak Qu, a herbal supplement capsule for men, in Malay. Visitors read about the three herbs and the two-capsule trial offer, then tap a button to open WhatsApp. Turquoise, black and gold like the product sachet, with large product photos. Also known as a sales page or click-to-WhatsApp page.">
+<meta name="claude:search" content="Draft landing page in Malay for Pak Qu, a herbal supplement capsule for men. Poster-style sections run from problem to herbs, proof, packages and WhatsApp buttons. Dashed boxes mark where each photo goes, with a copyable image prompt, and a shot list sits at the end. Turquoise, black and gold. Also known as a sales page or ad funnel page.">
 <meta name="description" content="Tongkat Ali, Ginseng dan Safed Musli dalam satu kapsul. Cuba 2 kapsul Pak Qu, bayar kos pos sahaja.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Zilla+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Zilla+Slab:wght@700&display=swap">
 <script>
-/* ===== TETAPAN: isi di sini sahaja ===== */
+/* ===== TETAPAN ===== */
 const TETAPAN = {
-  whatsapp: "",          // nombor penerima, contoh "60123456789" (tanpa + atau -)
+  draf: true,            // false = buang semua nota draf, prompt dan kotak kosong
+  whatsapp: "",          // contoh "60123456789"
   mesej: "PQTENAGA",     // keyword yang mula Flow Tenaga dalam chatbot
   kosPos: "",            // kos pos offer cuba, contoh "8"
-  metaPixel: "",         // ID Meta Pixel
-  tiktokPixel: ""        // ID TikTok Pixel
+  metaPixel: "",
+  tiktokPixel: ""
+};
+/* ===== GAMBAR: isi "src" bila gambar siap, contoh "img/G1.jpg" ===== */
+const GAYA = " Photorealistic documentary photo, natural light, real skin texture, Malaysian setting, warm but not staged, shot on 35mm lens. No text, no logos, no watermark, no product packaging.";
+const GAMBAR = {
+  G1:{src:"",n:"Ayah terbaring, anak ajak main",d:"Ayah masih berbaju kerja di sofa. Anak pegang bola, tarik tangannya.",r:"4:3",p:"A Malay man around 40, short black hair and light moustache, wearing a dusty navy work shirt, lying exhausted on a worn sofa in a modest Malaysian flat living room at dusk, eyes half closed. His 6-year-old son in a t-shirt and shorts holds a football and gently pulls his father's hand, wanting to play. Wide shot, subjects in the lower two thirds, calm empty wall above."},
+  G2:{src:"",n:"Buruh binaan lepas Zohor",d:"Duduk di tapak, lap peluh, mata berat.",r:"4:3",p:"A Malay construction worker in his late 30s sitting on a stack of cement bags at a building site in harsh early afternoon sun, safety helmet on his knee, wiping sweat from his forehead with a small towel, heavy tired eyes. Medium shot."},
+  G3:{src:"",n:"Mekanik pegang bahu",d:"Di bengkel, badan sengal.",r:"4:3",p:"A Malay mechanic in his early 40s in a grease-stained grey coverall standing beside a car with an open bonnet in a small Malaysian workshop, one hand pressing his sore shoulder, tired expression. Medium shot."},
+  G4:{src:"",n:"Ayah main bola dengan anak",d:"Orang yang sama dengan G1, petang, ketawa.",r:"4:3",ref:"G1",p:"The same father and son as in the reference image, now playing football together on a grassy field beside Malaysian flats in golden late afternoon light. The father is in a clean t-shirt, mid-step and laughing, the boy running with the ball. Wide energetic shot."},
+  G5:{src:"",n:"Tiga herba satu susunan",d:"Tengah dikosongkan untuk pek sebenar.",r:"1:1",p:"Top-down still life on a dark wooden table: sliced Tongkat Ali root on the left, whole fresh Panax ginseng roots on the right, a small pile of dried white Safed Musli roots at the bottom. A clear empty space in the centre for a small packet. Soft side light, rich natural colour."},
+  G6:{src:"",n:"Rider penghantaran",d:"Rehat atas motor di tepi jalan.",r:"3:4",p:"A Malay delivery rider in his early 30s resting on his small motorcycle at a shaded Malaysian roadside, plain unbranded dark jacket, helmet in his lap, looking at the camera with a calm tired face. Vertical portrait."},
+  G7:{src:"",n:"Pemandu lori",d:"Di tempat duduk pemandu.",r:"3:4",p:"A Malay lorry driver in his mid 40s seated in the cab of his truck, arm resting on the open window, early morning light, looking at the camera with a calm face. Vertical portrait."},
+  G8:{src:"",n:"Pekerja kilang syif",d:"Habis syif malam, di pintu kilang.",r:"3:4",p:"A Malay factory worker in his late 30s in a plain light blue uniform leaving a factory gate at dawn after a night shift, bag over his shoulder, looking at the camera with a calm tired face. Vertical portrait."},
+  G9:{src:"",n:"Keluarga makan malam",d:"Orang yang sama dengan G1, segar dan senyum.",r:"4:3",ref:"G1",p:"The same father and son as in the reference image, with the mother wearing a hijab and a younger daughter, having a simple home-cooked dinner together at a small dining table in a Malaysian flat. The father is smiling and attentive. Warm lamp light, medium-wide shot."},
+  S1:{src:"",n:"Parcel tertutup",d:"Parcel sebenar yang pelanggan terima, tiada nama produk.",r:"4:3"},
+  S2:{src:"",n:"2 kapsul di tapak tangan",d:"Kapsul sebenar, latar kosong, dekat tingkap.",r:"1:1"},
+  S3:{src:"img/hero.jpg",n:"Pek dari depan",d:"Sementara guna frame video. Ganti dengan foto yang tajam.",r:"1:1",sementara:true},
+  S4:{src:"",n:"Belakang pek",d:"Kandungan, cara ambil dan amaran boleh dibaca.",r:"4:3"},
+  S5:{src:"",n:"Stok atau proses bungkus",d:"Meja packing, stok, atau serah parcel kepada kurier.",r:"4:3"},
+  S6:{src:"",n:"Dokumen KKM, Halal, makmal",d:"Makmal mesti uji sildenafil dan tadalafil.",r:"4:3"},
+  S7:{src:"",n:"Feedback pelanggan",d:"Screenshot sebenar, dengan izin, nombor ditutup.",r:"4:3"},
+  S8:{src:"",n:"Cerita sejak 1989",d:"Gambar lama, kedai atau pengasas.",r:"4:3"}
 };
 </script>
 <style>
-:root{--teal:#43c3c8;--ink:#0d1516;--gold:#e9aa2b;--pale:#e3f6f6;--wa:#25d366}
+:root{--teal:#43c3c8;--ink:#0c1516;--deep:#0b3b3f;--gold:#f0b432;--pale:#e6f7f7;--wa:#25d366;--red:#c62f22}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:18px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
 img{display:block;width:100%;height:100%;object-fit:cover}
-.hero img{object-position:50% 15%}
-h1,h2,h3,.logo{font-family:"Zilla Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(38px,5.2vw,64px)}
-h2{font-size:clamp(32px,4vw,48px)}
-h3{font-size:26px}
-p{margin:0;max-width:62ch}
-.band{padding:clamp(48px,7vw,96px) max(20px,calc((100vw - 1160px)/2))}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:12px 26px;border-radius:12px;background:var(--ink);color:#fff;font-weight:700;font-size:19px;line-height:1.2;text-decoration:none}
-.btn svg{width:28px;height:28px;flex:none;fill:var(--wa)}
-.btn:hover{background:#24393b}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-small{font-size:15px;display:block}
+h1,h2,h3,.logo,.rm{font-family:"Zilla Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,11.5vw,68px)}h2{font-size:clamp(34px,8.6vw,50px)}h3{font-size:25px}
+p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+section,header,footer{padding:52px max(18px,calc((100vw - 640px)/2));display:grid;gap:24px}
+.gelap{background:var(--deep);color:#fff}.teal{background:var(--teal)}.emas{background:var(--gold)}.pale{background:var(--pale)}.hitam{background:var(--ink);color:#fff}
+.penuh{margin-inline:calc(-1*max(18px,(100vw - 640px)/2));border-radius:0!important}
+@media(min-width:700px){.penuh{margin-inline:0;border-radius:16px!important}}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:12px 20px;border-radius:12px;background:var(--wa);color:var(--ink);font-weight:800;font-size:20px;line-height:1.2;text-decoration:none;box-shadow:0 4px 0 #11853d}
+.btn:hover{background:#3be07a}.btn svg{width:28px;height:28px;flex:none;fill:currentColor}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.kecil{font-size:15px;text-align:center}
 
-.hero{background:var(--teal);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
-.hero>div{padding:28px clamp(20px,5vw,72px) 56px max(20px,calc((100vw - 1160px)/2));display:flex;flex-direction:column;gap:22px;align-items:flex-start}
-.hero h1{margin-top:auto}.hero small{margin-bottom:auto}
-.hero p{font-size:20px}
-.hero figure{margin:0;height:min(86vh,780px);min-height:560px}
-.logo{font-size:28px}.logo span{font:600 15px Figtree,sans-serif;margin-left:8px}
+/* kotak gambar */
+.slot{border-radius:16px;overflow:hidden;position:relative;margin:0}
+.slot.kosong{border:2px dashed #55777a;background:#d3e6e7;color:var(--ink);display:grid;place-content:center;justify-items:center;text-align:center;gap:4px;padding:14px}
+.slot b{font:700 34px/1 "Zilla Slab",serif}.slot strong{font-size:17px;line-height:1.25}.slot span{font-size:14px;line-height:1.35;max-width:34ch}
+.salin{min-height:44px;padding:8px 14px;border:0;border-radius:8px;background:var(--ink);color:#fff;font:600 14px Figtree,sans-serif;cursor:pointer;margin-top:6px}
+.tag{position:absolute;left:10px;top:10px;background:var(--ink);color:#fff;font-size:13px;padding:4px 10px;border-radius:6px}
 
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center}
-.two figure{margin:0;border-radius:16px;overflow:hidden}
-.two>div{display:grid;gap:22px;justify-items:start}
-ul{list-style:none;margin:0;padding:0;width:100%}
-.rasa li{padding:16px 0;border-top:2px solid var(--ink);font-size:21px;font-weight:600;line-height:1.3}
+.atas{display:flex;justify-content:space-between;align-items:baseline}.logo{font-size:28px}
+.hero{padding-top:18px;gap:18px}
+.heroimg{position:relative}.heroimg .pek{position:absolute;right:14px;bottom:-26px;width:34%;rotate:5deg;border:4px solid #fff;border-radius:10px;box-shadow:0 8px 22px #0006}
+.heroimg .pek .tag{display:none}
+.tick{display:grid;gap:12px;font-weight:600;font-size:19px}
+.tick li{display:grid;grid-template-columns:30px 1fr;gap:12px;line-height:1.3;align-items:start}
+.tick li::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230c1516' stroke-width='3.500'%3E%3Cpath d='M6 12.500l4 4 8-9'/%3E%3C/svg%3E") center/20px no-repeat}
+.jalur{background:var(--gold);color:var(--ink);font-weight:800;font-size:21px;line-height:1.25;padding:14px 18px;border-radius:12px;text-align:center}
 
-.herba{background:var(--pale)}
-.herba ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
-.herba img{aspect-ratio:6/5;height:auto;border-radius:16px;margin-bottom:18px}
-.herba p{margin-top:8px}
+.poster{border-radius:16px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 2px 0 #0002,0 10px 30px #0b3b3f22}
+.poster .slot{border-radius:0}.poster>div:last-child{padding:20px;display:grid;gap:8px}
+.poster h3{font-size:28px}
+.tiga{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tiga figcaption{display:none}.tiga li{display:grid;gap:8px;align-content:start;text-align:center;font-weight:800;font-size:16px;line-height:1.2}
+.tiga .slot{padding:8px}.tiga .slot span,.tiga .slot strong{display:none}.tiga .salin{font-size:13px;padding:6px 8px}
 
-.offer{background:var(--gold)}
-.besar{font:700 clamp(60px,10vw,120px)/.9 "Zilla Slab",Georgia,serif}
-.offer .besar+p{font-size:22px;font-weight:600}
-.langkah{counter-reset:n;display:grid;gap:22px}
-.langkah li{counter-increment:n;display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}
-.langkah li::before{content:counter(n);width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 24px "Zilla Slab",serif}
-.langkah b{display:block;font-size:20px}
+.herba{position:relative}.herba .pek{position:absolute;left:34%;top:50%;width:32%;border-radius:8px;box-shadow:0 8px 20px #0007}.herba .pek .tag{display:none}
+.herba .kosong{place-content:start center}.heroimg>.kosong{place-content:start center;padding-top:24px}
+.fungsi li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px;padding:16px 0;border-top:1px solid #ffffff55}
+.fungsi h3{color:var(--gold)}
 
-.soalan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:32px clamp(28px,5vw,72px)}
+.semak li{background:#fff;color:var(--ink);border-radius:12px;padding:16px 18px}.semak{display:grid;gap:12px}.semak b{display:block;font-size:20px}
+
+.chat{background:#e9dfd3;border-radius:16px;padding:16px;display:grid;gap:10px;font-size:16px;color:#111}
+.chat p{max-width:84%;padding:10px 14px;border-radius:12px;background:#fff;justify-self:start}
+.chat p.saya{background:#d5f7c4;justify-self:end}.chat small{justify-self:center;font-size:13px}
+
+.cuba{background:#fff;border-radius:16px;overflow:hidden;color:var(--ink)}
+.cuba .slot{border-radius:0}.cuba>div{padding:22px;display:grid;gap:10px}.besar{font:700 clamp(56px,16vw,88px)/.9 "Zilla Slab",serif}
+.pakej{display:grid;gap:14px}
+.pakej li{background:#fff;color:var(--ink);border-radius:14px;padding:18px;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center}
+.pakej .top{background:var(--gold);outline:4px solid #fff;outline-offset:-10px;padding:26px}
+.rm{font-size:44px}.pakej s{font-size:16px}.pakej div:last-child{text-align:right}.pakej em{font-style:normal;font-weight:800}
+.awas{border:2px dashed var(--gold);border-radius:10px;padding:10px 14px;font-size:15px}
+
 details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
-summary{cursor:pointer;padding:18px 0;font-size:19px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:26px;line-height:1}details[open] summary::after{content:"–"}
-details p{padding-bottom:20px}
+summary{cursor:pointer;padding:18px 0;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:16px;line-height:1.3}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;line-height:1}details[open] summary::after{content:"–"}
+details p{padding-bottom:18px}
+footer{font-size:15px;gap:12px;padding-block:32px!important}
 
-.akhir{background:var(--teal);display:grid;gap:24px;justify-items:center;text-align:center}
-footer{background:var(--ink);color:#dfe9e9;font-size:15px;display:grid;gap:12px;padding-block:36px!important}
-footer .logo{color:#fff}
-footer p{max-width:80ch}
-
-.lekat{position:fixed;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -2px 14px #0003;display:none;z-index:5}
-.lekat .btn{width:100%;background:var(--wa);color:var(--ink);min-height:54px}.lekat .btn svg{fill:var(--ink)}
-.nota{position:fixed;inset:16px 16px auto;margin:auto;max-width:440px;padding:16px 20px;border-radius:12px;background:var(--ink);color:#fff;z-index:9}
-.nota[hidden]{display:none}
-
-@media(max-width:800px){
-  .hero,.two,.soalan{grid-template-columns:minmax(0,1fr)}
-  .hero>div{padding:18px 20px 26px;gap:16px}.hero h1{margin-top:8px}.hero p{font-size:18px}
-  .hero .btn{width:100%}
-  .hero figure{height:auto;min-height:0;aspect-ratio:1/1.1}
-  .herba ul{grid-template-columns:minmax(0,1fr)}
-  .herba img{aspect-ratio:16/10}
-  .lekat.on{display:block}
-  footer{padding-bottom:110px!important}
-}
+.bar{background:var(--gold);color:var(--ink);font-size:15px;font-weight:600;padding:10px 18px;text-align:center;line-height:1.35}
+.bar a{color:inherit}
+#senarai li{border-top:1px solid #9bb;padding:14px 0;display:grid;grid-template-columns:52px 1fr;gap:4px 12px}
+#senarai ul b{font:700 24px/1.1 "Zilla Slab",serif}#senarai .salin{justify-self:start;grid-column:2}
+#senarai span{display:block;font-size:15px}
+.lekat{position:fixed;inset:auto 0 0;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -2px 14px #0003;display:none;z-index:5}
+.lekat.on{display:block}.lekat .btn{min-height:56px;max-width:640px;margin:auto}
+.nota{position:fixed;inset:16px 16px auto;margin:auto;max-width:440px;padding:14px 18px;border-radius:12px;background:var(--ink);color:#fff;z-index:9;font-size:16px}
+[hidden]{display:none!important}body{padding-bottom:84px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.970.78.8-2.890-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.970-.14.16-.28.18-.53.06a6.700 6.700 0 0 1-3.350-2.930c-.25-.43.25-.4.72-1.340.08-.16.04-.3-.02-.42-.06-.12-.55-1.330-.76-1.820-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3c-.22.25-.86.84-.86 2.050s.88 2.380 1 2.540c.12.16 1.730 2.650 4.200 3.710 1.560.67 2.170.73 2.950.61.47-.07 1.460-.6 1.660-1.170.2-.58.2-1.070.14-1.170-.06-.11-.22-.17-.46-.29Z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm4.500 14.060c-.2.570-1.190 1.100-1.660 1.170-.78.120-1.390.060-2.950-.610-2.470-1.060-4.080-3.550-4.200-3.710-.12-.16-1-1.330-1-2.540s.64-1.800.86-2.050a.9.9 0 0 1 .65-.3h.47c.15.010.35-.060.55.420.21.490.7 1.700.76 1.820.06.120.1.260.02.420-.47.940-.97.910-.72 1.340a6.700 6.700 0 0 0 3.350 2.930c.25.120.39.100.53-.060.15-.17.62-.72.78-.97.160-.24.330-.2.550-.12.230.080 1.440.680 1.690.8.240.120.400.180.460.290.060.100.060.590-.140 1.170Z"/></symbol></svg>
+<div class="bar" data-draf>Rangka draf. Kotak bergaris ialah tempat gambar. <a href="#senarai">Senarai gambar dan prompt</a></div>
 
-<header class="hero">
-  <div>
-    <div class="logo">PAK QU <span>Sejak 1989</span></div>
-    <h1>Balik kerja, tak larat nak layan anak?</h1>
-    <p>Tongkat Ali, Ginseng dan Safed Musli dalam satu kapsul. Cuba 2 kapsul dulu, Tuan bayar kos pos sahaja.</p>
-    <a class="btn" data-wa="hero" href="#offer"><svg aria-hidden="true"><use href="#wa"/></svg>Cuba 2 kapsul di WhatsApp</a>
-    <small>Parcel dibungkus tertutup, tiada nama produk di luar.</small>
-  </div>
-  <figure><img src="img/hero.jpg" alt="Satu pek Pak Qu berwarna biru turquoise dipegang di tangan" width="900" height="1166" fetchpriority="high"></figure>
+<header class="hero gelap">
+  <div class="atas"><div class="logo">PAK QU</div><div>Sejak 1989</div></div>
+  <h1>Balik kerja, tak larat nak layan anak?</h1>
+  <div class="heroimg penuh"><div data-g="G1"></div><div class="pek" data-g="S3"></div></div>
+  <ul class="tick" style="margin-top:22px">
+    <li>Tongkat Ali, Ginseng dan Safed Musli dalam 1 kapsul</li>
+    <li>Tak perlu bancuh, telan sahaja</li>
+    <li>Parcel tertutup, tiada nama produk di luar</li>
+  </ul>
+  <div class="jalur">Cuba 2 kapsul percuma. <span data-pos>Tuan bayar kos pos sahaja.</span></div>
+  <a class="btn" data-wa="hero">Saya nak cuba 2 kapsul</a>
 </header>
 
-<main>
-<section class="band two">
-  <figure><img src="img/tangga.jpg" alt="Tangan berpaut pada pemegang tangga" width="800" height="638" loading="lazy"></figure>
-  <div>
-    <h2>Seharian kerja, sampai rumah dah habis tenaga</h2>
-    <ul class="rasa">
-      <li>Balik kerja terus terbaring</li>
-      <li>Lepas Zohor badan dah lembik</li>
-      <li>Badan sengal, lambat pulih</li>
-    </ul>
-    <p>Anak ajak main, isteri ajak berbual, tapi badan dah minta tidur. Kalau ini yang Tuan rasa, Pak Qu dibuat untuk lelaki yang kerja kuat macam Tuan.</p>
-  </div>
+<section>
+  <h2>Kalau ini yang Tuan rasa, Tuan tak keseorangan</h2>
+  <article class="poster"><div data-g="G2"></div><div><h3>Lepas Zohor, badan dah lembik</h3><p>Pagi okay lagi. Lepas makan tengah hari, mata berat dan kerja jadi perlahan.</p></div></article>
+  <article class="poster"><div data-g="G3"></div><div><h3>Badan sengal, lambat pulih</h3><p>Kerja yang sama macam dulu, tapi sekarang rasa dua kali lebih berat.</p></div></article>
 </section>
 
-<section class="band herba">
-  <h2>Tiga herba lelaki Asia, satu kapsul</h2>
-  <ul>
-    <li><img src="img/tongkat-ali.jpg" alt="Potongan kayu Tongkat Ali" width="640" height="532" loading="lazy"><h3>Tongkat Ali</h3><p>Herba warisan Melayu untuk menyokong tenaga dan stamina lelaki.</p></li>
-    <li><img src="img/ginseng.jpg" alt="Akar ginseng di atas meja kayu" width="640" height="532" loading="lazy"><h3>Ginseng</h3><p>Digunakan di Korea dan China lebih 2,000 tahun. Membantu mengurangkan rasa letih.</p></li>
-    <li><img src="img/safed-musli.jpg" alt="Akar Safed Musli yang dikeringkan" width="640" height="532" loading="lazy"><h3>Safed Musli</h3><p>Herba tonik dari India untuk menyokong daya tahan badan.</p></li>
+<section class="teal">
+  <h2>Untuk lelaki yang cari rezeki guna kudrat</h2>
+  <ul class="tiga"><li><div data-g="G6"></div>Rider</li><li><div data-g="G7"></div>Pemandu lori</li><li><div data-g="G8"></div>Pekerja syif</li></ul>
+  <p>Tukang, mekanik, buruh binaan, peneroka pun sama. Badan Tuan ialah modal kerja Tuan.</p>
+</section>
+
+<section class="hitam">
+  <h2>Bayangkan balik kerja, masih ada tenaga untuk anak</h2>
+  <div class="penuh" data-g="G4"></div>
+  <p>Bukan nak jadi atlet. Cukup kalau anak ajak main, Tuan boleh bangun dan ikut.</p>
+  <a class="btn" data-wa="impian">Saya nak cuba</a>
+</section>
+
+<section class="gelap">
+  <h2>Tiga herba lelaki Asia dalam satu kapsul</h2>
+  <div class="herba penuh"><div data-g="G5"></div><div class="pek" data-g="S3"></div></div>
+  <ul class="fungsi">
+    <li><h3>Tongkat Ali</h3><p>Herba warisan Melayu. Menyokong tenaga dan stamina lelaki.</p></li>
+    <li><h3>Ginseng</h3><p>Digunakan di Asia Timur lebih 2,000 tahun. Membantu mengurangkan rasa letih.</p></li>
+    <li><h3>Safed Musli</h3><p>Herba tonik dari India. Menyokong daya tahan badan.</p></li>
   </ul>
 </section>
 
-<section class="band two offer" id="offer">
-  <div>
-    <h2>Rasa sendiri dulu</h2>
-    <div class="besar">2 kapsul</div>
-    <p>Percuma. <span id="pos">Tuan bayar kos pos sahaja.</span></p>
-    <a class="btn" data-wa="offer" href="#offer"><svg aria-hidden="true"><use href="#wa"/></svg>Saya nak cuba</a>
-  </div>
-  <ol class="langkah" style="list-style:none;margin:0;padding:0">
-    <li><div><b>Tekan butang WhatsApp</b>Mesej dah siap ditaip. Tuan hantar sahaja.</div></li>
-    <li><div><b>Jawab soalan ringkas</b>Kami tanya keadaan Tuan dan ubat yang sedang diambil, untuk keselamatan Tuan.</div></li>
-    <li><div><b>Bayar kos pos</b>Guna QR atau FPX. Kami pos dalam 1 hingga 2 hari bekerja.</div></li>
-  </ol>
+<section class="pale">
+  <h2>Risau produk lelaki campur ubat?</h2>
+  <p>Patut pun Tuan risau. Sebelum beli apa-apa produk tenaga lelaki, semak tiga benda ni dulu.</p>
+  <ul class="semak">
+    <li><b>Label lengkap</b>Kandungan, cara ambil dan amaran jelas pada pek.</li>
+    <li><b>Dokumen yang boleh disemak</b>Nombor KKM, sijil Halal dan laporan makmal.</li>
+    <li><b>Penjual tanya soal ubat</b>Kami tanya dulu kalau Tuan sedang ambil ubat doktor.</li>
+  </ul>
+  <div data-g="S4"></div>
+  <div data-g="S6"></div>
 </section>
 
-<section class="band two">
-  <div>
-    <h2>Urusan Tuan, kami jaga</h2>
-    <ul class="rasa">
-      <li>Kotak tertutup, tiada nama produk di luar</li>
-      <li>Perbualan WhatsApp dirahsiakan</li>
-      <li>Ada ambil ubat? Team kami semak dulu sebelum proses</li>
-    </ul>
-  </div>
-  <figure><img src="img/lelaki.jpg" alt="Lelaki berkemeja biru menunjukkan satu pek Pak Qu" width="800" height="940" loading="lazy"></figure>
+<section data-perlu="S8">
+  <h2>Sejak 1989</h2>
+  <div data-g="S8"></div>
+  <p class="awas" data-draf>Cerita asal Pak Qu belum ada. Sir bagi 2 atau 3 ayat, saya susun di sini.</p>
 </section>
 
-<section class="band soalan" style="padding-top:0">
+<section class="teal" data-perlu="S7">
+  <h2>Apa kata pelanggan</h2>
+  <div data-g="S7"></div>
+  <p class="awas" style="border-color:var(--ink)" data-draf>Hanya feedback sebenar. Kalau tiada, bahagian ni dibuang.</p>
+</section>
+
+<section>
+  <h2>Parcel sampai, privasi Tuan terjaga</h2>
+  <div data-g="S1"></div>
+  <p>Kotak tertutup, tiada nama produk di luar. Kami pos dalam 1 hingga 2 hari bekerja selepas bayaran.</p>
+  <div data-g="S5"></div>
+</section>
+
+<section class="pale">
+  <h2>Lepas tekan butang, ini yang jadi</h2>
+  <div class="chat">
+    <small>Contoh perbualan</small>
+    <p class="saya">PQTENAGA</p>
+    <p>Assalamualaikum Tuan, terima kasih hubungi PAK QU. Mana paling dekat dengan Tuan sekarang?<br>1. Balik kerja terus terbaring<br>2. Lepas Zohor badan dah lembik<br>3. Badan sengal, lambat pulih</p>
+    <p class="saya">1</p>
+    <p>Tuan ada ambil ubat darah tinggi, kencing manis, jantung atau ubat cair darah?</p>
+    <p class="saya">Tiada</p>
+    <p>Baik Tuan. Saya proses offer cuba 2 kapsul.</p>
+  </div>
+</section>
+
+<section class="gelap" id="offer">
+  <h2>Mula dengan yang paling kecil</h2>
+  <div class="cuba"><figure data-g="S2"></figure><div>
+    <div class="besar">2 kapsul</div><p><b>Percuma.</b> <span data-pos>Tuan bayar kos pos sahaja.</span></p>
+    <a class="btn" data-wa="cuba">Ambil offer cuba</a></div></div>
+  <h2 style="margin-top:18px">Atau terus ambil pek penuh</h2>
+  <ul class="pakej">
+    <li class="top"><div><h3>3 pek</h3><em>Paling berbaloi</em><br>30 kapsul + 4 kapsul bonus<br>dan pouch</div><div><s>RM180</s><div class="rm">RM126</div>Jimat RM54</div></li>
+    <li><div><h3>2 pek</h3>20 kapsul + 2 kapsul bonus</div><div><s>RM140</s><div class="rm">RM98</div>Jimat RM42</div></li>
+    <li><div><h3>1 pek</h3>10 kapsul</div><div><s>RM80</s><div class="rm">RM56</div>Jimat RM24</div></li>
+  </ul>
+  <p class="kecil">Penghantaran percuma untuk pek penuh.</p>
+  <p class="awas" data-draf>Harga dan bonus ikut sheet Sir, belum disahkan.</p>
+  <a class="btn" data-wa="pakej">Tanya pakej di WhatsApp</a>
+</section>
+
+<section>
   <h2>Soalan yang selalu ditanya</h2>
   <div>
     <details open><summary>Berapa lama baru rasa kesannya?</summary><p>Herba berfungsi secara beransur, bukan serta-merta. Setiap badan berbeza, sebab itu kami galakkan Tuan cuba dulu.</p></details>
-    <details><summary>Saya ada darah tinggi atau kencing manis. Boleh ambil?</summary><p>Kalau Tuan sedang ambil ubat darah tinggi, kencing manis, jantung atau ubat cair darah, rujuk doktor atau ahli farmasi dahulu. Beritahu kami dalam WhatsApp supaya team boleh bantu semak.</p></details>
-    <details><summary>Betul ke 2 kapsul tu percuma?</summary><p>Betul. Tuan bayar kos pos sahaja. Jumlahnya kami beritahu dalam WhatsApp sebelum Tuan bayar.</p></details>
-    <details><summary>Kena bancuh ke?</summary><p>Tak perlu. Pak Qu dah siap dalam bentuk kapsul, ambil dengan air secukupnya ikut arahan pada label.</p></details>
-    <details><summary>Kalau sesuai, macam mana nak beli pek penuh?</summary><p>Balas sahaja dalam WhatsApp yang sama. Satu pek ada 10 kapsul, dan kami kongsikan harga pakej semasa di situ.</p></details>
+    <details><summary>Saya ada darah tinggi atau kencing manis. Boleh ambil?</summary><p>Kalau Tuan sedang ambil ubat darah tinggi, kencing manis, jantung atau ubat cair darah, rujuk doktor atau ahli farmasi dahulu. Beritahu kami dalam WhatsApp.</p></details>
+    <details><summary>Betul ke 2 kapsul tu percuma?</summary><p>Betul. Tuan bayar kos pos sahaja. Jumlahnya kami beritahu sebelum Tuan bayar.</p></details>
+    <details><summary>Macam mana nak bayar?</summary><p>Guna QR atau FPX. Hantar resit dalam WhatsApp yang sama dan kami terus proses.</p></details>
+    <details><summary>Ada jaminan berkesan?</summary><p>Kami tak janji 100% sebab setiap badan berbeza. Sebab itu ada offer cuba.</p></details>
   </div>
 </section>
 
-<section class="band akhir">
+<section class="teal">
+  <div class="penuh" data-g="G9"></div>
   <h2>Kerja penat, keluarga tetap nombor satu</h2>
-  <p>Mula dengan 2 kapsul. Tuan bayar kos pos sahaja.</p>
-  <a class="btn" data-wa="akhir" href="#offer"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp kami sekarang</a>
+  <p>Cuba 2 kapsul dulu. <span data-pos>Tuan bayar kos pos sahaja.</span></p>
+  <a class="btn" data-wa="akhir">WhatsApp kami sekarang</a>
 </section>
-</main>
 
-<footer class="band">
+<footer class="hitam">
   <div class="logo">PAK QU</div>
-  <p>Pak Qu ialah makanan tambahan untuk lelaki dewasa 18 tahun ke atas. Ia bukan ubat dan tidak bertujuan merawat, menyembuhkan atau mencegah penyakit. Kesan berbeza bagi setiap individu.</p>
+  <p>Pak Qu ialah makanan tambahan untuk lelaki dewasa 18 tahun ke atas. Ia bukan ubat dan tidak bertujuan merawat, menyembuhkan atau mencegah penyakit. Kesan berbeza bagi setiap individu. Gambar orang dalam halaman ini ialah ilustrasi.</p>
   <p>Nama, nombor dan alamat Tuan digunakan untuk urusan penghantaran sahaja.</p>
 </footer>
 
-<div class="lekat"><a class="btn" data-wa="lekat" href="#offer"><svg aria-hidden="true"><use href="#wa"/></svg>Cuba 2 kapsul di WhatsApp</a></div>
-<div class="nota" role="status" hidden>Draf: nombor WhatsApp belum diisi. Butang ini akan buka WhatsApp dengan mesej “<span id="kod"></span>”.</div>
+<section id="senarai" data-draf>
+  <h2>Senarai gambar</h2>
+  <p>Nota untuk Sir sahaja. Bahagian ni hilang bila page siap.</p>
+  <h3>Generate dengan AVG Bot</h3><ul data-senarai="G"></ul>
+  <h3>Gambar sebenar daripada Sir</h3><ul data-senarai="S"></ul>
+</section>
+
+<div class="lekat"><a class="btn" data-wa="lekat">Cuba 2 kapsul di WhatsApp</a></div>
+<div class="nota" role="status" hidden></div>
 
 <script>
 {
-  const T = TETAPAN, nombor = T.whatsapp.replace(/\D/g, "");
+  const T = TETAPAN, nombor = T.whatsapp.replace(/\D/g, ""), $$ = s => document.querySelectorAll(s);
+  const nota = document.querySelector(".nota"); let masa;
+  const papar = t => { nota.textContent = t; nota.hidden = false; clearTimeout(masa); masa = setTimeout(() => nota.hidden = true, 4000); };
+  const butang = k => GAMBAR[k].p ? `<button class="salin" data-salin="${k}">Salin prompt ${k}</button>` : "";
+
+  // Kotak gambar
+  $$("[data-g]").forEach(el => {
+    const k = el.dataset.g, g = GAMBAR[k];
+    el.classList.add("slot"); el.style.aspectRatio = g.r.replace(":", "/");
+    if (g.src) el.innerHTML = `<img src="${g.src}" alt="${g.n}" loading="${k === "G1" || k === "S3" ? "eager" : "lazy"}">` + (T.draf && g.sementara ? `<div class="tag">${k} sementara</div>` : "");
+    else if (T.draf) { el.classList.add("kosong"); el.innerHTML = `<b>${k}</b><strong>${g.n}</strong><span>${g.d}</span>${butang(k)}`; }
+    else el.hidden = true;
+  });
+  if (!T.draf) { $$("[data-draf]").forEach(e => e.remove()); $$("[data-perlu]").forEach(e => { if (!GAMBAR[e.dataset.perlu].src) e.remove(); }); }
+  $$("[data-senarai]").forEach(u => u.innerHTML = Object.keys(GAMBAR).filter(k => k[0] === u.dataset.senarai).map(k => {
+    const g = GAMBAR[k]; return `<li><b>${k}</b><div><strong>${g.n}</strong><span>${g.d} Nisbah ${g.r}.${g.ref ? ` Guna ${g.ref} sebagai rujukan muka.` : ""}</span></div>${butang(k)}</li>`; }).join(""));
+  $$("[data-salin]").forEach(b => b.addEventListener("click", async () => {
+    const k = b.dataset.salin;
+    try { await navigator.clipboard.writeText(GAMBAR[k].p + GAYA); papar(`Prompt ${k} dah disalin.`); } catch { papar("Tak dapat salin di sini."); }
+  }));
 
   // Pixel dimuatkan hanya bila ID diisi
   if (T.metaPixel) {
@@ -196,25 +290,17 @@ footer p{max-width:80ch}
     !function(w,d,t){w.TiktokAnalyticsObject=t;var q=w[t]=w[t]||[];q.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"];q.setAndDefer=function(o,m){o[m]=function(){o.push([m].concat([].slice.call(arguments,0)))}};for(var i=0;i<q.methods.length;i++)q.setAndDefer(q,q.methods[i]);q.load=function(id){var u="https://analytics.tiktok.com/i18n/pixel/events.js";q._i=q._i||{};q._i[id]=[];q._i[id]._u=u;q._t=q._t||{};q._t[id]=+new Date;q._o=q._o||{};q._o[id]={};var s=d.createElement("script");s.async=!0;s.src=u+"?sdkid="+id+"&lib="+t;var a=d.getElementsByTagName("script")[0];a.parentNode.insertBefore(s,a)};q.load(T.tiktokPixel);q.page()}(window,document,"ttq");
   }
 
-  if (T.kosPos) document.getElementById("pos").textContent = `Tuan bayar kos pos RM${T.kosPos} sahaja.`;
-
-  const nota = document.querySelector(".nota");
-  document.getElementById("kod").textContent = T.mesej;
-  let masa;
-  document.querySelectorAll("[data-wa]").forEach(a => {
-    if (nombor) a.href = `https://wa.me/${nombor}?text=${encodeURIComponent(T.mesej)}`;
+  // WhatsApp
+  if (T.kosPos) $$("[data-pos]").forEach(e => e.textContent = `Tuan bayar kos pos RM${T.kosPos} sahaja.`);
+  $$("[data-wa]").forEach(a => {
+    a.href = nombor ? `https://wa.me/${nombor}?text=${encodeURIComponent(T.mesej)}` : "#offer";
+    a.insertAdjacentHTML("afterbegin", '<svg aria-hidden="true"><use href="#wa"/></svg>');
     a.addEventListener("click", e => {
-      if (!nombor) {
-        e.preventDefault(); nota.hidden = false;
-        clearTimeout(masa); masa = setTimeout(() => nota.hidden = true, 5000);
-        return;
-      }
+      if (!nombor) { e.preventDefault(); return papar(`Draf: nombor WhatsApp belum diisi. Mesej nanti: ${T.mesej}`); }
       if (window.fbq) fbq("track", "Contact", { content_name: a.dataset.wa });
       if (window.ttq) ttq.track("Contact", { content_name: a.dataset.wa });
     });
   });
-
-  // Butang melekat (telefon) muncul bila butang utama dah tak nampak
   const lekat = document.querySelector(".lekat");
   const io = new IntersectionObserver(([x]) => lekat.classList.toggle("on", !x.isIntersecting));
   io.observe(document.querySelector("[data-wa=hero]"));
