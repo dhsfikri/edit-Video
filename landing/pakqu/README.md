@@ -11,3 +11,5 @@ Jangan reka dokumen KKM, Halal, makmal atau testimoni (S6, S7). Harga pakej perl
 `bcl.html` ialah versi 1 yang ada dalam form BCL 29052 (`/form/pakqu-tenaga`, Disabled tetapi link masih boleh dibuka). Ganti dengan versi 2 bila gambar siap.
 
 Butang "Masa bersama pasangan" hantar keyword `PQLELAKI`; butang lain `PQTENAGA`.
+
+G1 dah siap (AVG Bot, model muse, 5 kredit). `rujukan/G1-asal.webp` ialah gambar penuh untuk rujukan muka G3, G4, G9 dan G10. `img/pek.webp` ialah pek sebenar yang dipotong dari frame video; bahagian tepi yang dilindungi ibu jari dibaiki.

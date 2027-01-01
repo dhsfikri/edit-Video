@@ -21,7 +21,7 @@ const TETAPAN = {
 /* ===== GAMBAR: isi "src" bila gambar siap, contoh "img/G1.jpg" ===== */
 const GAYA = " Photorealistic documentary photo, natural light, real skin texture, Malaysian setting, warm but not staged, shot on 35mm lens. No text, no logos, no watermark, no product packaging.";
 const GAMBAR = {
-  G1:{src:"img/g1-sementara.jpg",sementara:true,n:"Lelaki diam, simpan masalah",d:"Masih berbaju kerja, duduk di hujung sofa, pandang bawah. Isteri dan anak kabur di belakang.",r:"5:6",p:"A Malay man around 40, short black hair and light moustache, wearing a dusty navy work shirt, sitting on the edge of a worn sofa in a modest Malaysian flat at dusk, elbows on his knees, hands clasped, looking down in silence with tired worried eyes. Softly out of focus behind him, his wife in a hijab and young son at the dining table. Vertical framing, his head in the middle of the frame, dark empty wall above him, strong side light, moody but dignified."},
+  G1:{src:"img/G1.jpg",n:"Lelaki diam, simpan masalah",d:"Masih berbaju kerja, duduk di hujung sofa, pandang bawah. Isteri dan anak kabur di belakang.",r:"5:6",p:"A Malay man around 40, short black hair and light moustache, wearing a dusty navy work shirt, sitting on the edge of a worn sofa in a modest Malaysian flat at dusk, elbows on his knees, hands clasped, looking down in silence with tired worried eyes. Softly out of focus behind him, his wife in a hijab and young son at the dining table. Vertical framing, his head in the middle of the frame, dark empty wall above him, strong side light, moody but dignified."},
   G2:{src:"",n:"Buruh binaan lepas Zohor",d:"Duduk di tapak, lap peluh, mata berat.",r:"4:3",p:"A Malay construction worker in his late 30s sitting on a stack of cement bags at a building site in harsh early afternoon sun, safety helmet on his knee, wiping sweat from his forehead with a small towel, heavy tired eyes. Medium shot."},
   G3:{src:"",n:"Suami isteri, ada jarak",d:"Duduk satu sofa, masing-masing diam. Sopan, di ruang tamu.",r:"4:3",ref:"G1",p:"The same man as in the reference image and his wife in a hijab, both fully and modestly dressed, sitting at opposite ends of the same living room sofa in the evening, a clear gap between them, he looks away tired while she glances at him with concern. Quiet, respectful family mood."},
   G4:{src:"",n:"Ayah main bola dengan anak",d:"Orang yang sama dengan G1, petang, ketawa.",r:"4:3",ref:"G1",p:"The same father and son as in the reference image, now playing football together on a grassy field beside Malaysian flats in golden late afternoon light. The father is in a clean t-shirt, mid-step and laughing, the boy running with the ball. Wide energetic shot."},
@@ -33,7 +33,7 @@ const GAMBAR = {
   G10:{src:"",n:"Lelaki seorang diri dalam kereta",d:"Dah sampai rumah, tapi belum turun. Malam.",r:"4:3",ref:"G1",p:"The same man as in the reference image sitting alone in his parked old Malaysian sedan outside a flat at night, engine off, both hands resting on the steering wheel, staring ahead deep in thought, soft streetlight through the windscreen. Medium shot from outside the side window."},
   S1:{src:"",n:"Parcel tertutup",d:"Parcel sebenar yang pelanggan terima, tiada nama produk.",r:"4:3"},
   S2:{src:"",n:"2 kapsul di tapak tangan",d:"Kapsul sebenar, latar kosong, dekat tingkap.",r:"1:1"},
-  S3:{src:"img/hero.jpg",n:"Pek dari depan",d:"Sementara guna frame video. Ganti dengan foto yang tajam.",r:"1:1",sementara:true},
+  S3:{src:"img/pek.webp",n:"Pek dari depan",d:"Dah ada, dipotong dari frame video. Ganti kalau ada foto lebih tajam.",r:"3:4"},
   S4:{src:"",n:"Belakang pek",d:"Kandungan, cara ambil dan amaran boleh dibaca.",r:"4:3"},
   S5:{src:"",n:"Stok atau proses bungkus",d:"Meja packing, stok, atau serah parcel kepada kurier.",r:"4:3"},
   S6:{src:"",n:"Dokumen KKM, Halal, makmal",d:"Makmal mesti uji sildenafil dan tadalafil.",r:"4:3"},
@@ -74,10 +74,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .l1{font-size:37.500cqi;line-height:.97}.l2{font-size:15.800cqi;line-height:1;word-spacing:-.07em}
 .kulit .tulis{font:700 12.500cqi/1 Caveat,cursive;text-transform:none;margin:.5cqi 0 -.5cqi 1cqi;rotate:-2deg;word-spacing:-.08em;position:relative;z-index:1}
 .kulit .blok{font-size:14.700cqi;word-spacing:-.07em;line-height:1.04;padding:.06em .16em .08em;background:#ffd60a;color:#0b0b0b;border-radius:.1em;rotate:-2deg;text-shadow:none}
-.kulit>.slot{border-radius:0;margin-top:-16cqi;z-index:1}
-.kulit>.slot::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#04282c 2%,#04282cc0 14%,#04282c00 34%,#04282c00 78%,#04282c 100%)}
+.kulit>.slot:not(.pek){border-radius:0;margin-top:-16cqi;z-index:1}
+.kulit>.slot:not(.pek)::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#04282c 2%,#04282cc0 14%,#04282c00 34%,#04282c00 78%,#04282c 100%)}
 .kulit>.kosong::before{display:none}.kulit>.kosong{padding-top:20cqi}
 .kulit .tag{top:auto;bottom:8cqi;left:auto;right:10px;z-index:2}
+.kulit>.pek{position:absolute;z-index:4;left:4cqi;bottom:27cqi;width:29cqi;height:auto;rotate:-7deg;filter:drop-shadow(0 1.500cqi 3cqi #000c)}
 .masalah{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2cqi;padding:0 4cqi 4cqi;margin-top:-5cqi}
 .masalah li{background:#fff;color:#0b0b0b;border-top:5px solid #ffd60a;border-radius:8px;padding:10px 8px;font-size:14px;line-height:1.25;text-align:center}
 .masalah b{display:block;font:400 clamp(20px,6.400cqi,40px)/1.15 Anton,Impact,sans-serif;text-transform:uppercase}
@@ -94,7 +95,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .tiga figcaption{display:none}.tiga li{display:grid;gap:8px;align-content:start;text-align:center;font-weight:800;font-size:16px;line-height:1.2}
 .tiga .slot{padding:8px}.tiga .slot span,.tiga .slot strong{display:none}.tiga .salin{font-size:13px;padding:6px 8px}
 
-.herba{position:relative}.herba .pek{position:absolute;left:34%;top:50%;width:32%;border-radius:8px;box-shadow:0 8px 20px #0007}.herba .pek .tag{display:none}
+.herba{position:relative}.herba .pek{position:absolute;left:34%;top:50%;width:30%;height:auto;filter:drop-shadow(0 8px 14px #0008)}
 .herba .kosong{place-content:start center}
 .fungsi li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px;padding:16px 0;border-top:1px solid #ffffff55}
 .fungsi h3{color:var(--gold)}
@@ -140,6 +141,7 @@ footer{font-size:15px;gap:12px;padding-block:32px!important}
   <div class="kulit penuh">
     <h1><span class="l1">Lelaki</span> <span class="l2">tak cerita pun,</span> <span class="tulis">kami dah tahu</span> <span class="blok">masalah awak</span></h1>
     <div data-g="G1"></div>
+    <img class="pek" src="img/pek.webp" alt="Pek Pak Qu">
     <ol class="masalah">
       <li><b>Rezeki</b>Tenaga tak cukup</li>
       <li><b>Pasangan</b>Tak macam dulu</li>
@@ -177,7 +179,7 @@ footer{font-size:15px;gap:12px;padding-block:32px!important}
 
 <section class="gelap">
   <h2>Tiga herba lelaki Asia dalam satu kapsul</h2>
-  <div class="herba penuh"><div data-g="G5"></div><div class="pek" data-g="S3"></div></div>
+  <div class="herba penuh"><div data-g="G5"></div><img class="pek" src="img/pek.webp" alt="Pek Pak Qu"></div>
   <ul class="fungsi">
     <li><h3>Tongkat Ali</h3><p>Herba warisan Melayu. Menyokong tenaga dan stamina lelaki.</p></li>
     <li><h3>Ginseng</h3><p>Digunakan di Asia Timur lebih 2,000 tahun. Membantu mengurangkan rasa letih.</p></li>
